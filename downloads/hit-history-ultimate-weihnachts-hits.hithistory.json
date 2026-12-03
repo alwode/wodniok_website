@@ -1,0 +1,1423 @@
+{
+  "format": "hithistory-pack",
+  "schemaVersion": 1,
+  "verifiedByUser": true,
+  "integrityHash": "hh1:969b639b0abefef0ab9d026cc4150c4991a43d7ea6456d88029aa9ac0a29d887",
+  "pack": {
+    "id": "official_ultimate_weihnachts_hits_v1",
+    "name": "Ultimate Weihnachts-Hits",
+    "description": "100 legendäre Radio-Weihnachtsklassiker von 1942 bis 2024 – handverlesen mit verifiziertem Originaljahr und geprüfter 30-Sekunden-Hörprobe.",
+    "authorName": "HitHistory Official",
+    "createdAt": "2026-12-03T09:30:00.000Z",
+    "songs": [
+      {
+        "id": "xmas_001",
+        "title": "White Christmas",
+        "artist": "Bing Crosby",
+        "releaseYear": 1942,
+        "album": "Holiday Inn (Original Motion Picture Soundtrack)",
+        "appleMusicId": "1725396179",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/22/42/2c224295-e7da-4b7b-82e2-841f659ba4a0/17UM1IM15005.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1940s",
+          "classic",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_002",
+        "title": "Have Yourself a Merry Little Christmas",
+        "artist": "Judy Garland",
+        "releaseYear": 1944,
+        "album": "Christmas Songs - 50 Hits (Remastered)",
+        "appleMusicId": "739744659",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/3a/84/d6/3a84d684-d9de-ae14-f1ee-c34622caa585/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1940s",
+          "classic",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_003",
+        "title": "The Christmas Song (Merry Christmas to You)",
+        "artist": "Nat King Cole",
+        "releaseYear": 1946,
+        "album": "Legends: The Christmas Collection",
+        "appleMusicId": "338237683",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/60/85/72608599-8c77-2402-feea-870e15aff5d8/mzi.bdlckhpo.jpg/500x500bb.jpg",
+        "tags": [
+          "1940s",
+          "classic",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_004",
+        "title": "Rudolph the Red-Nosed Reindeer",
+        "artist": "Gene Autry",
+        "releaseYear": 1949,
+        "album": "Rudolph The Red Nosed Reindeer And Other Christmas Classics",
+        "appleMusicId": "200299291",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/500x500bb.jpg",
+        "tags": [
+          "1940s",
+          "classic",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_005",
+        "title": "It's Beginning to Look a Lot Like Christmas",
+        "artist": "Perry Como",
+        "releaseYear": 1951,
+        "album": "Legends: The Christmas Collection",
+        "appleMusicId": "338237638",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/60/85/72608599-8c77-2402-feea-870e15aff5d8/mzi.bdlckhpo.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "classic",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_006",
+        "title": "Santa Baby",
+        "artist": "Eartha Kitt",
+        "releaseYear": 1953,
+        "album": "Purrfect - The Ultimate Collection",
+        "appleMusicId": "348906128",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/ba/7b/51/mzi.jlnvlddn.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "classic",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_007",
+        "title": "Jingle Bell Rock",
+        "artist": "Bobby Helms",
+        "releaseYear": 1957,
+        "album": "The Classic Years: 1956-1962",
+        "appleMusicId": "1457353480",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/03/7c/66037cbf-5efb-327d-74e7-f0913a40d26a/19UMGIM21040.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "rocknroll",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_008",
+        "title": "Blue Christmas",
+        "artist": "Elvis Presley",
+        "releaseYear": 1957,
+        "album": "Elvis' Christmas Album",
+        "appleMusicId": "676288368",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/04/02/e0040287-bd23-a030-693b-c48d146de930/886444095303.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "rocknroll",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_009",
+        "title": "Jingle Bells",
+        "artist": "Frank Sinatra",
+        "releaseYear": 1957,
+        "album": "A Jolly Christmas from Frank Sinatra (50th Anniversary Edition)",
+        "appleMusicId": "1440862184",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b2/dd/ff/b2ddffc3-a222-6046-e40b-ddc154c9020b/13UAAIM05202.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "swing",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_010",
+        "title": "Rockin' Around the Christmas Tree",
+        "artist": "Brenda Lee",
+        "releaseYear": 1958,
+        "album": "Rockin' Around the Christmas Tree",
+        "appleMusicId": "1444032015",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "rocknroll",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_011",
+        "title": "Run Rudolph Run",
+        "artist": "Chuck Berry",
+        "releaseYear": 1958,
+        "album": "Rock 'n Roll Rarities",
+        "appleMusicId": "1443832242",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "rocknroll",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_012",
+        "title": "Let It Snow! Let It Snow! Let It Snow!",
+        "artist": "Dean Martin",
+        "releaseYear": 1959,
+        "album": "The Dean Martin Christmas Album",
+        "appleMusicId": "708952533",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/16/7f/9e/167f9e0d-6b8a-f011-2aa6-fbbdcb594cee/886444222402.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "swing",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_013",
+        "title": "Winter Wonderland",
+        "artist": "Dean Martin",
+        "releaseYear": 1959,
+        "album": "The Dean Martin Christmas Album",
+        "appleMusicId": "708952536",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/16/7f/9e/167f9e0d-6b8a-f011-2aa6-fbbdcb594cee/886444222402.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "swing",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_014",
+        "title": "Sleigh Ride",
+        "artist": "Ella Fitzgerald",
+        "releaseYear": 1960,
+        "album": "Ella & Louis Christmas",
+        "appleMusicId": "1445666958",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/4f/1f/d34f1f5d-8ea1-e804-e49f-ab1ef5243a5c/16UMGIM78399.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "jazz",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_015",
+        "title": "It's the Most Wonderful Time of the Year",
+        "artist": "Andy Williams",
+        "releaseYear": 1963,
+        "album": "The Andy Williams Christmas Album",
+        "appleMusicId": "171434594",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "classic",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_016",
+        "title": "Christmas (Baby Please Come Home)",
+        "artist": "Darlene Love",
+        "releaseYear": 1963,
+        "album": "A Christmas Gift For You From Phil Spector",
+        "appleMusicId": "336037344",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "soul",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_017",
+        "title": "Little Saint Nick",
+        "artist": "The Beach Boys",
+        "releaseYear": 1963,
+        "album": "The Beach Boys' Christmas Album",
+        "appleMusicId": "1440856020",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/65/0a/39/650a39be-5682-77b8-e98d-7a72285b5602/13UABIM51358.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_018",
+        "title": "Sleigh Ride",
+        "artist": "The Ronettes",
+        "releaseYear": 1963,
+        "album": "A Christmas Gift For You From Phil Spector",
+        "appleMusicId": "336037282",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/92/5f/2e925fa4-6a4e-a15e-7cfc-bb3f13f053e1/mzi.ermvbetx.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_019",
+        "title": "A Holly Jolly Christmas",
+        "artist": "Burl Ives",
+        "releaseYear": 1964,
+        "album": "Have a Holly Jolly Christmas",
+        "appleMusicId": "1444213351",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "classic",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_020",
+        "title": "Someday at Christmas",
+        "artist": "Stevie Wonder",
+        "releaseYear": 1967,
+        "album": "Someday At Christmas (Expanded Edition)",
+        "appleMusicId": "1749926250",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "soul",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_021",
+        "title": "Merry Christmas Baby",
+        "artist": "Otis Redding",
+        "releaseYear": 1968,
+        "album": "Merry Christmas Baby / White Christmas - Single",
+        "appleMusicId": "576234632",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f0/2a/4c/f02a4ccb-91d2-fe78-cf48-f0cfd15d1864/603497928385.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "soul",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_022",
+        "title": "This Christmas",
+        "artist": "Donny Hathaway",
+        "releaseYear": 1970,
+        "album": "Donny Hathaway",
+        "appleMusicId": "281714391",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/f8/64/50f86432-2051-dcb6-c80c-26751db6c88a/mzi.nsvpouqk.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "soul",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_023",
+        "title": "Feliz Navidad",
+        "artist": "José Feliciano",
+        "releaseYear": 1970,
+        "album": "Feliz Navidad",
+        "appleMusicId": "190859558",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/25/f8/7425f8f8-342b-9ea8-f351-fa04be92989a/828768491126.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "latin",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_024",
+        "title": "Santa Claus Is Coming to Town",
+        "artist": "The Jackson 5",
+        "releaseYear": 1970,
+        "album": "Christmas Album",
+        "appleMusicId": "1452949489",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "soul",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_025",
+        "title": "Happy Xmas (War Is Over)",
+        "artist": "John Lennon & Yoko Ono",
+        "releaseYear": 1971,
+        "album": "Imagine (The Ultimate Mixes) [Deluxe]",
+        "appleMusicId": "1709170792",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/56/18/02/561802a0-1897-f69d-e9a0-6e78c3455c59/23UM1IM11824.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_026",
+        "title": "Step Into Christmas",
+        "artist": "Elton John",
+        "releaseYear": 1973,
+        "album": "Caribou (Bonus Track Version)",
+        "appleMusicId": "1440912990",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/e8/a9/08e8a97d-1e86-6973-4f69-2093ce8523f8/06UMGIM51740.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_027",
+        "title": "Merry Xmas Everybody",
+        "artist": "Slade",
+        "releaseYear": 1973,
+        "album": "Merry Xmas Everybody - Single",
+        "appleMusicId": "6781238591",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/14/3a/bc143ad5-9d57-bfaa-ec92-961bdb757984/4050538465952_Cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_028",
+        "title": "I Wish It Could Be Christmas Everyday",
+        "artist": "Wizzard",
+        "releaseYear": 1973,
+        "album": "Weihnachtslieder",
+        "appleMusicId": "1324604237",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/df/84/eb/df84eb73-84d7-ce9b-73f9-23ad33ec93e4/842474152003.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_029",
+        "title": "Lonely This Christmas",
+        "artist": "Mud",
+        "releaseYear": 1974,
+        "album": "Lonely This Christmas - Single",
+        "appleMusicId": "1537787138",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1e/8f/e7/1e8fe7e1-e4c8-dd58-b42a-04af2f3ca13b/5059460054097.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_030",
+        "title": "A Spaceman Came Travelling",
+        "artist": "Chris de Burgh",
+        "releaseYear": 1975,
+        "album": "Best Moves",
+        "appleMusicId": "1407886434",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e4/78/b6/e478b675-2cb2-a7b0-527b-ca8a68737f15/00602567778363.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_031",
+        "title": "I Believe in Father Christmas",
+        "artist": "Greg Lake",
+        "releaseYear": 1975,
+        "album": "I Believe in Father Christmas - Single",
+        "appleMusicId": "1620864046",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/e7/36/63e7368b-b15d-ba05-cd6a-a8cc203968ac/4050538184914.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_032",
+        "title": "Mary's Boy Child / Oh My Lord",
+        "artist": "Boney M.",
+        "releaseYear": 1978,
+        "album": "Christmas With Boney M.",
+        "appleMusicId": "267122041",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/25/53/f6/2553f63c-8eea-66dd-46d8-0a6c4eb537b4/dj.hmkgndav.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "disco",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_033",
+        "title": "Wonderful Christmastime",
+        "artist": "Paul McCartney",
+        "releaseYear": 1979,
+        "album": "McCartney II (Archive Collection)",
+        "appleMusicId": "1440953990",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/f9/32/7cf932a7-aa32-2532-6e1b-2ed16d930445/14CMGIM01195.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_034",
+        "title": "Merry Christmas allerseits",
+        "artist": "Udo Jürgens",
+        "releaseYear": 1979,
+        "album": "Es werde Licht - Meine Winter- und Weihnachtslieder",
+        "appleMusicId": "401864496",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/8a/04/0c/mzi.gytvfyeb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "de",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_035",
+        "title": "Stop the Cavalry",
+        "artist": "Jona Lewie",
+        "releaseYear": 1980,
+        "album": "Stop The Cavalry - Single",
+        "appleMusicId": "1364952901",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ab/c1/a0/abc1a021-47cd-72b4-3f4a-8bfd5e4c4f42/18UMGIM14074.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_036",
+        "title": "Christmas Wrapping",
+        "artist": "The Waitresses",
+        "releaseYear": 1981,
+        "album": "Deluxe Special",
+        "appleMusicId": "793046501",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/f5/95/d5f59504-af8b-2d14-cec3-57f538674fe4/888608005777.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "new-wave",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_037",
+        "title": "2000 Miles",
+        "artist": "Pretenders",
+        "releaseYear": 1983,
+        "album": "Learning to Crawl (Expanded Edition) [2007 Remaster]",
+        "appleMusicId": "255902643",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/0a/99/040a9970-c0c5-c5ac-692f-fb0b76b36a0e/mzi.eqfgnnjl.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_038",
+        "title": "Do They Know It's Christmas?",
+        "artist": "Band Aid",
+        "releaseYear": 1984,
+        "album": "The Playlist: Christmas Slice (Christmas iTunes Exclusives)",
+        "appleMusicId": "1443066416",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ad/4b/20/ad4b209b-f416-8dd9-cd7e-e93ffdfb14c9/13UAEIM26532.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_039",
+        "title": "The Power of Love",
+        "artist": "Frankie Goes to Hollywood",
+        "releaseYear": 1984,
+        "album": "Welcome to the Pleasuredome",
+        "appleMusicId": "1365570236",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/70/59/cf7059f9-ea77-d9ae-0769-81c62c6e7f20/18UMGIM12100.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_040",
+        "title": "Thank God It's Christmas",
+        "artist": "Queen",
+        "releaseYear": 1984,
+        "album": "The Platinum Collection",
+        "appleMusicId": "6781081264",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/c7/55/15c755bc-7603-3ce3-e243-e59f1f9863ea/602527724171.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_041",
+        "title": "Last Christmas",
+        "artist": "Wham!",
+        "releaseYear": 1984,
+        "album": "Twenty Five",
+        "appleMusicId": "282658482",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_042",
+        "title": "Santa Claus Is Comin' to Town",
+        "artist": "Bruce Springsteen",
+        "releaseYear": 1985,
+        "album": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975) - Single",
+        "appleMusicId": "299701862",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/75/3e/0a/753e0a5e-888d-fca1-2e62-e4916c3cfc01/dj.jmpfisia.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_043",
+        "title": "Christmas Time",
+        "artist": "Bryan Adams",
+        "releaseYear": 1985,
+        "album": "Christmas Time (Classic Version) - Single",
+        "appleMusicId": "1647536271",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/de/e0/08/dee008af-2479-1710-3f1f-574e4c9f8bd9/5059449093468.png/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_044",
+        "title": "Merry Christmas Everyone",
+        "artist": "Shakin' Stevens",
+        "releaseYear": 1985,
+        "album": "Merry Christmas Everyone",
+        "appleMusicId": "1594152037",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0d/39/21/0d392190-3422-6c14-f5a1-9dbc4fa624db/886449640522.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_045",
+        "title": "Driving Home for Christmas",
+        "artist": "Chris Rea",
+        "releaseYear": 1986,
+        "album": "The Very Best of Chris Rea",
+        "appleMusicId": "64807078",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/15/fb/3215fb5d-cc57-12f8-8cd9-b0147e9021b2/809274212825.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_046",
+        "title": "Es schneit",
+        "artist": "Rolf Zuckowski",
+        "releaseYear": 1987,
+        "album": "Winterkinder ...auf der Suche nach Weihnachten",
+        "appleMusicId": "1440797569",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/65/c3/d5/65c3d592-0a18-f3d8-3377-d5b43231a423/10UMGIM33127.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "de",
+          "family",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_047",
+        "title": "In der Weihnachtsbäckerei",
+        "artist": "Rolf Zuckowski",
+        "releaseYear": 1987,
+        "album": "Winterkinder ...auf der Suche nach Weihnachten",
+        "appleMusicId": "1440797564",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/65/c3/d5/65c3d592-0a18-f3d8-3377-d5b43231a423/10UMGIM33127.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "de",
+          "family",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_048",
+        "title": "Christmas in Hollis",
+        "artist": "Run-D.M.C.",
+        "releaseYear": 1987,
+        "album": "Tougher Than Leather (Expanded Edition)",
+        "appleMusicId": "251085737",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/2f/33/d22f33bc-55e6-182c-182e-d0b609d8174e/828766955927.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "hiphop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_049",
+        "title": "Fairytale of New York",
+        "artist": "The Pogues feat. Kirsty MacColl",
+        "releaseYear": 1987,
+        "album": "30:30 The Essential Collection",
+        "appleMusicId": "608061506",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/09/92/3e0992a2-2a09-1dfc-13c0-bf73f75696c3/825646469383.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "folk-rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_050",
+        "title": "Mistletoe and Wine",
+        "artist": "Cliff Richard",
+        "releaseYear": 1988,
+        "album": "Together With Cliff Richard",
+        "appleMusicId": "695952731",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/9f/24/6a/9f246a98-5e36-b0e4-293d-ec022a1e6614/dj.lchrmcck.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_051",
+        "title": "Oíche Chiúin (Silent Night)",
+        "artist": "Enya",
+        "releaseYear": 1988,
+        "album": "The Celts - EP",
+        "appleMusicId": "121064778",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features2/v4/c0/09/21/c009216a-9341-e1e5-ef99-f33b7a83487b/dj.nftfcjnw.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "classic",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_052",
+        "title": "Somewhere in My Memory",
+        "artist": "John Williams",
+        "releaseYear": 1990,
+        "album": "Home Alone (Original Motion Picture Soundtrack) [Anniversary Edition]",
+        "appleMusicId": "1049529734",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/01/3b/9c013b6d-a316-3119-a94a-c2ef2fbfbefa/886445465518.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "soundtrack",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_053",
+        "title": "Christmas All Over Again",
+        "artist": "Tom Petty and the Heartbreakers",
+        "releaseYear": 1992,
+        "album": "A Very Special Christmas 2",
+        "appleMusicId": "1422900635",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9f/80/ec/9f80ec0f-83ab-0e39-4f8a-155eb0045858/06UMGIM18621.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_054",
+        "title": "Please Come Home for Christmas",
+        "artist": "Bon Jovi",
+        "releaseYear": 1994,
+        "album": "A Very Special Christmas - Essential",
+        "appleMusicId": "1437587165",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7a/43/61/7a436130-aeff-4f21-822c-fba48051df29/13UAAIM79171.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_055",
+        "title": "Stay Another Day",
+        "artist": "East 17",
+        "releaseYear": 1994,
+        "album": "Steam",
+        "appleMusicId": "1313407184",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1b/ce/e3/1bcee3fd-2ff6-e727-421c-368881941dd5/639842819725.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_056",
+        "title": "All I Want for Christmas Is You",
+        "artist": "Mariah Carey",
+        "releaseYear": 1994,
+        "album": "Merry Christmas",
+        "appleMusicId": "585972803",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_057",
+        "title": "Christmas Time",
+        "artist": "Backstreet Boys",
+        "releaseYear": 1996,
+        "album": "Life&Style Xmas",
+        "appleMusicId": "1053548593",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music41/v4/ca/eb/52/caeb525a-77ec-4eb9-4a56-8e2d3e8e2782/mzm.nfetzcpk.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_058",
+        "title": "It Doesn't Often Snow at Christmas",
+        "artist": "Pet Shop Boys",
+        "releaseYear": 1997,
+        "album": "Christmas - EP",
+        "appleMusicId": "699944921",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d1/8f/db/d18fdbf9-2a75-2dfb-8396-050e11998bb0/5099930802056_1500x1500_300dpi.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "synthpop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_059",
+        "title": "Merry Christmas, Happy Holidays",
+        "artist": "*NSYNC",
+        "releaseYear": 1998,
+        "album": "The Meaning of Christmas",
+        "appleMusicId": "295831435",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/d0/ff/5c/mzi.lonxuwhb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_060",
+        "title": "Leise rieselt der Schnee",
+        "artist": "Die Roten Rosen",
+        "releaseYear": 1998,
+        "album": "Wir warten auf's Christkind (Deluxe - Edition mit Bonus-Tracks)",
+        "appleMusicId": "269731826",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/1b/68/52/mzi.ensfjvxf.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "rock",
+          "de",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_061",
+        "title": "Weihnachtsmann vom Dach",
+        "artist": "Die Roten Rosen",
+        "releaseYear": 1998,
+        "album": "Reich & Sexy II",
+        "appleMusicId": "255981361",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2b/92/e6/2b92e6bc-91a2-faa7-404d-fc2dbb141321/652450897824.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "rock",
+          "de",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_062",
+        "title": "My Only Wish (This Year)",
+        "artist": "Britney Spears",
+        "releaseYear": 2000,
+        "album": "My Only Wish (This Year) - Single",
+        "appleMusicId": "1537659110",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/25/d8/c425d8ea-a2aa-6f19-f9d4-e19057957818/886448715719.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_063",
+        "title": "This Christmas",
+        "artist": "Christina Aguilera",
+        "releaseYear": 2000,
+        "album": "My Christmas - The Best Time of the Year",
+        "appleMusicId": "1250386309",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/25/45/9b/25459be5-cad5-5803-beed-25d2a0bef2a9/886445985245.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_064",
+        "title": "Santa Baby",
+        "artist": "Kylie Minogue",
+        "releaseYear": 2000,
+        "album": "A Kylie Christmas - Single",
+        "appleMusicId": "693174642",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/95/15/35/95153543-6066-f2e8-a1db-1b081188bdbd/5099907067853.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_065",
+        "title": "8 Days of Christmas",
+        "artist": "Destiny's Child",
+        "releaseYear": 2001,
+        "album": "8 Days of Christmas (Deluxe Version)",
+        "appleMusicId": "1596948823",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0b/6c/79/0b6c7971-6713-9a4a-bcca-b37e6373aef7/886449439836.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "rnb",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_066",
+        "title": "Wonderful Dream (Holidays Are Coming)",
+        "artist": "Melanie Thornton",
+        "releaseYear": 2001,
+        "album": "Wonderful Dream (Holidays Are Coming) - EP",
+        "appleMusicId": "1444323542",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/a1/10/7aa110a7-23a0-98fd-53a1-b19b76ac8713/24UM1IM26695.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_067",
+        "title": "Christmas Is All Around",
+        "artist": "Billy Mack",
+        "releaseYear": 2003,
+        "album": "Love Actually (Original Motion Picture Score)",
+        "appleMusicId": "1593302106",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f0/17/7e/f0177e57-2100-ed73-c97b-883d1fba71bb/480.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "soundtrack",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_068",
+        "title": "Christmas Time (Don't Let the Bells End)",
+        "artist": "The Darkness",
+        "releaseYear": 2003,
+        "album": "Christmas Time - Single",
+        "appleMusicId": "96164396",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/6f/11/3d/mzi.hkehmgkh.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_069",
+        "title": "Believe",
+        "artist": "Josh Groban",
+        "releaseYear": 2004,
+        "album": "The Polar Express (Soundtrack from the Motion Picture)",
+        "appleMusicId": "27560445",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/ed/2f/c2ed2f54-b593-16af-569d-4812d30a9756/s06.txmfdwfu.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "soundtrack",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_070",
+        "title": "Christmas in My Heart",
+        "artist": "Sarah Connor",
+        "releaseYear": 2005,
+        "album": "Christmas In My Heart",
+        "appleMusicId": "1440789656",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/09/ca/75/09ca7522-0c1a-48b1-a7eb-6e8e3f597f7c/07UMGIM01364.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "pop",
+          "de",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_071",
+        "title": "Christmas Lights",
+        "artist": "Coldplay",
+        "releaseYear": 2010,
+        "album": "Christmas Lights - Single",
+        "appleMusicId": "693526009",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/a3/c6/51a3c6b0-e243-7330-b27b-67bd625ff4ec/5099907194658.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "rock",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_072",
+        "title": "All I Want for Christmas Is New Year's Day",
+        "artist": "Hurts",
+        "releaseYear": 2010,
+        "album": "Happiness (Deluxe Edition)",
+        "appleMusicId": "473694756",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/86/1e/52/861e5240-7624-235b-1f95-fa23dd6d91fd/mzi.ocqhkycw.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "synthpop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_073",
+        "title": "Shake Up Christmas",
+        "artist": "Train",
+        "releaseYear": 2010,
+        "album": "Save Me, San Francisco (Golden Gate Edition)",
+        "appleMusicId": "425320615",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/e8/28/fae8283a-ad10-a642-1d41-a4b3402da4ba/884977817027.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_074",
+        "title": "Winter",
+        "artist": "Unheilig",
+        "releaseYear": 2010,
+        "album": "Winter - Single",
+        "appleMusicId": "1444287081",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/50/1e/00/501e008e-c782-4f35-4558-092c994d6f2e/00602527601786.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "rock",
+          "de",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_075",
+        "title": "Mistletoe",
+        "artist": "Justin Bieber",
+        "releaseYear": 2011,
+        "album": "Under the Mistletoe",
+        "appleMusicId": "1440667795",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/85/ba/7785ba39-53ec-6d33-cdc1-ee0ee86c49cf/11UMGIM34121.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_076",
+        "title": "Holly Jolly Christmas",
+        "artist": "Michael Bublé",
+        "releaseYear": 2011,
+        "album": "Christmas",
+        "appleMusicId": "669854837",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "swing",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_077",
+        "title": "It's Beginning to Look a Lot Like Christmas",
+        "artist": "Michael Bublé",
+        "releaseYear": 2011,
+        "album": "Christmas",
+        "appleMusicId": "669854831",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "swing",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_078",
+        "title": "Underneath the Tree",
+        "artist": "Kelly Clarkson",
+        "releaseYear": 2013,
+        "album": "Wrapped In Red (Deluxe Version)",
+        "appleMusicId": "1537216368",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/e3/a5/d8e3a5f3-9296-07cc-9714-26069c01fd44/886448741190.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_079",
+        "title": "One More Sleep",
+        "artist": "Leona Lewis",
+        "releaseYear": 2013,
+        "album": "Christmas, With Love",
+        "appleMusicId": "731437256",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/db/50/59/db5059dd-0c32-3894-de46-50b2707217ba/dj.arsktdnn.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_080",
+        "title": "Santa Tell Me",
+        "artist": "Ariana Grande",
+        "releaseYear": 2014,
+        "album": "ŚWIĘTA, ŚWIĘTA",
+        "appleMusicId": "1596142161",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a7/41/9f/a7419f37-5846-ed1a-8451-79a73ed3bd6b/21UM1IM45741.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_081",
+        "title": "Mary, Did You Know?",
+        "artist": "Pentatonix",
+        "releaseYear": 2014,
+        "album": "That's Christmas To Me (Deluxe Edition)",
+        "appleMusicId": "1049043307",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/44/85/cc/4485cc53-2ad8-c1cd-c6bc-d3e302e964ca/886445528350.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "acappella",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_082",
+        "title": "Have Yourself a Merry Little Christmas",
+        "artist": "Sam Smith",
+        "releaseYear": 2014,
+        "album": "The Holly & The Ivy - EP",
+        "appleMusicId": "1653598591",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/ff/df/0cffdfcd-90e3-d44b-6d59-a539fad54692/22UM1IM27718.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_083",
+        "title": "Every Day's Like Christmas",
+        "artist": "Kylie Minogue",
+        "releaseYear": 2015,
+        "album": "50 Hits zum Fest",
+        "appleMusicId": "1324653992",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/dd/42/82/dd42820b-646a-052c-142f-e4270373800d/842474151990.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_084",
+        "title": "You Make It Feel Like Christmas",
+        "artist": "Gwen Stefani feat. Blake Shelton",
+        "releaseYear": 2017,
+        "album": "You Make It Feel Like Christmas",
+        "appleMusicId": "1440902881",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6c/0d/cc/6c0dcc73-55ff-aeb2-e543-acc83581dbe7/17UM1IM23929.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_085",
+        "title": "Santa's Coming for Us",
+        "artist": "Sia",
+        "releaseYear": 2017,
+        "album": "Everyday Is Christmas (Deluxe)",
+        "appleMusicId": "1440098013",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_086",
+        "title": "Snowman",
+        "artist": "Sia",
+        "releaseYear": 2017,
+        "album": "Everyday Is Christmas (Deluxe)",
+        "appleMusicId": "1440098017",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/c3/21/85c32113-1c4c-571c-7602-88f568d8081c/075679861016.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_087",
+        "title": "Bring Me Love",
+        "artist": "John Legend",
+        "releaseYear": 2018,
+        "album": "A Legendary Christmas: Deluxe Edition",
+        "appleMusicId": "1485014028",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c9/f7/72c9f778-6936-43a9-9cc0-f2e38b34ff40/886447898284.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "soul",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_088",
+        "title": "Cozy Little Christmas",
+        "artist": "Katy Perry",
+        "releaseYear": 2018,
+        "album": "Cozy Little Christmas - Single",
+        "appleMusicId": "1484609636",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7e/bb/cc/7ebbcc2c-0f40-aad8-b598-8d4c5d8b38c9/18UMGIM75340.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_089",
+        "title": "Like It's Christmas",
+        "artist": "Jonas Brothers",
+        "releaseYear": 2019,
+        "album": "Like It's Christmas - Single",
+        "appleMusicId": "1485796558",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_090",
+        "title": "Christmas Tree Farm",
+        "artist": "Taylor Swift",
+        "releaseYear": 2019,
+        "album": "Christmas Tree Farm - Single",
+        "appleMusicId": "1490369895",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ca/55/5a/ca555a0e-c360-26e6-437d-098b0089482a/19UM1IM09492.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_091",
+        "title": "Christmas Without You",
+        "artist": "Ava Max",
+        "releaseYear": 2020,
+        "album": "Christmas Without You - Single",
+        "appleMusicId": "1535473482",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/bc/35/14bc3529-1982-aaf1-ae1b-ed1238efc08a/075679799036.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_092",
+        "title": "Can't Stop Christmas",
+        "artist": "Robbie Williams",
+        "releaseYear": 2020,
+        "album": "The Christmas Present (Deluxe)",
+        "appleMusicId": "1539183908",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/73/c9/d173c945-4b56-2e17-5da5-874b9a8c609c/886448887188.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_093",
+        "title": "Grauer Schnee",
+        "artist": "Broilers",
+        "releaseYear": 2021,
+        "album": "Santa Claus",
+        "appleMusicId": "1586851773",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/65/70/e0/6570e083-9868-6903-1fe4-22305ebceb6c/190296444166.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "rock",
+          "de",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_094",
+        "title": "Merry Christmas",
+        "artist": "Ed Sheeran & Elton John",
+        "releaseYear": 2021,
+        "album": "The Lockdown Sessions (Christmas Edition)",
+        "appleMusicId": "1597723484",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/80/ef/ad/80efad4f-28cc-2392-b8b0-4048cb4982d2/21UMGIM74865.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_095",
+        "title": "Santa, Can't You Hear Me",
+        "artist": "Kelly Clarkson & Ariana Grande",
+        "releaseYear": 2021,
+        "album": "When Christmas Comes Around...",
+        "appleMusicId": "1586039529",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/31/1c/4e/311c4e60-af75-321d-7323-1a31ffd08eb0/075679773852.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_096",
+        "title": "A Nonsense Christmas",
+        "artist": "Sabrina Carpenter",
+        "releaseYear": 2022,
+        "album": "fruitcake - EP",
+        "appleMusicId": "1713689509",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/c0/20/d3c02098-76d0-e40f-0217-157620f9a6d8/23UM1IM32723.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_097",
+        "title": "Ring Out the Bells",
+        "artist": "Sarah Connor",
+        "releaseYear": 2022,
+        "album": "Not So Silent Night",
+        "appleMusicId": "1648314895",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/08/06/17/080617ce-ea30-6ce0-cfdc-8cc167f67907/22UMGIM82233.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "pop",
+          "de",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_098",
+        "title": "DJ Play a Christmas Song",
+        "artist": "Cher",
+        "releaseYear": 2023,
+        "album": "Christmas",
+        "appleMusicId": "1707634094",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ac/d5/7f/acd57f02-85dc-6110-e352-efcab992b595/093624851219.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_099",
+        "title": "Wrap Me Up",
+        "artist": "Jimmy Fallon & Meghan Trainor",
+        "releaseYear": 2023,
+        "album": "Wrap Me Up - Single",
+        "appleMusicId": "1715740704",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f1/85/d9/f185d9b2-f575-e784-58af-7ae0a2c4a182/23UM1IM34604.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "pop",
+          "xmas"
+        ]
+      },
+      {
+        "id": "xmas_100",
+        "title": "Under the Tree",
+        "artist": "Ed Sheeran",
+        "releaseYear": 2024,
+        "album": "Under the Tree (from “That Christmas”) - Single",
+        "appleMusicId": "1779779328",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/4f/aa/6f4faac6-0a1d-d683-a114-ca278aa281c4/5021732533715.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "pop",
+          "xmas"
+        ]
+      }
+    ]
+  }
+}
