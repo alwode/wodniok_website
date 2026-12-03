@@ -1,0 +1,1055 @@
+{
+  "format": "hithistory-pack",
+  "schemaVersion": 1,
+  "verifiedByUser": true,
+  "integrityHash": "hh1:389883e80c81cda0501d2a689cdd00841ba277cdd41651a7b31afefe25265cdd",
+  "pack": {
+    "id": "official_fussballhits_v1",
+    "name": "Fußballhits & Stadionhymnen",
+    "description": "80 legendäre WM-/EM-Songs, Torhymnen & Fankurven-Klassiker von 1963 bis 2024 – perfekt für jeden Fußballabend!",
+    "authorName": "HitHistory Official",
+    "createdAt": "2026-12-03T13:30:00.000Z",
+    "songs": [
+      {
+        "id": "fuss_001",
+        "title": "You'll Never Walk Alone",
+        "artist": "Gerry & The Pacemakers",
+        "releaseYear": 1963,
+        "album": "You'll Never Walk Alone: All the Best",
+        "appleMusicId": "1504545127",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/9d/30/699d3082-02b4-75a1-3f96-b070643897ab/5059460021297.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_002",
+        "title": "Gute Freunde kann niemand trennen",
+        "artist": "Franz Beckenbauer",
+        "releaseYear": 1966,
+        "album": "Ich find Fussball toll",
+        "appleMusicId": "1383532306",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/9d/08/e59d0821-231d-07f7-7b88-e8075aeb83a1/18UMGIM24496.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_003",
+        "title": "Sweet Caroline",
+        "artist": "Neil Diamond",
+        "releaseYear": 1969,
+        "album": "All-Time Greatest Hits (Deluxe Version)",
+        "appleMusicId": "1469586793",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/46/dc/ef46dc23-467a-7a23-aefb-c3baf4ccdbbc/14UMGIM25084.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_004",
+        "title": "Fußball ist unser Leben",
+        "artist": "Deutsche Fußballnationalmannschaft",
+        "releaseYear": 1974,
+        "album": "Fußball ist unser Leben",
+        "appleMusicId": "1443376595",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/20/3f/b4/203fb4ef-c5cd-abf1-f885-8e266a1bf314/00602498785140.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_005",
+        "title": "Gonna Fly Now",
+        "artist": "Bill Conti",
+        "releaseYear": 1976,
+        "album": "Rocky (Original Motion Picture Score)",
+        "appleMusicId": "1440832696",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/66/5d/4e/665d4e4b-223d-4e8e-ceac-79c0c502d749/00602547272881.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_006",
+        "title": "We Are the Champions",
+        "artist": "Queen",
+        "releaseYear": 1977,
+        "album": "News Of The World (Deluxe Edition)",
+        "appleMusicId": "6781080744",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/25/81/3a258183-09c1-e6ee-b517-258288ca3d03/602527717487.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_007",
+        "title": "We Will Rock You",
+        "artist": "Queen",
+        "releaseYear": 1977,
+        "album": "The Platinum Collection",
+        "appleMusicId": "6781081101",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/c7/55/15c755bc-7603-3ce3-e243-e59f1f9863ea/602527724171.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_008",
+        "title": "Rockin' All Over the World",
+        "artist": "Status Quo",
+        "releaseYear": 1977,
+        "album": "Rockin' All Over the World",
+        "appleMusicId": "1443403234",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f4/95/88/f4958852-864a-b362-0f01-4288fe4f8ad4/00602547562869.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_009",
+        "title": "Don't Stop Me Now",
+        "artist": "Queen",
+        "releaseYear": 1978,
+        "album": "Jazz (Deluxe Edition)",
+        "appleMusicId": "6781079518",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/ae/4a/9eae4a23-130a-4ed7-d590-bfa701f9acaf/602527717685.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_010",
+        "title": "Y.M.C.A.",
+        "artist": "Village People",
+        "releaseYear": 1978,
+        "album": "Millennium Party",
+        "appleMusicId": "504994461",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/a7/03/22/mzi.wafixwot.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_011",
+        "title": "Always Look on the Bright Side of Life",
+        "artist": "Monty Python",
+        "releaseYear": 1979,
+        "album": "The Ultimate Monty Python Rip Off",
+        "appleMusicId": "724459701",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/36/37/33/3637331d-5f23-0923-50ee-95ec74eaa6e5/13UADIM60817.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_012",
+        "title": "Hells Bells",
+        "artist": "AC/DC",
+        "releaseYear": 1980,
+        "album": "Back In Black",
+        "appleMusicId": "574050495",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1e/14/58/1e145814-281a-58e0-3ab1-145f5d1af421/886443673441.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_013",
+        "title": "Start Me Up",
+        "artist": "The Rolling Stones",
+        "releaseYear": 1981,
+        "album": "Tattoo You (Deluxe Edition)",
+        "appleMusicId": "1584840350",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/65/91/64/65916436-92ec-93f5-044f-55eece524712/21UMGIM80854.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_014",
+        "title": "Olé España",
+        "artist": "Michael Schanze & die Deutsche Fußballnationalmannschaft",
+        "releaseYear": 1982,
+        "album": "Olé España - Single",
+        "appleMusicId": "1690141405",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b1/e7/2e/b1e72ebf-da5d-a438-58b4-8b3ef5d75f05/0881226510425.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_015",
+        "title": "Major Tom (Völlig losgelöst)",
+        "artist": "Peter Schilling",
+        "releaseYear": 1982,
+        "album": "Von Anfang an... Bis Jetzt !",
+        "appleMusicId": "298674756",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/54/e5/af54e5f6-5648-0530-49eb-7054ec412802/mzi.guixkszs.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_016",
+        "title": "Eye of the Tiger",
+        "artist": "Survivor",
+        "releaseYear": 1982,
+        "album": "Eye of the Tiger (Remastered)",
+        "appleMusicId": "254685026",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/02/8f/f9028f63-7a55-235e-f789-1e8946430fa2/614223201122.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_017",
+        "title": "Sirius",
+        "artist": "The Alan Parsons Project",
+        "releaseYear": 1982,
+        "album": "Eye In the Sky",
+        "appleMusicId": "1205670757",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/c4/46/fec446f8-30e6-b526-0f71-58e7ff0b17f5/886446379685.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_018",
+        "title": "Born in the U.S.A.",
+        "artist": "Bruce Springsteen",
+        "releaseYear": 1984,
+        "album": "Born In the U.S.A.",
+        "appleMusicId": "203708455",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/72/68/327268ba-b9dd-b322-2a16-bdd0212df48c/074643865326.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_019",
+        "title": "Bochum",
+        "artist": "Herbert Grönemeyer",
+        "releaseYear": 1984,
+        "album": "4630 Bochum (Remastered 1999)",
+        "appleMusicId": "1440942181",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ee/7f/87/ee7f876c-bc9f-cfb7-1d4d-494a14f44b54/05060238632751.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_020",
+        "title": "Live Is Life",
+        "artist": "Opus",
+        "releaseYear": 1984,
+        "album": "Live Is Life - Single",
+        "appleMusicId": "418513853",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/9b/3e/3d9b3e59-4024-1a71-055f-8a1cce7303aa/mzi.ykoukbsr.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_021",
+        "title": "Jump",
+        "artist": "Van Halen",
+        "releaseYear": 1984,
+        "album": "1984",
+        "appleMusicId": "976832495",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/98/f7/7998f761-20e0-aa8e-4fb2-190062af1638/603497894161.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_022",
+        "title": "The Final Countdown",
+        "artist": "Europe",
+        "releaseYear": 1986,
+        "album": "The Final Countdown (Expanded Edition)",
+        "appleMusicId": "196480329",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/4d/a9/004da9d2-9b4f-99f4-d396-72ec786fb88c/696998575721.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_023",
+        "title": "Welcome to the Jungle",
+        "artist": "Guns N' Roses",
+        "releaseYear": 1987,
+        "album": "Appetite for Destruction",
+        "appleMusicId": "1377826728",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/47/b7/5647b700-6b9d-9e72-ec9f-51140b6d4492/00602567673781.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_024",
+        "title": "Hand in Hand",
+        "artist": "Koreana",
+        "releaseYear": 1988,
+        "album": "繁花",
+        "appleMusicId": "1725941154",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/91/51/7d/91517dc5-19a9-c71d-5388-4f78868fe7fa/24UMGIM04366.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_025",
+        "title": "One Moment in Time",
+        "artist": "Whitney Houston",
+        "releaseYear": 1988,
+        "album": "Whitney The Greatest Hits",
+        "appleMusicId": "1820060782",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/9e/1b/fa9e1b0a-bae9-692b-5c79-323c57a76828/196873289373.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_026",
+        "title": "The Best",
+        "artist": "Tina Turner",
+        "releaseYear": 1989,
+        "album": "All the Best: The Hits",
+        "appleMusicId": "697409668",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/91/a9/3d/91a93dd8-b591-6aab-21b7-da5669f61a9c/dj.glozlwoq.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_027",
+        "title": "Thunderstruck",
+        "artist": "AC/DC",
+        "releaseYear": 1990,
+        "album": "Iron Man 2",
+        "appleMusicId": "575998661",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bb/a2/f0/bba2f0d7-4d9e-c617-d49e-3ae02fd5d440/dj.xbkfgllk.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_028",
+        "title": "Un'estate italiana",
+        "artist": "Edoardo Bennato & Gianna Nannini",
+        "releaseYear": 1990,
+        "album": "Un'Estate Italiana (Notti Magiche) - Single",
+        "appleMusicId": "1525407005",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/6b/fb/c66bfbb7-59ed-6032-a296-978e4698986f/20UMGIM57680.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_029",
+        "title": "World in Motion",
+        "artist": "New Order",
+        "releaseYear": 1990,
+        "album": "Total (Deluxe Version)",
+        "appleMusicId": "439807797",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/aa/3b/7aaa3b57-eae5-c92f-1c0f-a2759dd87a97/mzi.wodhbxea.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_030",
+        "title": "The Power",
+        "artist": "Snap!",
+        "releaseYear": 1990,
+        "album": "SNAP! The Power Greatest Hits (Deluxe Version)",
+        "appleMusicId": "6768601978",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/52/15/18521557-8c3e-6ae2-128a-ec3e706cbca9/4250344402015.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_031",
+        "title": "Go West",
+        "artist": "Pet Shop Boys",
+        "releaseYear": 1993,
+        "album": "Ultimate (Deluxe Edition)",
+        "appleMusicId": "709434688",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/e4/64/18/e464183b-ba88-6732-7f9f-a2dc30a74e9f/5099994641554_1535x1535_300dpi.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_032",
+        "title": "Three Lions (Football's Coming Home)",
+        "artist": "Baddiel, Skinner & The Lightning Seeds",
+        "releaseYear": 1996,
+        "album": "Tomorrow's Here Today",
+        "appleMusicId": "1769235548",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/5d/5b/da5d5b10-d06c-0302-7976-67ed671297cf/196871604895.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_033",
+        "title": "Freed from Desire",
+        "artist": "Gala",
+        "releaseYear": 1996,
+        "album": "Come Into My Life (10th Anniversary)",
+        "appleMusicId": "287592533",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/a3/33/70a333a9-29d8-bfde-fe2d-79d2a9a72518/mzi.hroawrfd.tif/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_034",
+        "title": "Samba de Janeiro",
+        "artist": "Bellini",
+        "releaseYear": 1997,
+        "album": "Samba de Janeiro",
+        "appleMusicId": "1634569098",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/03/b4/ff/03b4ffc8-b54c-6a67-d916-611c8dbab75d/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_035",
+        "title": "Song 2",
+        "artist": "Blur",
+        "releaseYear": 1997,
+        "album": "Blur",
+        "appleMusicId": "726416473",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ed/73/cc/ed73cc61-8244-4f45-90fc-23ad8a3ee7e4/5099997227359.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_036",
+        "title": "Tubthumping",
+        "artist": "Chumbawamba",
+        "releaseYear": 1997,
+        "album": "Alternative",
+        "appleMusicId": "690907204",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/77/c2/d8/77c2d8d5-1d00-0873-60d5-d12eabd71eac/5099921282652.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_037",
+        "title": "Lords of the Boards",
+        "artist": "Guano Apes",
+        "releaseYear": 1997,
+        "album": "Proud Like a God",
+        "appleMusicId": "270570610",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/48/60/53486021-1d08-e516-57c4-6b5354088898/dj.uyoyhzfd.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_038",
+        "title": "Carnaval de Paris",
+        "artist": "Dario G",
+        "releaseYear": 1998,
+        "album": "Carnaval De Paris",
+        "appleMusicId": "1629090473",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cf/90/7c/cf907c58-c065-16fb-0e77-f8c449b7f9fd/0639842357463.png/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_039",
+        "title": "The Cup of Life (La Copa de la Vida)",
+        "artist": "Ricky Martin",
+        "releaseYear": 1998,
+        "album": "Ricky Martin - The Greatest Hits",
+        "appleMusicId": "445384035",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8d/79/7a/8d797a68-6df0-34d1-8792-e76ac1729f29/dj.yjbjtaqa.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_040",
+        "title": "Stern des Südens",
+        "artist": "Willy Astor",
+        "releaseYear": 1998,
+        "album": "The Sound of Islands - Symphonic",
+        "appleMusicId": "1051019967",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/b6/db/07/b6db0737-b5c1-55c3-0640-927a33ad5428/dj.xqiazvcr.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_041",
+        "title": "Sandstorm",
+        "artist": "Darude",
+        "releaseYear": 1999,
+        "album": "Sandstorm - Single",
+        "appleMusicId": "290340779",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/a7/45/e8a745f6-4d7e-bbbe-1711-1d2cb1059d65/mzi.wtoxufxr.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_042",
+        "title": "Bayern",
+        "artist": "Die Toten Hosen",
+        "releaseYear": 1999,
+        "album": "All die ganzen Jahre: Ihre besten Lieder",
+        "appleMusicId": "478013622",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/33/eb/7e33eb53-5f19-8134-00e4-b16577973a98/mzi.ngriuodg.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_043",
+        "title": "Zombie Nation (Kernkraft 400)",
+        "artist": "Zombie Nation",
+        "releaseYear": 1999,
+        "album": "Zombie Nation - Single",
+        "appleMusicId": "535235061",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/37/53/56/37535612-9639-ba4e-0228-0c80d3a84324/8717578839261_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_044",
+        "title": "Who Let the Dogs Out",
+        "artist": "Baha Men",
+        "releaseYear": 2000,
+        "album": "Who Let the Dogs Out",
+        "appleMusicId": "723351644",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0b/37/10/0b3710e7-f427-939f-88b2-56ec186a6f03/13UABIM51494.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_045",
+        "title": "Country Roads",
+        "artist": "Hermes House Band",
+        "releaseYear": 2001,
+        "album": "Greatest Hits (No. 1 Gold Selection)",
+        "appleMusicId": "275486349",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e1/34/1a/e1341abe-b4ef-c064-f6b0-3d35fe2a3bbf/mzi.kpzvgtyw.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_046",
+        "title": "Boom",
+        "artist": "Anastacia",
+        "releaseYear": 2002,
+        "album": "Boom",
+        "appleMusicId": "1811457658",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/4d/74/664d746b-8509-7ab0-3882-2382012f7163/196872691986.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_047",
+        "title": "Lose Yourself",
+        "artist": "Eminem",
+        "releaseYear": 2002,
+        "album": "8 Mile (Music from and Inspired By the Motion Picture)",
+        "appleMusicId": "1440903439",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/08/23/fc/0823fcd9-cb44-695b-32bf-b3bf51d9f800/00606949351229.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_048",
+        "title": "Seven Nation Army",
+        "artist": "The White Stripes",
+        "releaseYear": 2003,
+        "album": "Elephant (Deluxe)",
+        "appleMusicId": "1675379764",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/b5/b9/48b5b90e-ba1e-08ff-1217-9e479afdad5d/196589901750.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_049",
+        "title": "Love Generation",
+        "artist": "Bob Sinclar",
+        "releaseYear": 2005,
+        "album": "Love Generation (Radio Edit) [feat. Gary Pine] - Single",
+        "appleMusicId": "1727362040",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/2f/b8/6e2fb8bd-ae48-657d-b510-a095ca171d7d/3596974549296_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_050",
+        "title": "An Tagen wie diesen",
+        "artist": "Fettes Brot",
+        "releaseYear": 2005,
+        "album": "Hitstory",
+        "appleMusicId": "1840328808",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/c9/f5/b2c9f553-c953-db2b-fca5-225ea1ef0a9d/4005902509794_3000.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_051",
+        "title": "Dieser Weg",
+        "artist": "Xavier Naidoo",
+        "releaseYear": 2005,
+        "album": "Danke Fürs Zuhören (Best Of)",
+        "appleMusicId": "1654044810",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ed/68/c7/ed68c77a-7659-3d0c-dd8f-35565370c111/886447712511.png/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_052",
+        "title": "Zeit, dass sich was dreht",
+        "artist": "Herbert Grönemeyer feat. Amadou & Mariam",
+        "releaseYear": 2006,
+        "album": "Zeit, dass sich was dreht (feat. Amadou & Mariam) - EP",
+        "appleMusicId": "716668990",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/b6/7e/78/b67e7851-0305-d6c3-3d5a-11cc3428835a/00094639135851.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_053",
+        "title": "Schwarz und Weiß",
+        "artist": "Oliver Pocher",
+        "releaseYear": 2006,
+        "album": "Bringt ihn heim - Single",
+        "appleMusicId": "1444579495",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/ca/91/bdca9153-95d2-060b-c536-a5c0fd5ca8f7/00602517685529.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_054",
+        "title": "Hips Don't Lie",
+        "artist": "Shakira feat. Wyclef Jean",
+        "releaseYear": 2006,
+        "album": "Oral Fixation, Vol. 2 (Expanded Edition)",
+        "appleMusicId": "1817217063",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/b5/8a/0db58a8b-7b17-dd53-3464-116a415d0f49/196872648836.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_055",
+        "title": "54, '74, '90, 2006",
+        "artist": "Sportfreunde Stiller",
+        "releaseYear": 2006,
+        "album": "You Have To Win Zweikampf (mit Verlängerung)",
+        "appleMusicId": "1629643058",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ff/e0/6f/ffe06fda-25a4-e30b-cb93-a660066d8b55/22UMGIM44048.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_056",
+        "title": "Chelsea Dagger",
+        "artist": "The Fratellis",
+        "releaseYear": 2006,
+        "album": "Costello Music",
+        "appleMusicId": "1440783311",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/03/1c/ff031c38-f38f-7382-e129-c7510a49c88e/00602517127074.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_057",
+        "title": "Viva la Vida",
+        "artist": "Coldplay",
+        "releaseYear": 2008,
+        "album": "Viva La Vida or Death and All His Friends",
+        "appleMusicId": "1122773680",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/aa/85/52aa851f-15b7-6322-f91f-df84b15b7b19/190295978044.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_058",
+        "title": "Can You Hear Me",
+        "artist": "Enrique Iglesias",
+        "releaseYear": 2008,
+        "album": "Can You Hear Me - EP",
+        "appleMusicId": "1452848759",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3a/9c/ae/3a9cae09-f1e2-deab-6446-c42952505c82/00602517749931.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_059",
+        "title": "Like a Hobo",
+        "artist": "Charlie Winston",
+        "releaseYear": 2009,
+        "album": "Hobo",
+        "appleMusicId": "1653236795",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9c/e2/74/9ce274f8-ea35-674d-601a-5235736a3a88/5037005000594_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_060",
+        "title": "Wavin' Flag",
+        "artist": "K'naan",
+        "releaseYear": 2009,
+        "album": "Wavin' Flag (Celebration Mix) - EP",
+        "appleMusicId": "1444452349",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/38/e8/59/38e859bb-21e9-9f89-01bc-67927c551e50/00602527418834.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_061",
+        "title": "Allez! Ola! Olé!",
+        "artist": "Jessy Matador",
+        "releaseYear": 2010,
+        "album": "Allez ola olé - Single",
+        "appleMusicId": "371272076",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cd/0d/02/cd0d024e-17d1-0e13-3e62-0be627b69a3b/mzi.zqzdagos.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_062",
+        "title": "Waka Waka (This Time for Africa)",
+        "artist": "Shakira",
+        "releaseYear": 2010,
+        "album": "Sale el Sol",
+        "appleMusicId": "888878529",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ec/15/38/ec1538d9-67b8-e561-6b11-bc5a266cba7c/886444681568.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_063",
+        "title": "Tage wie diese",
+        "artist": "Die Toten Hosen",
+        "releaseYear": 2012,
+        "album": "Tage wie diese - EP",
+        "appleMusicId": "507180915",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9a/55/3f/9a553fc7-b976-fc70-5118-8632f34f6c8f/825646600694.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_064",
+        "title": "Endless Summer",
+        "artist": "Oceana",
+        "releaseYear": 2012,
+        "album": "Endless Summer (Official Song EURO 2012)",
+        "appleMusicId": "520768045",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/56/5e/65/565e65c5-8e0b-2913-11cf-bd395467894f/4250330587108_1448.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_065",
+        "title": "Hall of Fame",
+        "artist": "The Script feat. will.i.am",
+        "releaseYear": 2012,
+        "album": "Hall of Fame (feat. will.i.am) - Single",
+        "appleMusicId": "551039502",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/52/0b/6d520bf2-5fe8-0121-7feb-8954e30f168e/886443531765.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_066",
+        "title": "Auf uns",
+        "artist": "Andreas Bourani",
+        "releaseYear": 2014,
+        "album": "Hey (Special Edition)",
+        "appleMusicId": "1440860869",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/a6/d5/71a6d5ad-61c1-9cd4-9085-521fa41dfddd/00602537837731.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_067",
+        "title": "We Are One (Ole Ola)",
+        "artist": "Pitbull feat. Jennifer Lopez & Claudia Leitte",
+        "releaseYear": 2014,
+        "album": "The 2014 FIFA World Cup™ Official Album: One Love, One Rhythm",
+        "appleMusicId": "853870746",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/83/83/fb/8383fbd8-d519-3bbb-fd5b-9416e9fbb406/886444557276.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_068",
+        "title": "La La La (Brazil 2014)",
+        "artist": "Shakira feat. Carlinhos Brown",
+        "releaseYear": 2014,
+        "album": "The 2014 FIFA World Cup™ Official Album: One Love, One Rhythm",
+        "appleMusicId": "853872923",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/83/83/fb/8383fbd8-d519-3bbb-fd5b-9416e9fbb406/886444557276.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_069",
+        "title": "This One's for You",
+        "artist": "David Guetta feat. Zara Larsson",
+        "releaseYear": 2016,
+        "album": "This One's for You (feat. Zara Larsson) [Official Song UEFA EURO 2016™] - Single",
+        "appleMusicId": "1066241620",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/88/49/3f/88493f01-2977-a3a6-0b1e-20625eec247b/dj.cfwmosxs.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_070",
+        "title": "Jeder für Jeden",
+        "artist": "Felix Jaehn & Herbert Grönemeyer",
+        "releaseYear": 2016,
+        "album": "Jeder für Jeden - Single",
+        "appleMusicId": "1444589789",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/01/e7/80/01e7804c-90cc-3736-3bca-f195041813dc/16UMGIM22201.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_071",
+        "title": "Chöre",
+        "artist": "Mark Forster",
+        "releaseYear": 2016,
+        "album": "TAPE",
+        "appleMusicId": "1096694871",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/c5/8b/55/c58b5520-4752-5cb5-3686-f43f094cd3e2/886445832143.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_072",
+        "title": "80 Millionen",
+        "artist": "Max Giesinger",
+        "releaseYear": 2016,
+        "album": "80 Millionen (EM Version) - Single",
+        "appleMusicId": "1437553417",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/d8/ec/afd8ec0d-5e90-9026-9866-939801f43337/4050538223217.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_073",
+        "title": "Believer",
+        "artist": "Imagine Dragons",
+        "releaseYear": 2017,
+        "album": "Evolve",
+        "appleMusicId": "1411628233",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_074",
+        "title": "Colors",
+        "artist": "Jason Derulo",
+        "releaseYear": 2018,
+        "album": "Colors - Single",
+        "appleMusicId": "1356224875",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/54/55/58/545558cd-d917-fb57-a8bc-ef64e914b832/054391951854.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_075",
+        "title": "Live It Up",
+        "artist": "Nicky Jam feat. Will Smith & Era Istrefi",
+        "releaseYear": 2018,
+        "album": "Live It Up (Official Song 2018 FIFA World Cup Russia) [feat. Will Smith & Era Istrefi] - Single",
+        "appleMusicId": "1388446741",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b8/dc/bb/b8dcbbd9-a8d0-7cf5-f05a-45504fe32e75/886447132029.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_076",
+        "title": "We Are the People",
+        "artist": "Martin Garrix feat. Bono & The Edge",
+        "releaseYear": 2021,
+        "album": "We Are the People (feat. Bono & The Edge) - Single",
+        "appleMusicId": "1563230054",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a7/40/1a/a7401aaa-4762-1127-09cd-46efc55abdcc/886449238385.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_077",
+        "title": "Dreamers",
+        "artist": "Jung Kook",
+        "releaseYear": 2022,
+        "album": "Dreamers (Music from the FiFA World Cup Qatar 2022 Official Soundtrack) - Single",
+        "appleMusicId": "1655441868",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/03/c2/c0/03c2c0d5-bb76-e143-847f-52ff6c4c808f/197089992972.png/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_078",
+        "title": "Tukoh Taka",
+        "artist": "Nicki Minaj, Maluma & Myriam Fares",
+        "releaseYear": 2022,
+        "album": "Tukoh Taka (Official FIFA Fan Festival™Anthem) [feat. FIFA Sound] - Single",
+        "appleMusicId": "1653032710",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/71/89/5a7189f8-644d-28bf-4129-ccecd6ceaccb/22UM1IM27896.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_079",
+        "title": "Hayya Hayya (Better Together)",
+        "artist": "Trinidad Cardona, Davido & Aisha",
+        "releaseYear": 2022,
+        "album": "Hayya Hayya (Better Together) [Music from the FIFA World Cup Qatar 2022 Official Soundtrack] - Single",
+        "appleMusicId": "1616734971",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bc/75/c8/bc75c8e7-ed9a-9741-cec7-246d2a22d4cf/22UMGIM32788.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "football"
+        ]
+      },
+      {
+        "id": "fuss_080",
+        "title": "Fire",
+        "artist": "MEDUZA, OneRepublic & Leony",
+        "releaseYear": 2024,
+        "album": "Fire (Official UEFA EURO 2024 Song) - Single",
+        "appleMusicId": "1742100679",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/c5/7f/7fc57f1b-495b-919a-7c60-d429d7679841/24UMGIM41616.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "football"
+        ]
+      }
+    ]
+  }
+}

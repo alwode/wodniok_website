@@ -1,0 +1,1575 @@
+{
+  "format": "hithistory-pack",
+  "schemaVersion": 1,
+  "verifiedByUser": true,
+  "integrityHash": "hh1:274a7a9196853f3def98d3a4a968754bc00b63e616c6279cdb8662ef487fc8dc",
+  "pack": {
+    "id": "official_danceparty_v1",
+    "name": "DanceParty",
+    "description": "120 ultimative Dancefloor- & Club-Hits von 70er-Disco über 90er-Eurodance bis zu aktuellen Club-Bangern (1976–2024).",
+    "authorName": "HitHistory Official",
+    "createdAt": "2026-12-03T13:30:00.000Z",
+    "songs": [
+      {
+        "id": "danc_001",
+        "title": "Dancing Queen",
+        "artist": "ABBA",
+        "releaseYear": 1976,
+        "album": "ABBA Gold: Greatest Hits (40th Anniversary Edition)",
+        "appleMusicId": "1440816837",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/f7/90/dcf790c3-7c63-f7b3-e57b-5a8747a8ebbe/14UMGIM11148.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_002",
+        "title": "Daddy Cool",
+        "artist": "Boney M.",
+        "releaseYear": 1976,
+        "album": "Daddy Cool",
+        "appleMusicId": "250734713",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/63/53/be635371-4905-7fd2-43d8-ab07d5a8dffb/mzi.nnfnjavr.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_003",
+        "title": "Disco Inferno",
+        "artist": "The Trammps",
+        "releaseYear": 1976,
+        "album": "Playlist: The Best of the Trammps",
+        "appleMusicId": "1121329085",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/9d/e4/f4/9de4f47f-a596-16b4-da75-34c4589cafbc/603497875351.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_004",
+        "title": "Yes Sir, I Can Boogie",
+        "artist": "Baccara",
+        "releaseYear": 1977,
+        "album": "Baccara: The Original Hits",
+        "appleMusicId": "313627630",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/d7/07/1b/mzi.lygdhgfk.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_005",
+        "title": "Stayin' Alive",
+        "artist": "Bee Gees",
+        "releaseYear": 1977,
+        "album": "The Ultimate Bee Gees",
+        "appleMusicId": "1445669633",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/94/a7/5f/94a75fd1-17da-3a38-42dc-c5e35bf56046/16UMGIM86639.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_006",
+        "title": "I Feel Love",
+        "artist": "Donna Summer",
+        "releaseYear": 1977,
+        "album": "I Remember Yesterday",
+        "appleMusicId": "1442959426",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/82/13/19/8213190b-60a9-95cd-9cc0-0948e08a085a/06UMGIM05259.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_007",
+        "title": "Follow Me",
+        "artist": "Amanda Lear",
+        "releaseYear": 1978,
+        "album": "Sweet Revenge",
+        "appleMusicId": "313088441",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/25/e5/c9/mzi.navzmgvt.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_008",
+        "title": "Rasputin",
+        "artist": "Boney M.",
+        "releaseYear": 1978,
+        "album": "Gold - 20 Super Hits",
+        "appleMusicId": "220139754",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/21/d9/4d/dj.ncdclret.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_009",
+        "title": "Le Freak",
+        "artist": "Chic",
+        "releaseYear": 1978,
+        "album": "Dance, Dance, Dance: The Best of Chic",
+        "appleMusicId": "301649381",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/49/e1/78/49e178f5-0d78-9ef5-4bc7-25a810dea995/dj.etkcfosv.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_010",
+        "title": "September",
+        "artist": "Earth, Wind & Fire",
+        "releaseYear": 1978,
+        "album": "Greatest Hits",
+        "appleMusicId": "1456444818",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/66/3b/5d663b1f-dcc9-030d-0cf1-fc5d344d391d/886447618448.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_011",
+        "title": "I Will Survive",
+        "artist": "Gloria Gaynor",
+        "releaseYear": 1978,
+        "album": "20th Century Masters - The Millennium Collection: The Best of Gloria Gaynor",
+        "appleMusicId": "1443818368",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/33/12/df/3312dfbf-2cd2-e149-1ccb-9688e2a60980/00731454913720.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_012",
+        "title": "Y.M.C.A.",
+        "artist": "Village People",
+        "releaseYear": 1978,
+        "album": "Millennium Party",
+        "appleMusicId": "504994461",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/a7/03/22/mzi.wafixwot.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_013",
+        "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+        "artist": "ABBA",
+        "releaseYear": 1979,
+        "album": "ABBA Gold: Greatest Hits (40th Anniversary Edition)",
+        "appleMusicId": "1440816980",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/f7/90/dcf790c3-7c63-f7b3-e57b-5a8747a8ebbe/14UMGIM11148.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_014",
+        "title": "Hot Stuff",
+        "artist": "Donna Summer",
+        "releaseYear": 1979,
+        "album": "Bad Girls",
+        "appleMusicId": "1425179373",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/a7/b0/66a7b03a-c02c-73c2-c7f2-f2afdf05a8dc/06UMGIM04498.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_015",
+        "title": "Funkytown",
+        "artist": "Lipps Inc.",
+        "releaseYear": 1979,
+        "album": "Mouth To Mouth",
+        "appleMusicId": "1552121134",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5b/8c/4c/5b8c4cd8-4d72-307f-da43-85dd8d9beb95/21UMGIM07561.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_016",
+        "title": "Don't Stop 'Til You Get Enough",
+        "artist": "Michael Jackson",
+        "releaseYear": 1979,
+        "album": "Off the Wall",
+        "appleMusicId": "186166292",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/fe/a3/0cfea324-57c1-d530-5248-9bb591bbd7bf/074643574525.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_017",
+        "title": "Call Me",
+        "artist": "Blondie",
+        "releaseYear": 1980,
+        "album": "Call Me - EP",
+        "appleMusicId": "716231650",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/72/73/8f/72738f62-d8a1-f1f9-e84d-244ff697d1db/13UABIM56926.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_018",
+        "title": "Celebration",
+        "artist": "Kool & The Gang",
+        "releaseYear": 1980,
+        "album": "Celebrate!",
+        "appleMusicId": "1444107530",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ad/28/93/ad2893b3-364e-70d4-96df-e991092fc562/06UMGIM01158.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_019",
+        "title": "Tainted Love",
+        "artist": "Soft Cell",
+        "releaseYear": 1981,
+        "album": "The Universal Masters Collection: Classic 80's",
+        "appleMusicId": "1442872989",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/51/af/1f51af2a-9ff3-0dd9-b441-51a89f200468/06UMGIM58949.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_020",
+        "title": "Sweet Dreams (Are Made of This)",
+        "artist": "Eurythmics",
+        "releaseYear": 1983,
+        "album": "Eurythmics: Greatest Hits",
+        "appleMusicId": "268544309",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/f6/4c/96/f64c9659-adf6-3256-1193-9e02bc14cc3a/dj.qmleubcf.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_021",
+        "title": "Flashdance... What a Feeling",
+        "artist": "Irene Cara",
+        "releaseYear": 1983,
+        "album": "What a Feelin' (Bonus Track Version)",
+        "appleMusicId": "280711410",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a6/89/fb/a689fb59-04a8-dd18-d4d4-94c0918f1463/3256.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_022",
+        "title": "Billie Jean",
+        "artist": "Michael Jackson",
+        "releaseYear": 1983,
+        "album": "Thriller",
+        "appleMusicId": "269573364",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_023",
+        "title": "Blue Monday",
+        "artist": "New Order",
+        "releaseYear": 1983,
+        "album": "Substance (2023 Expanded Reissue)",
+        "appleMusicId": "1706916906",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6d/0d/22/6d0d22ce-f67c-2195-eac9-79db5554b4da/5054197790454.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_024",
+        "title": "You Spin Me Round (Like a Record)",
+        "artist": "Dead or Alive",
+        "releaseYear": 1984,
+        "album": "You Spin Me Round - Single",
+        "appleMusicId": "316863628",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/b8/d4/e6/mzi.clnnsibh.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_025",
+        "title": "Self Control",
+        "artist": "Laura Branigan",
+        "releaseYear": 1984,
+        "album": "Self Control",
+        "appleMusicId": "332666166",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3f/28/ad/3f28ad3c-3dc9-7c5b-32f0-5b33eb647bf7/mzi.bnuysrxb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_026",
+        "title": "Like a Virgin",
+        "artist": "Madonna",
+        "releaseYear": 1984,
+        "album": "Like a Virgin",
+        "appleMusicId": "80815215",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8e/80/32/8e803264-c925-14dd-3412-2d7652c3df7b/mzi.wxptosaa.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_027",
+        "title": "Wake Me Up Before You Go-Go",
+        "artist": "Wham!",
+        "releaseYear": 1984,
+        "album": "The Final: 14 Greatest Hits (Deluxe Bonus Videos Edition)",
+        "appleMusicId": "477441973",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/28/31/bc2831e9-2646-098a-96c4-adc2e2c901bb/dj.tefnkxmm.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_028",
+        "title": "Take On Me",
+        "artist": "a-ha",
+        "releaseYear": 1985,
+        "album": "Hunting High and Low (Deluxe Edition)",
+        "appleMusicId": "380907765",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/e1/c8/mzi.ixgzfcmc.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_029",
+        "title": "Tarzan Boy",
+        "artist": "Baltimora",
+        "releaseYear": 1985,
+        "album": "Living In the Background",
+        "appleMusicId": "713600780",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/56/60/8e/56608e39-c720-4343-6ac2-5b2062075f5d/00094634036252.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_030",
+        "title": "Into the Groove",
+        "artist": "Madonna",
+        "releaseYear": 1985,
+        "album": "Angel - EP",
+        "appleMusicId": "1739865438",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/49/6f/6c496fa6-50d0-c5e6-3481-33c2401a653f/603497823475.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_031",
+        "title": "Cheri Cheri Lady",
+        "artist": "Modern Talking",
+        "releaseYear": 1985,
+        "album": "Back for Gold",
+        "appleMusicId": "1249274016",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/5e/99/5d/5e995de0-c115-05c1-57c8-ce0e5bd70a38/886446424491.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_032",
+        "title": "Pump Up the Volume",
+        "artist": "M|A|R|R|S",
+        "releaseYear": 1987,
+        "album": "Pump Up the Volume - EP",
+        "appleMusicId": "314596689",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/72/ea/81/72ea8137-e0c5-9a10-207b-fef013d2d071/652637170764.png/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_033",
+        "title": "Never Gonna Give You Up",
+        "artist": "Rick Astley",
+        "releaseYear": 1987,
+        "album": "3 Originals",
+        "appleMusicId": "1559523359",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/69/5b/e3/695be316-9ddf-7262-177c-e37edd599602/0888880777768.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_034",
+        "title": "I Wanna Dance with Somebody (Who Loves Me)",
+        "artist": "Whitney Houston",
+        "releaseYear": 1987,
+        "album": "The Ultimate Collection",
+        "appleMusicId": "266232820",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/6f/c1/0a/6fc10af1-5c33-bb2a-feeb-aad54d3a63da/886971770124.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_035",
+        "title": "Ride on Time",
+        "artist": "Black Box",
+        "releaseYear": 1989,
+        "album": "Dreamland",
+        "appleMusicId": "690357445",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/21/ad/3c/21ad3c4d-901a-734e-9177-62fa561bbfc8/887158543180_Cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_036",
+        "title": "Like a Prayer",
+        "artist": "Madonna",
+        "releaseYear": 1989,
+        "album": "Celebration (Deluxe Version)",
+        "appleMusicId": "1874757282",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/55/5c/33555c2f-df24-dd08-b680-d92473948262/603497804955.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_037",
+        "title": "Pump Up the Jam",
+        "artist": "Technotronic",
+        "releaseYear": 1989,
+        "album": "Pump Up the Jam",
+        "appleMusicId": "1440800296",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e7/44/13/e74413fd-065a-fb7a-e3b1-f0e273fc2e12/00602527036281.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_038",
+        "title": "Vogue",
+        "artist": "Madonna",
+        "releaseYear": 1990,
+        "album": "Celebration (Deluxe Video Edition)",
+        "appleMusicId": "329064703",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/68/95/50/6895502b-ed9e-2fcc-9187-8a0cca4371ba/dj.htbocgkz.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_039",
+        "title": "The Power",
+        "artist": "Snap!",
+        "releaseYear": 1990,
+        "album": "SNAP! The Power Greatest Hits (Deluxe Version)",
+        "appleMusicId": "6768601978",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/52/15/18521557-8c3e-6ae2-128a-ec3e706cbca9/4250344402015.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_040",
+        "title": "All That She Wants",
+        "artist": "Ace of Base",
+        "releaseYear": 1992,
+        "album": "The Sign (2015 Remastered Version)",
+        "appleMusicId": "959564061",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/42/59/8b/42598b61-bd54-aaa3-5280-d711569800b6/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_041",
+        "title": "More and More",
+        "artist": "Captain Hollywood Project",
+        "releaseYear": 1992,
+        "album": "More and More",
+        "appleMusicId": "1210884879",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/2f/50/b02f5063-1fae-1c4c-4d4f-491048549c9b/4250330528323.png/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_042",
+        "title": "It's My Life",
+        "artist": "Dr. Alban",
+        "releaseYear": 1992,
+        "album": "One Love",
+        "appleMusicId": "1614485758",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/4e/95/ba4e9574-00dd-c45e-6266-6ced2615c32d/0859381174134.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_043",
+        "title": "Rhythm Is a Dancer",
+        "artist": "Snap!",
+        "releaseYear": 1992,
+        "album": "The Madman's Return",
+        "appleMusicId": "1437353059",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/65/41/b865413a-d80a-96af-f042-a82e4aa36ac1/4050538293401.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_044",
+        "title": "No Limit",
+        "artist": "2 Unlimited",
+        "releaseYear": 1993,
+        "album": "No Limits",
+        "appleMusicId": "1537984200",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4f/6e/ee/4f6eeea0-e2c6-2222-64f6-59225c244676/5411585010127.png/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_045",
+        "title": "The Rhythm of the Night",
+        "artist": "Corona",
+        "releaseYear": 1993,
+        "album": "The Rhythm of the Night",
+        "appleMusicId": "6786652238",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/e5/5c/d6e55c3c-6940-f1f1-ef9e-9b2457d2a70a/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_046",
+        "title": "Mr. Vain",
+        "artist": "Culture Beat",
+        "releaseYear": 1993,
+        "album": "Serenity",
+        "appleMusicId": "505455655",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e0/1d/08/e01d0889-6a71-6ee3-2d73-93ad352b1621/mzi.ytgznrel.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_047",
+        "title": "Sing Hallelujah!",
+        "artist": "Dr. Alban",
+        "releaseYear": 1993,
+        "album": "The Ultimate Collection 1990-2014",
+        "appleMusicId": "880954193",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/ca/6a/baca6ab9-9a6d-9318-77a5-714dd3088f72/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_048",
+        "title": "What Is Love",
+        "artist": "Haddaway",
+        "releaseYear": 1993,
+        "album": "The Album",
+        "appleMusicId": "1731434189",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/87/2a/ec872adf-3723-ccf6-22eb-9942ece974fb/4250282801116.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_049",
+        "title": "Show Me Love",
+        "artist": "Robin S.",
+        "releaseYear": 1993,
+        "album": "Show Me Love",
+        "appleMusicId": "301002607",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8f/fc/e8/8ffce812-173c-5d0d-a264-07f81247c212/mzi.cdsdlqei.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_050",
+        "title": "Sweet Dreams",
+        "artist": "La Bouche",
+        "releaseYear": 1994,
+        "album": "La Bouche: Greatest Hits",
+        "appleMusicId": "215933316",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/db/f6/87dbf645-5553-d015-ae9c-66f8fd09948e/886970428521.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_051",
+        "title": "Cotton Eye Joe",
+        "artist": "Rednex",
+        "releaseYear": 1994,
+        "album": "Cotton Eye Joe (Reloaded) - Single",
+        "appleMusicId": "1690701916",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/10/c4/ee10c40a-925b-3292-6815-4fa0403c929e/23UMGIM61181.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_052",
+        "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+        "artist": "Scatman John",
+        "releaseYear": 1994,
+        "album": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop) - EP",
+        "appleMusicId": "330235641",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/98/21/7d/98217d06-8681-cede-5e54-4f23856f1707/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_053",
+        "title": "Hyper Hyper",
+        "artist": "Scooter",
+        "releaseYear": 1994,
+        "album": "20 Years Of Hardcore (Remastered)",
+        "appleMusicId": "1674664021",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9b/b7/72/9bb77286-afe8-688f-0255-1072bd255aa1/22UM1IM39581.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_054",
+        "title": "Saturday Night",
+        "artist": "Whigfield",
+        "releaseYear": 1994,
+        "album": "Whigfield",
+        "appleMusicId": "120152901",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/c2/50/c1/mzi.wbbpnfci.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_055",
+        "title": "Insomnia",
+        "artist": "Faithless",
+        "releaseYear": 1995,
+        "album": "Reverence (Bonus Track Version)",
+        "appleMusicId": "557828921",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e7/d6/2d/e7d62d5f-190c-e644-c628-117e14e6db5a/888880789198.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_056",
+        "title": "Be My Lover",
+        "artist": "La Bouche",
+        "releaseYear": 1995,
+        "album": "La Bouche: Greatest Hits",
+        "appleMusicId": "215933368",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/db/f6/87dbf645-5553-d015-ae9c-66f8fd09948e/886970428521.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_057",
+        "title": "Children",
+        "artist": "Robert Miles",
+        "releaseYear": 1995,
+        "album": "Dreamland",
+        "appleMusicId": "1499501875",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/06/b8/5606b8b2-d9af-78e6-16d0-b8ea543680f6/DBX002.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_058",
+        "title": "Freed from Desire",
+        "artist": "Gala",
+        "releaseYear": 1996,
+        "album": "Come Into My Life (10th Anniversary)",
+        "appleMusicId": "287592533",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/a3/33/70a333a9-29d8-bfde-fe2d-79d2a9a72518/mzi.hroawrfd.tif/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_059",
+        "title": "Coco Jamboo",
+        "artist": "Mr. President",
+        "releaseYear": 1996,
+        "album": "Coco Jamboo",
+        "appleMusicId": "1877135727",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/77/53/99775360-7cfe-a7c6-7100-b96bfe605203/5026854678412.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_060",
+        "title": "Barbie Girl",
+        "artist": "Aqua",
+        "releaseYear": 1997,
+        "album": "Barbie Girl - Single",
+        "appleMusicId": "1443758761",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/77/57/ba/7757ba77-0163-a195-950b-95786aa7a90e/17UMGIM98492.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_061",
+        "title": "Around the World",
+        "artist": "Daft Punk",
+        "releaseYear": 1997,
+        "album": "Homework",
+        "appleMusicId": "696886431",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/34/8d/c7/348dc71c-d75e-9baf-671a-994e9e74b018/dj.pimdxdmf.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_062",
+        "title": "9 PM (Till I Come)",
+        "artist": "ATB",
+        "releaseYear": 1998,
+        "album": "9 PM (Till I Come)",
+        "appleMusicId": "350475463",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/2b/5b/242b5b14-15dd-5de8-be5a-060da6585479/mzi.rophxfnq.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_063",
+        "title": "Believe",
+        "artist": "Cher",
+        "releaseYear": 1998,
+        "album": "Believe",
+        "appleMusicId": "73273491",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bb/90/f3/bb90f392-b78d-f180-ba6b-f04d2d1e62fd/s05.kfnyrece.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_064",
+        "title": "Blue (Da Ba Dee)",
+        "artist": "Eiffel 65",
+        "releaseYear": 1998,
+        "album": "Blue (Da Ba Dee) - Single",
+        "appleMusicId": "257425447",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a9/ec/b3/a9ecb373-0ea0-4117-9a68-03f513bae597/mzi.iwxdpjun.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_065",
+        "title": "How Much Is the Fish?",
+        "artist": "Scooter",
+        "releaseYear": 1998,
+        "album": "Jumping All over the World - Whatever You Want",
+        "appleMusicId": "1720166716",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c6/80/e9/c680e924-2afc-8d3d-b9d6-fcbd4208d485/22UM1IM40931.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_066",
+        "title": "Boom, Boom, Boom, Boom!!",
+        "artist": "Vengaboys",
+        "releaseYear": 1998,
+        "album": "Boom, Boom, Boom, Boom!! - Single",
+        "appleMusicId": "1631123484",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/26/b6/b4/26b6b4fb-7450-dfa0-b2fe-677fdc6ef824/22UMGIM63655.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_067",
+        "title": "One More Time",
+        "artist": "Daft Punk",
+        "releaseYear": 2000,
+        "album": "One More Time - Single",
+        "appleMusicId": "697402071",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5d/7c/8e/5d7c8e84-9e75-0e06-8876-f98c13df1694/dj.mpyxowas.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_068",
+        "title": "Lady (Hear Me Tonight)",
+        "artist": "Modjo",
+        "releaseYear": 2000,
+        "album": "Modjo Band (Remastered)",
+        "appleMusicId": "692624954",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/35/36/01/353601a7-cf44-f617-d177-64ced4f8901b/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_069",
+        "title": "Groovejet (If This Ain't Love)",
+        "artist": "Spiller feat. Sophie Ellis-Bextor",
+        "releaseYear": 2000,
+        "album": "Groovejet (If This Ain't Love) [feat. Sophie Ellis-Bextor] - EP",
+        "appleMusicId": "1783967956",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/f6/84/c4f68430-2ce7-e0d4-8f1e-f0b553936999/826194547295.png/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_070",
+        "title": "Can't Get You Out of My Head",
+        "artist": "Kylie Minogue",
+        "releaseYear": 2001,
+        "album": "Fever",
+        "appleMusicId": "697415308",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/59/21/c65921f4-3369-ccbe-c439-26fd70075db4/724354336850.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_071",
+        "title": "Murder on the Dancefloor",
+        "artist": "Sophie Ellis-Bextor",
+        "releaseYear": 2001,
+        "album": "Nu Pop - EP",
+        "appleMusicId": "1442401776",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/20/90/10/20901098-c812-792c-d09b-11f670a704a4/06UMGIM73301.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_072",
+        "title": "Moonlight Shadow",
+        "artist": "Groove Coverage",
+        "releaseYear": 2002,
+        "album": "Moonlight Shadow",
+        "appleMusicId": "454161921",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/71/22/fe/7122fe39-956d-a29d-e35e-52459210c710/mzi.cclrdyzu.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_073",
+        "title": "Dragostea Din Tei",
+        "artist": "O-Zone",
+        "releaseYear": 2003,
+        "album": "DiscO-Zone",
+        "appleMusicId": "1573309498",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bc/4c/9b/bc4c9ba4-e437-2e28-bcc6-154d489b3ac2/6420565323569.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_074",
+        "title": "Call on Me",
+        "artist": "Eric Prydz",
+        "releaseYear": 2004,
+        "album": "Die Mega Discothekenhits",
+        "appleMusicId": "1460254782",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/eb/89/ac/eb89ac98-b7be-eb09-dbfc-83aa98b5475f/886446978659.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_075",
+        "title": "Everytime We Touch",
+        "artist": "Cascada",
+        "releaseYear": 2005,
+        "album": "Platinum",
+        "appleMusicId": "413633448",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/e1/a2/5c/mzi.swnqmcjj.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_076",
+        "title": "Hung Up",
+        "artist": "Madonna",
+        "releaseYear": 2005,
+        "album": "Confessions on a Dance Floor",
+        "appleMusicId": "91989806",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/5a/e8/245ae865-c767-310b-c8ee-6b3a05e43fd4/dj.hgvybcjz.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_077",
+        "title": "World, Hold On",
+        "artist": "Bob Sinclar feat. Steve Edwards",
+        "releaseYear": 2006,
+        "album": "World, Hold On (feat. Steve Edwards) - Single",
+        "appleMusicId": "1735757174",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/0b/4f/150b4f9c-26c2-37a0-d44e-16af7e762e95/3596974616899_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_078",
+        "title": "Destination Calabria",
+        "artist": "Alex Gaudino feat. Crystal Waters",
+        "releaseYear": 2007,
+        "album": "Destination Calabria (feat. Crystal Waters)",
+        "appleMusicId": "348366650",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/01/67/2f/01672f1a-03b7-ed4b-ff4b-6ec1846c8163/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_079",
+        "title": "Infinity 2008",
+        "artist": "Guru Josh Project",
+        "releaseYear": 2008,
+        "album": "FM1 Clubmix, Vol. 1 (Mixed by DJ Danton)",
+        "appleMusicId": "1185936872",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music91/v4/3f/65/95/3f65950e-b290-3b8a-e0c9-83fbcbeb2748/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_080",
+        "title": "Just Dance",
+        "artist": "Lady Gaga",
+        "releaseYear": 2008,
+        "album": "The Fame Monster (Deluxe Edition)",
+        "appleMusicId": "1476727861",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/98/88/1b9888da-6a1f-bff0-ec03-518f445019f6/19UMGIM73435.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_081",
+        "title": "Poker Face",
+        "artist": "Lady Gaga",
+        "releaseYear": 2008,
+        "album": "Poker Face (Remixes) - EP",
+        "appleMusicId": "1444401035",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/66/5c/c9/665cc9d6-5369-9459-07a0-d04376272cec/00602517959439.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_082",
+        "title": "I Gotta Feeling",
+        "artist": "Black Eyed Peas",
+        "releaseYear": 2009,
+        "album": "The Beginning & The Best of the E.N.D. (Mega-Deluxe Version)",
+        "appleMusicId": "1440733919",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/68/67/2f/68672fbe-381d-a452-cf2a-4bc51a126fbb/10UMGIM29127.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_083",
+        "title": "Sexy Bitch",
+        "artist": "David Guetta feat. Akon",
+        "releaseYear": 2009,
+        "album": "One Love (Club Version)",
+        "appleMusicId": "726376576",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/cd/89/dbcd89aa-5df8-7a6f-56f4-972279e130cd/5099960679154.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_084",
+        "title": "When Love Takes Over",
+        "artist": "David Guetta feat. Kelly Rowland",
+        "releaseYear": 2009,
+        "album": "When Love Takes Over (feat. Kelly Rowland)",
+        "appleMusicId": "699843064",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b3/d6/98/b3d698f8-9169-f7f1-dbbd-fbfc5d19516b/5099996406557.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_085",
+        "title": "Stereo Love",
+        "artist": "Edward Maya & Vika Jigulina",
+        "releaseYear": 2009,
+        "album": "Stereo Love (feat. Vika Jigulina)",
+        "appleMusicId": "1593095075",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/23/f0/cf/23f0cffe-c599-9f0d-4b6e-c673f2e33d0f/6420565345820.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_086",
+        "title": "Barbra Streisand",
+        "artist": "Duck Sauce",
+        "releaseYear": 2010,
+        "album": "Barbra Streisand - EP",
+        "appleMusicId": "398141939",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/79/50/25/mzi.wsjqklzn.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_087",
+        "title": "We No Speak Americano",
+        "artist": "Yolanda Be Cool & DCUP",
+        "releaseYear": 2010,
+        "album": "We No Speak Americano - Single",
+        "appleMusicId": "1381310670",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ca/5f/a0/ca5fa0e5-44c6-98cc-9357-0924d58e6f81/SWEATDS026R.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_088",
+        "title": "Levels",
+        "artist": "Avicii",
+        "releaseYear": 2011,
+        "album": "Levels - EP",
+        "appleMusicId": "1440787349",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/38/43/67384338-9ed7-fc68-5927-93f1fcf4705d/11UMGIM36900.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_089",
+        "title": "Titanium",
+        "artist": "David Guetta feat. Sia",
+        "releaseYear": 2011,
+        "album": "Nothing But the Beat Ultimate",
+        "appleMusicId": "726390516",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f0/a4/2c/f0a42c10-829c-8b84-7ac2-271f45d4687e/dj.zykhivrk.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_090",
+        "title": "Party Rock Anthem",
+        "artist": "LMFAO",
+        "releaseYear": 2011,
+        "album": "Sorry for Party Rocking (Tour Edition)",
+        "appleMusicId": "1445840683",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/91/b0/e191b01e-4c62-ff1a-9813-08c858008aa1/11UMGIM14032.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_091",
+        "title": "We Found Love",
+        "artist": "Rihanna feat. Calvin Harris",
+        "releaseYear": 2011,
+        "album": "Talk That Talk (Deluxe)",
+        "appleMusicId": "1443062439",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ae/46/51/ae465169-b0a4-3c10-42a0-63e4448d1508/16UMGIM59230.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_092",
+        "title": "Euphoria",
+        "artist": "Loreen",
+        "releaseYear": 2012,
+        "album": "Heal",
+        "appleMusicId": "568114160",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/05/79/c9057908-6d9c-afa6-bdf3-88846881a6df/825646544554.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_093",
+        "title": "Don't You Worry Child",
+        "artist": "Swedish House Mafia",
+        "releaseYear": 2012,
+        "album": "Don't You Worry Child (feat. John Martin) - EP",
+        "appleMusicId": "6798736832",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/a0/33/7aa0335b-167b-c15a-fcac-22e22ed2ea03/5099997933755.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_094",
+        "title": "Wake Me Up",
+        "artist": "Avicii",
+        "releaseYear": 2013,
+        "album": "True",
+        "appleMusicId": "1440872929",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/5b/1e/185b1ef5-5d97-19d8-aebf-8e29e41874ef/13UAAIM59255.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_095",
+        "title": "Get Lucky",
+        "artist": "Daft Punk feat. Pharrell Williams",
+        "releaseYear": 2013,
+        "album": "Get Lucky (feat. Pharrell Williams) [Radio Edit] - Single",
+        "appleMusicId": "636968288",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/da/5a/1cda5a7d-90ad-8643-efb2-7641afb13418/886443973442.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_096",
+        "title": "Waves",
+        "artist": "Mr. Probz",
+        "releaseYear": 2013,
+        "album": "Against the Stream - EP",
+        "appleMusicId": "1532430833",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f1/c7/52/f1c75287-9189-e000-2ed5-3c3492af02f9/886446504933.png/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_097",
+        "title": "Prayer in C",
+        "artist": "Lilly Wood and the Prick & Robin Schulz",
+        "releaseYear": 2014,
+        "album": "Prayer in C (5th Anniversary Rework) - Single",
+        "appleMusicId": "1465751570",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bd/7e/e6/bd7ee6bc-e8a9-3496-4282-515ea1ebbf18/190295408046.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_098",
+        "title": "Faded",
+        "artist": "Alan Walker",
+        "releaseYear": 2015,
+        "album": "Faded - EP",
+        "appleMusicId": "1196294581",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0d/a3/1a/0da31af7-d0ff-9bee-c427-1b6d0336f6fc/886446321981.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_099",
+        "title": "Don't Be So Shy",
+        "artist": "Imany",
+        "releaseYear": 2015,
+        "album": "Sous les jupes des filles (Original Motion Picture Soundtrack)",
+        "appleMusicId": "1559516568",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/a9/85/8ca985db-4096-f06f-68eb-3dff91decbc7/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_100",
+        "title": "Lean On",
+        "artist": "Major Lazer & DJ Snake feat. MØ",
+        "releaseYear": 2015,
+        "album": "Lean On (feat. MØ & DJ Snake) - Single",
+        "appleMusicId": "1330576869",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/25/c3/2f/25c32f7a-6f42-e546-5eb1-f1ad030a9715/5060421561127_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_101",
+        "title": "Sugar",
+        "artist": "Robin Schulz feat. Francesco Yates",
+        "releaseYear": 2015,
+        "album": "Sugar",
+        "appleMusicId": "1016008710",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/9f/4a/fe9f4a6c-694e-dd9c-4b7b-80a0ea5efae4/dj.rbldvtin.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_102",
+        "title": "This Is What You Came For",
+        "artist": "Calvin Harris feat. Rihanna",
+        "releaseYear": 2016,
+        "album": "This Is What You Came For - Single",
+        "appleMusicId": "1108212668",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/59/57/a6/5957a66e-fb10-4065-5739-7c54236339e4/886445857290.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_103",
+        "title": "One Kiss",
+        "artist": "Calvin Harris & Dua Lipa",
+        "releaseYear": 2018,
+        "album": "One Kiss - Single",
+        "appleMusicId": "1364709436",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/2a/7b/912a7bdb-c2f6-b887-9392-49728fece0df/886447044360.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_104",
+        "title": "In My Mind",
+        "artist": "Dynoro & Gigi D'Agostino",
+        "releaseYear": 2018,
+        "album": "In My Mind - Single",
+        "appleMusicId": "1390113209",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/22/f5/c7/22f5c7b1-e325-2f4f-fde3-15e69d3eeed1/886447134757.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_105",
+        "title": "Piece of Your Heart",
+        "artist": "MEDUZA feat. Goodboys",
+        "releaseYear": 2019,
+        "album": "Piece Of Your Heart - Single",
+        "appleMusicId": "1449911564",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/91/91/73919124-0dc7-df05-e978-c1481d0ef44e/18UMGIM85201.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_106",
+        "title": "Ride It",
+        "artist": "Regard",
+        "releaseYear": 2019,
+        "album": "Ride It - Single",
+        "appleMusicId": "1472026722",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/ff/95/d1ff954f-9662-4b35-b4d6-c4349ccfb6dc/886447846674.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_107",
+        "title": "Roses (Imanbek Remix)",
+        "artist": "SAINt JHN",
+        "releaseYear": 2019,
+        "album": "Roses (Imanbek Remix) - Single",
+        "appleMusicId": "1503352392",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/55/e6/e1/55e6e149-15ad-d343-6645-e9fab2a21d55/886448250906.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_108",
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "releaseYear": 2019,
+        "album": "After Hours",
+        "appleMusicId": "1499386265",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2b/b9/fe/2bb9fef5-d7f3-8345-25a9-db0e79fde4e4/20UMGIM11048.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_109",
+        "title": "Breaking Me",
+        "artist": "Topic & A7S",
+        "releaseYear": 2019,
+        "album": "Breaking Me - Single",
+        "appleMusicId": "1490348552",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/31/f5/c6/31f5c650-8439-c8b1-e64e-e7e95b4d458c/19UM1IM02929.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_110",
+        "title": "Physical",
+        "artist": "Dua Lipa",
+        "releaseYear": 2020,
+        "album": "Physical (feat. Hwa Sa) - Single",
+        "appleMusicId": "1502751709",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/95/7f/06/957f0647-0ea5-d0ed-7fe6-c4772b9010ea/20UMGIM19550.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_111",
+        "title": "The Business",
+        "artist": "Tiësto",
+        "releaseYear": 2020,
+        "album": "The Business - Single",
+        "appleMusicId": "1532019310",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/81/b8/cf81b800-bc37-cb1e-008e-a1211ce21d19/075679803429.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_112",
+        "title": "Cold Heart (PNAU Remix)",
+        "artist": "Elton John & Dua Lipa",
+        "releaseYear": 2021,
+        "album": "Cold Heart (PNAU Remix) - Single",
+        "appleMusicId": "1578986673",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ec/2f/92/ec2f929f-e7ea-b291-42d7-75081bd808a1/21UMGIM68484.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_113",
+        "title": "Friday",
+        "artist": "Riton & Nightcrawlers feat. Mufasa & Hypeman",
+        "releaseYear": 2021,
+        "album": "Friday (feat. Mufasa & Hypeman) [Dopamine Re-Edit] - Single",
+        "appleMusicId": "1544962737",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/a5/5f/f8a55f83-f755-524c-aa9e-fd6a039e34e7/886448989318.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_114",
+        "title": "I'm Good (Blue)",
+        "artist": "David Guetta & Bebe Rexha",
+        "releaseYear": 2022,
+        "album": "I'm Good (Blue) - Single",
+        "appleMusicId": "1642788728",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/32/d2/9c/32d29c8a-e0a2-a629-7889-23c12ead0595/5054197344749.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_115",
+        "title": "Ferrari",
+        "artist": "James Hype & Miggy Dela Rosa",
+        "releaseYear": 2022,
+        "album": "Ferrari - Single",
+        "appleMusicId": "1617280597",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a9/02/ca/a902ca66-530d-d678-077c-17d9da7533ef/22UMGIM36635.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_116",
+        "title": "Miracle",
+        "artist": "Calvin Harris & Ellie Goulding",
+        "releaseYear": 2023,
+        "album": "Miracle - Single",
+        "appleMusicId": "1673798699",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/3b/3c/663b3cbf-4fdc-3806-e6e4-8a61c8a84ec0/196589934475.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_117",
+        "title": "Stumblin' In",
+        "artist": "CYRIL",
+        "releaseYear": 2023,
+        "album": "Stumblin' In - Single",
+        "appleMusicId": "1716033386",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d2/f7/7a/d2f77a84-6a4b-81fc-f678-c482ec64fffa/5054197910432.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_118",
+        "title": "Houdini",
+        "artist": "Dua Lipa",
+        "releaseYear": 2023,
+        "album": "Houdini - Single",
+        "appleMusicId": "1715337251",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/59/ff/6c59ffc2-2d06-2774-4d89-fc97016c1f06/23UM1IM46616.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_119",
+        "title": "Padam Padam",
+        "artist": "Kylie Minogue",
+        "releaseYear": 2023,
+        "album": "Tension (Deluxe)",
+        "appleMusicId": "1693600095",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ce/2f/80/ce2f8070-8267-8763-a281-4b7062872d9a/4050538925289.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      },
+      {
+        "id": "danc_120",
+        "title": "Pedro",
+        "artist": "Jaxomy, Agatino Romero & Raffaella Carrà",
+        "releaseYear": 2024,
+        "album": "Pedro - Single",
+        "appleMusicId": "1736776071",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/78/d8/7078d812-3ab7-2a74-41b4-44f179be8973/196871959841.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "dance"
+        ]
+      }
+    ]
+  }
+}

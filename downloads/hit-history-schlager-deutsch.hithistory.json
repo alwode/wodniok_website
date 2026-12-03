@@ -1,0 +1,1575 @@
+{
+  "format": "hithistory-pack",
+  "schemaVersion": 1,
+  "verifiedByUser": true,
+  "integrityHash": "hh1:d01a454a61ae8316496c4a329501fe5f5a05299ddefe24d114876a4e28c9b8ad",
+  "pack": {
+    "id": "official_schlager_deutsch_v1",
+    "name": "Schlager Deutsch",
+    "description": "120 deutsche Schlager-Klassiker & moderne Popschlager von 1955 bis 2024 – mit verifiziertem Originaljahr und geprüfter 30-Sekunden-Hörprobe.",
+    "authorName": "HitHistory Official",
+    "createdAt": "2026-12-03T13:30:00.000Z",
+    "songs": [
+      {
+        "id": "schl_001",
+        "title": "Ganz Paris träumt von der Liebe",
+        "artist": "Caterina Valente",
+        "releaseYear": 1955,
+        "album": "Caterina Valente, Vol. 1",
+        "appleMusicId": "468852170",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/bb/da/7c/mzi.pzfhymxc.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_002",
+        "title": "Cindy, oh Cindy",
+        "artist": "Margot Eskens",
+        "releaseYear": 1957,
+        "album": "Schlagerjuwelen: Margot Eskens - Ihre großen Erfolge",
+        "appleMusicId": "1442558646",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e8/d9/b9/e8d9b9b6-26d7-497d-e985-16d87630f7c7/00602517477193.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_003",
+        "title": "Siebenmal in der Woche",
+        "artist": "Vico Torriani",
+        "releaseYear": 1957,
+        "album": "Die schöne Zeit der Filmschlager, Vol. 2",
+        "appleMusicId": "1508142890",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e5/2f/cd/e52fcd50-55b8-85e8-2c25-06d3e8ab8ede/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_004",
+        "title": "Der lachende Vagabund",
+        "artist": "Fred Bertelmann",
+        "releaseYear": 1958,
+        "album": "Der lachende Vagabund",
+        "appleMusicId": "634741549",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/25/57/58/25575825-4923-3ce9-2cc0-07fd4c91d89d/887845365699.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_005",
+        "title": "Am Tag als der Regen kam",
+        "artist": "Dalida",
+        "releaseYear": 1959,
+        "album": "Ü60",
+        "appleMusicId": "1222009072",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/c7/6f/fdc76f1b-eac0-8e64-0216-1b0ad9512b67/N28167.jpg/500x500bb.jpg",
+        "tags": [
+          "1950s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_006",
+        "title": "Wir wollen niemals auseinandergehn",
+        "artist": "Heidi Brühl",
+        "releaseYear": 1960,
+        "album": "Goldene Schlager Evergreens",
+        "appleMusicId": "1442574560",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4f/dd/e1/4fdde16d-2dd8-df6f-858b-e9419366ad29/16UMGIM27565.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_007",
+        "title": "Ein Schiff wird kommen",
+        "artist": "Lale Andersen",
+        "releaseYear": 1960,
+        "album": "Wirtschaftswunder-Stars: Lale Andersen \"Die Fischer von Langeoog\" (Remastered 2017) [2017 Remaster]",
+        "appleMusicId": "1259423679",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/e0/c5/fde0c556-4cd7-78af-af91-bf1089644cc9/4040741030658.png/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_008",
+        "title": "Seemann (Deine Heimat ist das Meer)",
+        "artist": "Lolita",
+        "releaseYear": 1960,
+        "album": "Heimweh",
+        "appleMusicId": "1444026099",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/38/9f/9e389fc7-d260-2145-0b06-89e151c9d0a8/00602498681015.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_009",
+        "title": "Kalkutta liegt am Ganges",
+        "artist": "Vico Torriani",
+        "releaseYear": 1960,
+        "album": "Kalkutta liegt am Ganges (Digitally Remastered) - Single",
+        "appleMusicId": "423852838",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/9a/14/17/mzi.ndcebsmv.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_010",
+        "title": "Ramona",
+        "artist": "Blue Diamonds",
+        "releaseYear": 1961,
+        "album": "Die Schlagerparade - Tophits der 50er & 60er",
+        "appleMusicId": "906357781",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e4/c4/35/e4c43500-0d0f-fb51-8571-c6bb1147cf0a/zyx_59015-2.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_011",
+        "title": "Der Mann im Mond",
+        "artist": "Gus Backus",
+        "releaseYear": 1961,
+        "album": "Rote Lippen soll man küssen",
+        "appleMusicId": "1550690211",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/5f/e0/b55fe02b-e148-9f7d-e973-50324dad77bc/4059473321354_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_012",
+        "title": "Weiße Rosen aus Athen",
+        "artist": "Nana Mouskouri",
+        "releaseYear": 1961,
+        "album": "Weiße Rosen aus Athen",
+        "appleMusicId": "525401986",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/65/80/a7/6580a7ee-ac1f-cbe0-97d6-0e5d7e8532e3/886788901629.tif/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_013",
+        "title": "Zwei kleine Italiener",
+        "artist": "Conny Froboess",
+        "releaseYear": 1962,
+        "album": "Zwei kleine Italiener",
+        "appleMusicId": "607170581",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4d/d9/09/4dd90992-0bea-52c3-0f67-2d7246ccca2c/4260180618006_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_014",
+        "title": "Heißer Sand",
+        "artist": "Mina",
+        "releaseYear": 1962,
+        "album": "Heißer Sand - EP",
+        "appleMusicId": "905744703",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/14/5a/33/145a33c7-4cd1-39b0-b9ae-087677c18f1b/4260320871841_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_015",
+        "title": "Junge, komm bald wieder",
+        "artist": "Freddy Quinn",
+        "releaseYear": 1963,
+        "album": "Masterpieces presents Freddy Quinn: Junge, komm bald wieder / La Paloma / Der Legionär (3 Greatest Hits) - Single",
+        "appleMusicId": "893791044",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/b8/21/20/b82120a6-fafe-7aae-1b31-3a5b2f08a9c4/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_016",
+        "title": "Schuld war nur der Bossa Nova",
+        "artist": "Manuela",
+        "releaseYear": 1963,
+        "album": "Schuld war nur der Bossa Nova",
+        "appleMusicId": "268480792",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/aa/82/4f/mzi.thdjskoc.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_017",
+        "title": "Liebeskummer lohnt sich nicht",
+        "artist": "Siw Malmkvist",
+        "releaseYear": 1964,
+        "album": "Siw Malmkvist",
+        "appleMusicId": "783669249",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/8e/62/21/8e622124-6889-3ae8-c4a8-6ab9ed499bcd/4041753323042_1448.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_018",
+        "title": "Marmor, Stein und Eisen bricht",
+        "artist": "Drafi Deutscher",
+        "releaseYear": 1965,
+        "album": "Ich find‘ Schlager toll",
+        "appleMusicId": "1442556271",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1f/22/89/1f2289e2-3e2b-7381-a0c7-49b21ead96ab/00602567142447.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_019",
+        "title": "Mit 17 hat man noch Träume",
+        "artist": "Peggy March",
+        "releaseYear": 1965,
+        "album": "Die grosse Schlagerparade",
+        "appleMusicId": "458698310",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features2/v4/55/7b/df/557bdf90-626a-b45b-b0da-49ab851a2b22/dj.iaphaekh.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_020",
+        "title": "Du bist nicht allein",
+        "artist": "Roy Black",
+        "releaseYear": 1965,
+        "album": "Du bist nicht allein - Hits und Perlen",
+        "appleMusicId": "1442532285",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ab/fc/ed/abfced9d-402e-873c-60f0-1303bea76f45/00602527805214.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_021",
+        "title": "Siebzehn Jahr, blondes Haar",
+        "artist": "Udo Jürgens",
+        "releaseYear": 1965,
+        "album": "Best of Udo Jürgens",
+        "appleMusicId": "331871845",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3b/cc/1c/3bcc1c4c-f77f-4e57-fee5-99cba46d9bcf/mzi.eenmrrlb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_022",
+        "title": "Ganz in Weiß",
+        "artist": "Roy Black",
+        "releaseYear": 1966,
+        "album": "Große Erfolge",
+        "appleMusicId": "1504651094",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f7/b5/f2/f7b5f2bf-6285-9bec-a604-a0f5ec4a31f0/9010375001756_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_023",
+        "title": "Merci Chérie",
+        "artist": "Udo Jürgens",
+        "releaseYear": 1966,
+        "album": "Best of Udo Jürgens",
+        "appleMusicId": "331871852",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3b/cc/1c/3bcc1c4c-f77f-4e57-fee5-99cba46d9bcf/mzi.eenmrrlb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_024",
+        "title": "Mama",
+        "artist": "Heintje",
+        "releaseYear": 1967,
+        "album": "Hitstory",
+        "appleMusicId": "184798798",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/22/7c/88/mzi.dbklzmwm.tif/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_025",
+        "title": "Der letzte Walzer",
+        "artist": "Peter Alexander",
+        "releaseYear": 1968,
+        "album": "Peter",
+        "appleMusicId": "1549871466",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7f/09/ac/7f09acfb-b75c-6a05-1b7b-b535743f7f85/886448951902.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_026",
+        "title": "Mendocino",
+        "artist": "Michael Holm",
+        "releaseYear": 1969,
+        "album": "Das Beste aus 40 Jahren ZDF Hitparade: Michael Holm",
+        "appleMusicId": "304326426",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/b1/24/5b/mzi.xzdxrqrt.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_027",
+        "title": "Wunder gibt es immer wieder",
+        "artist": "Katja Ebstein",
+        "releaseYear": 1970,
+        "album": "Wunder gibt es immer wieder",
+        "appleMusicId": "1854453216",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/8f/54/498f54f2-dfca-c406-fee2-a32661e6070c/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_028",
+        "title": "Schön ist es auf der Welt zu sein",
+        "artist": "Roy Black & Anita",
+        "releaseYear": 1971,
+        "album": "Schön ist es auf der Welt zu sein",
+        "appleMusicId": "1443268695",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/85/80/09/85800901-f5e1-eccf-e666-f08d70875ab6/00602527402680.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_029",
+        "title": "Schöne Maid",
+        "artist": "Tony Marshall",
+        "releaseYear": 1971,
+        "album": "Best Of",
+        "appleMusicId": "1822469512",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/49/41/214941cd-9e27-9d98-2c8e-ce10d583469a/0190295957926.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_030",
+        "title": "Michaela",
+        "artist": "Bata Illic",
+        "releaseYear": 1972,
+        "album": "Schlagerjuwelen: Bata Illic - Seine großen Erfolge",
+        "appleMusicId": "1442258004",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/94/a0/61/94a0616c-522e-9f6c-3447-0e0974a8daec/00600753032497.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_031",
+        "title": "Es fährt ein Zug nach Nirgendwo",
+        "artist": "Christian Anders",
+        "releaseYear": 1972,
+        "album": "Es fährt ein Zug nach Nirgendwo",
+        "appleMusicId": "1442541040",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/dd/05/0fdd05ea-2d9e-9337-a3ff-8d2c39bbf0cd/14UMGIM28242.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_032",
+        "title": "Am Tag, als Conny Kramer starb",
+        "artist": "Juliane Werding",
+        "releaseYear": 1972,
+        "album": "Das Beste aus 40 Jahren ZDF Hitparade: Juliane Werding",
+        "appleMusicId": "303883039",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/94/76/8a/94768aea-5af3-6563-09e9-9913c6a4ab19/mzi.rglvdlhv.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_033",
+        "title": "Eine neue Liebe ist wie ein neues Leben",
+        "artist": "Jürgen Marcus",
+        "releaseYear": 1972,
+        "album": "Jürgen Marcus: Die grossen Erfolge (2009)",
+        "appleMusicId": "320483252",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/fb/d0/2dfbd0d9-9f5f-625f-924b-aa17a723e6cd/mzi.mzezzkmo.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_034",
+        "title": "Fiesta Mexicana",
+        "artist": "Rex Gildo",
+        "releaseYear": 1972,
+        "album": "Mein Autogramm",
+        "appleMusicId": "402658123",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/c8/ab/c6c8ab03-f7ea-ce3d-8a02-8930a6d164b0/828767816128.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_035",
+        "title": "Bianca",
+        "artist": "Freddy Breck",
+        "releaseYear": 1973,
+        "album": "Mit einem bunten Blumenstrauß",
+        "appleMusicId": "1442787977",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/05/ab/ba05abea-76a9-7a4d-98f0-77152330b405/00602498680629.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_036",
+        "title": "Tränen lügen nicht",
+        "artist": "Michael Holm",
+        "releaseYear": 1974,
+        "album": "Tränen lügen nicht - Lieder zum Träumen",
+        "appleMusicId": "1029914710",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/b9/8f/73/b98f7391-a00c-69eb-efa0-01438662c2f4/886445184860.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_037",
+        "title": "Über den Wolken",
+        "artist": "Reinhard Mey",
+        "releaseYear": 1974,
+        "album": "Wie vor Jahr und Tag",
+        "appleMusicId": "723950061",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/36/32/cf/3632cf45-6faf-2cdf-9736-629a19320ff9/13UABIM37390.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_038",
+        "title": "Griechischer Wein",
+        "artist": "Udo Jürgens",
+        "releaseYear": 1974,
+        "album": "Meine Lieder",
+        "appleMusicId": "1721226578",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/01/f2/0d01f274-4ed2-c036-79e7-156210e1d131/196871040587.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_039",
+        "title": "Theo, wir fahr'n nach Lodz",
+        "artist": "Vicky Leandros",
+        "releaseYear": 1974,
+        "album": "Ich liebe das Leben",
+        "appleMusicId": "1440923597",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/f5/75/38f5753e-22e0-a17a-ab54-c42952ebd93d/00731454249324.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_040",
+        "title": "Deine Spuren im Sand",
+        "artist": "Howard Carpendale",
+        "releaseYear": 1975,
+        "album": "Howard Carpendale: Seine Grossen Erfolge",
+        "appleMusicId": "724133025",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0e/6d/ce/0e6dcefc-227a-c4ed-a75d-d72661f98d60/13UABIM53413.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_041",
+        "title": "Er gehört zu mir",
+        "artist": "Marianne Rosenberg",
+        "releaseYear": 1975,
+        "album": "Best of Marianne Rosenberg",
+        "appleMusicId": "703536400",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/18/60/de/1860de4d-81f9-eebd-b3c9-9f2f2e303bd6/886444162852.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_042",
+        "title": "Ich liebe das Leben",
+        "artist": "Vicky Leandros",
+        "releaseYear": 1975,
+        "album": "Mein Lied für dich",
+        "appleMusicId": "1442435332",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/9b/3c/6e/9b3c6e0b-1d48-c22b-db26-60ab41c4b34d/00602498115374.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_043",
+        "title": "Anita",
+        "artist": "Costa Cordalis",
+        "releaseYear": 1976,
+        "album": "Anita - Das Beste von Costa Cordalis",
+        "appleMusicId": "326422804",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/a1/a4/c6/mzi.fdoawcds.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_044",
+        "title": "Ein Bett im Kornfeld",
+        "artist": "Jürgen Drews",
+        "releaseYear": 1976,
+        "album": "Ein Bett im Kornfeld / Mein Engel in Blue Jeans - Single",
+        "appleMusicId": "322030128",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/81/2c/56/mzi.jriaeftw.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_045",
+        "title": "Aber bitte mit Sahne",
+        "artist": "Udo Jürgens",
+        "releaseYear": 1976,
+        "album": "Meine Lieder 2",
+        "appleMusicId": "1777750482",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/f4/3e/c5f43e2f-4e52-114f-11ad-7ce6f73f7891/196872024937.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_046",
+        "title": "Ti Amo",
+        "artist": "Howard Carpendale",
+        "releaseYear": 1977,
+        "album": "The Best of Howard Carpendale",
+        "appleMusicId": "713572059",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/99/97/57/9997570f-3d25-61a4-e107-5965fe03463e/05099930810358.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_047",
+        "title": "Das Lied der Schlümpfe",
+        "artist": "Vader Abraham",
+        "releaseYear": 1977,
+        "album": "Im Land der Schlümpfe",
+        "appleMusicId": "1444278737",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d4/47/b1/d447b11d-1243-1f84-040d-b6ecf9bf30c9/S100193397.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_048",
+        "title": "Santa Maria",
+        "artist": "Roland Kaiser",
+        "releaseYear": 1980,
+        "album": "Santa Maria",
+        "appleMusicId": "634870211",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/e0/89/a5/e089a518-cdc2-1415-4f5d-bde473cc33d7/886443958326.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_049",
+        "title": "Polonäse Blankenese",
+        "artist": "Gottlieb Wendehals",
+        "releaseYear": 1981,
+        "album": "Polonäse Blankenese",
+        "appleMusicId": "361051858",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/31/45/00/mzi.cmdhnpis.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_050",
+        "title": "Flieg nicht so hoch, mein kleiner Freund",
+        "artist": "Nicole",
+        "releaseYear": 1981,
+        "album": "Nicole: Best Of",
+        "appleMusicId": "254563219",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/ed/a4/f3/dj.genrnawx.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_051",
+        "title": "Dich zu lieben",
+        "artist": "Roland Kaiser",
+        "releaseYear": 1981,
+        "album": "Lebenslänglich",
+        "appleMusicId": "643575173",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/23/3e/6f/233e6fd7-41e8-bfdf-0d67-9f0e0b582e9b/886443958821.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_052",
+        "title": "Lieb mich ein letztes Mal",
+        "artist": "Roland Kaiser",
+        "releaseYear": 1981,
+        "album": "Ich will dich",
+        "appleMusicId": "288561839",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/ae/1b/47/mzi.epwxokzs.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_053",
+        "title": "Adios Amor",
+        "artist": "Andy Borg",
+        "releaseYear": 1982,
+        "album": "Electrola… Das ist Musik! Andy Borg",
+        "appleMusicId": "1743323542",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/41/da/9841da6a-97bb-c173-03e9-9e56bf84f558/24UMGIM32070.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_054",
+        "title": "Ein bißchen Frieden",
+        "artist": "Nicole",
+        "releaseYear": 1982,
+        "album": "Augenblicke",
+        "appleMusicId": "274740408",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/f6/5d/fef65d24-911b-8f6d-a1a7-dcebbcb400d8/4007192626168.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_055",
+        "title": "Major Tom (Völlig losgelöst)",
+        "artist": "Peter Schilling",
+        "releaseYear": 1982,
+        "album": "Von Anfang an... Bis Jetzt !",
+        "appleMusicId": "298674756",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/54/e5/af54e5f6-5648-0530-49eb-7054ec412802/mzi.guixkszs.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_056",
+        "title": "Manchmal möchte ich schon mit dir",
+        "artist": "Roland Kaiser",
+        "releaseYear": 1982,
+        "album": "In Gedanken bei Dir",
+        "appleMusicId": "634869678",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1d/50/38/1d503880-2c34-97ca-5fc5-0ac8413f3769/886443958340.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_057",
+        "title": "Jenseits von Eden",
+        "artist": "Nino de Angelo",
+        "releaseYear": 1983,
+        "album": "Jenseits von Eden",
+        "appleMusicId": "1442685409",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/57/30/6f/57306f72-1492-466c-17e6-630eda563a99/14UMGIM24849.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_058",
+        "title": "Wahnsinn",
+        "artist": "Wolfgang Petry",
+        "releaseYear": 1983,
+        "album": "40 Jahre - 40 Hits",
+        "appleMusicId": "1074872657",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/43/c9/5f/43c95fb3-af78-2b10-8b77-53011ad3a6c4/886445602807.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_059",
+        "title": "Männer",
+        "artist": "Herbert Grönemeyer",
+        "releaseYear": 1984,
+        "album": "4630 Bochum (Remastered 1999)",
+        "appleMusicId": "1440942183",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ee/7f/87/ee7f876c-bc9f-cfb7-1d4d-494a14f44b54/05060238632751.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_060",
+        "title": "Hello Again",
+        "artist": "Howard Carpendale",
+        "releaseYear": 1984,
+        "album": "Hello Again",
+        "appleMusicId": "1443306012",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cf/2c/d2/cf2cd293-2603-5dc4-e6cc-cac46530dde6/00731454366823.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_061",
+        "title": "1000 und 1 Nacht (Zoom!)",
+        "artist": "Klaus Lage Band",
+        "releaseYear": 1984,
+        "album": "Schweißperlen",
+        "appleMusicId": "1719834135",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cc/a6/31/cca631bd-4b53-5c3b-5937-357775799fdf/13UADIM07105.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_062",
+        "title": "Joana",
+        "artist": "Roland Kaiser",
+        "releaseYear": 1984,
+        "album": "Ich fühl' mich wohl in deinem Leben",
+        "appleMusicId": "634870720",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/26/55/ae/2655aea4-9668-50e6-e9e6-8880bf630578/886443958364.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_063",
+        "title": "Die rote Sonne von Barbados",
+        "artist": "Die Flippers",
+        "releaseYear": 1986,
+        "album": "Sommer, Sonne, Strand",
+        "appleMusicId": "165184829",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/69/2a/d6/mzi.reepqnog.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_064",
+        "title": "Ich fang dir den Mond",
+        "artist": "Andreas Martin",
+        "releaseYear": 1988,
+        "album": "Mondsüchtig",
+        "appleMusicId": "279422783",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/43/48/28/mzi.sjkblwqu.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_065",
+        "title": "Ich glaub es geht schon wieder los",
+        "artist": "Roland Kaiser",
+        "releaseYear": 1988,
+        "album": "Alles Kaiser (Das Beste am Leben)",
+        "appleMusicId": "1455400305",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/90/43/be/9043bef6-59bb-f143-06a2-5f4b48a0f624/886447532515.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_066",
+        "title": "Lotosblume",
+        "artist": "Die Flippers",
+        "releaseYear": 1989,
+        "album": "Best Of - Alle grossen Hits aus 42 Jahren",
+        "appleMusicId": "428287051",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/38/50/7f/mzi.kitlydkd.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_067",
+        "title": "Verdammt, ich lieb' dich",
+        "artist": "Matthias Reim",
+        "releaseYear": 1990,
+        "album": "Reim (Expanded Edition)",
+        "appleMusicId": "1611040987",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ad/84/5a/ad845a4b-1f9d-4eba-ce49-85424be73871/4050538795165.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_068",
+        "title": "Verlieben, verloren, vergessen, verzeih'n",
+        "artist": "Wolfgang Petry",
+        "releaseYear": 1992,
+        "album": "Verlieben, verloren, ...",
+        "appleMusicId": "211407545",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/a0/d5/10a0d5d9-b305-4b21-7cdc-1c2ddde31244/4007192629886.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_069",
+        "title": "Kilimandscharo",
+        "artist": "Andrea Berg",
+        "releaseYear": 1993,
+        "album": "Du bist frei",
+        "appleMusicId": "269306070",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/e7/65/dd/dj.jskijsov.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_070",
+        "title": "Die Gefühle haben Schweigepflicht",
+        "artist": "Andrea Berg",
+        "releaseYear": 1995,
+        "album": "Gefühle",
+        "appleMusicId": "1822443917",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/1b/3e/2b1b3e34-3cb5-37f1-396c-05a3ec9c5cd9/0190295922191.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_071",
+        "title": "Augen zu und durch",
+        "artist": "Wolfgang Petry",
+        "releaseYear": 1997,
+        "album": "Nie Genug",
+        "appleMusicId": "193248733",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/cb/45/e0/mzi.qdsdovzu.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_072",
+        "title": "Extreme",
+        "artist": "Roland Kaiser",
+        "releaseYear": 1998,
+        "album": "Alles Kaiser (Das Beste am Leben)",
+        "appleMusicId": "1455400587",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/90/43/be/9043bef6-59bb-f143-06a2-5f4b48a0f624/886447532515.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_073",
+        "title": "Weiß der Geier",
+        "artist": "Wolfgang Petry",
+        "releaseYear": 1998,
+        "album": "40 Jahre - 40 Hits",
+        "appleMusicId": "1074872662",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/43/c9/5f/43c95fb3-af78-2b10-8b77-53011ad3a6c4/886445602807.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_074",
+        "title": "Anton aus Tirol",
+        "artist": "DJ Ötzi",
+        "releaseYear": 1999,
+        "album": "Das Album",
+        "appleMusicId": "370361574",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/ef/c9/38/mzi.nynvqmmu.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_075",
+        "title": "Hey Baby",
+        "artist": "DJ Ötzi",
+        "releaseYear": 2000,
+        "album": "20 Jahre DJ Ötzi - Party ohne Ende",
+        "appleMusicId": "1437362028",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/17/6b/b1/176bb17b-dd25-b8d4-5f7f-67f846140bcd/00602577070365.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_076",
+        "title": "Cowboy und Indianer",
+        "artist": "Olaf Henning",
+        "releaseYear": 2000,
+        "album": "Cowboy und Indianer - Single",
+        "appleMusicId": "1101436230",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/81/fb/fa/81fbfa8f-e1fe-1ba1-4226-20d7895d99ce/4260320874293_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_077",
+        "title": "Du hast mich tausendmal belogen",
+        "artist": "Andrea Berg",
+        "releaseYear": 2001,
+        "album": "Wo liegt das Paradies",
+        "appleMusicId": "256033333",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/40/03/c8/dj.iclmhbdu.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_078",
+        "title": "Wenn du mich willst (dann küss mich doch)",
+        "artist": "Andrea Berg",
+        "releaseYear": 2001,
+        "album": "Best Of (Das Rekord Album - Das kann uns keiner nehmen)",
+        "appleMusicId": "6784298291",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/b7/9c/65b79cda-fec6-3311-3e24-396c88aabbcf/196874518700.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_079",
+        "title": "Wer Liebe lebt",
+        "artist": "Michelle",
+        "releaseYear": 2001,
+        "album": "Die Ultimative Best Of (Deluxe)",
+        "appleMusicId": "1445880545",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/86/43/b9/8643b9cd-7604-0145-cbb3-5a5aee4ef735/00602537761999.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_080",
+        "title": "Idiot",
+        "artist": "Michelle & Matthias Reim",
+        "releaseYear": 2002,
+        "album": "Rouge",
+        "appleMusicId": "723552855",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ca/1a/d7/ca1ad7ea-0c09-cd0b-f1ff-712a29bd1083/00724358072150.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_081",
+        "title": "Viva Colonia",
+        "artist": "Höhner",
+        "releaseYear": 2003,
+        "album": "Viva Colonia (5 Jahre Jubiläums Edition)",
+        "appleMusicId": "724964346",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1a/ed/04/1aed04ad-e343-7ec2-72ca-53ff1be88a7d/05099951825454.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_082",
+        "title": "Und morgen früh küss ich dich wach",
+        "artist": "Helene Fischer",
+        "releaseYear": 2006,
+        "album": "Von Hier Bis Unendlich",
+        "appleMusicId": "1544488820",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/db/a1/40/dba1407a-29dc-79b5-67ae-f05a8009a00e/13UABIM57376.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_083",
+        "title": "Ein Stern (der deinen Namen trägt)",
+        "artist": "DJ Ötzi & Nik P.",
+        "releaseYear": 2007,
+        "album": "Ein Stern (Der deinen Namen trägt) - EP",
+        "appleMusicId": "1444443840",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/2b/b2/1a2bb244-5327-137e-2af1-a50aacaaf65d/07UMGIM13841.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_084",
+        "title": "Mitten im Paradies",
+        "artist": "Helene Fischer",
+        "releaseYear": 2007,
+        "album": "So Nah Wie Du",
+        "appleMusicId": "1544488862",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/49/b8/a5/49b8a5e3-7216-c3f5-edb9-8b758649f63c/13UABIM50773.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_085",
+        "title": "1000 Träume weit (Tornero)",
+        "artist": "Anna-Maria Zimmermann",
+        "releaseYear": 2009,
+        "album": "Karnevals Hits",
+        "appleMusicId": "713290446",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6c/95/f5/6c95f5e1-324b-e8f6-7858-2ecd50acaf31/05099962694957.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_086",
+        "title": "Wir sagen dankeschön",
+        "artist": "Die Flippers",
+        "releaseYear": 2009,
+        "album": "Das neue Hit auf Hit Party Album - 40 Jahre Die Flippers!",
+        "appleMusicId": "318685881",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/7d/02/6b/mzi.eldazfcz.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_087",
+        "title": "I sing a Liad für di",
+        "artist": "Andreas Gabalier",
+        "releaseYear": 2011,
+        "album": "I sing a Liad für di - Single",
+        "appleMusicId": "1445115524",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/b5/72/bdb572be-b1aa-2969-5427-ec8fba71c627/11UMGIM18132.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_088",
+        "title": "Phänomen",
+        "artist": "Helene Fischer",
+        "releaseYear": 2011,
+        "album": "Für Einen Tag",
+        "appleMusicId": "1544490739",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/34/c8/e5/34c8e5e8-cff7-9701-52f4-9c43b7f56dd9/13UABIM54177.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_089",
+        "title": "Mein Herz",
+        "artist": "Beatrice Egli",
+        "releaseYear": 2013,
+        "album": "BUNT - Best Of",
+        "appleMusicId": "1523657208",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/f1/83/f6f18384-d0be-a0f2-6a58-9d1949d27116/20UMGIM56395.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_090",
+        "title": "Atemlos durch die Nacht",
+        "artist": "Helene Fischer",
+        "releaseYear": 2013,
+        "album": "Farbenspiel",
+        "appleMusicId": "1544490669",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/47/d8/7047d8cd-f85a-a37f-5ee5-0e54438f8595/13UAAIM81444.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_091",
+        "title": "Fehlerfrei",
+        "artist": "Helene Fischer",
+        "releaseYear": 2013,
+        "album": "Farbenspiel",
+        "appleMusicId": "1544490484",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/47/d8/7047d8cd-f85a-a37f-5ee5-0e54438f8595/13UAAIM81444.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_092",
+        "title": "Warum hast du nicht nein gesagt",
+        "artist": "Roland Kaiser & Maite Kelly",
+        "releaseYear": 2014,
+        "album": "Warum hast du nicht nein gesagt - Single",
+        "appleMusicId": "913150573",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/5a/59/73/5a59736a-cb5e-b9d1-9eb6-1eeddd58a034/886444761178.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_093",
+        "title": "Hulapalu",
+        "artist": "Andreas Gabalier",
+        "releaseYear": 2015,
+        "album": "Mountain Man",
+        "appleMusicId": "1440812034",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/02/64/1c0264e9-b11e-bf59-0c68-d610be8314df/15UMGIM19747.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_094",
+        "title": "Die immer lacht",
+        "artist": "Stereoact feat. Kerstin Ott",
+        "releaseYear": 2015,
+        "album": "Tanzansage",
+        "appleMusicId": "1103304611",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/75/58/d8/7558d829-13fc-a059-c5b5-43e94b9c9619/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_095",
+        "title": "Wolke 7",
+        "artist": "Wolkenfrei",
+        "releaseYear": 2015,
+        "album": "Wachgeküsst (Deluxe Edition)",
+        "appleMusicId": "992903486",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/bc/a3/2dbca3d6-7e48-d0e3-f95f-e09ffcb264e7/886445187090.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_096",
+        "title": "Kick im Augenblick",
+        "artist": "Beatrice Egli",
+        "releaseYear": 2016,
+        "album": "Kick im Augenblick (Fan Edition)",
+        "appleMusicId": "1440988512",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/45/a4/af/45a4afc4-febb-17f6-7177-dfceb2e048cd/00602557199505.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_097",
+        "title": "Scheißmelodie",
+        "artist": "Kerstin Ott",
+        "releaseYear": 2016,
+        "album": "Mega Hits 2016 - Die Dritte",
+        "appleMusicId": "1149117167",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/0e/c6/bf/0ec6bf07-a154-1b4a-3b47-b0b9ce20c47f/190295902896.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_098",
+        "title": "Sieben Leben für dich",
+        "artist": "Maite Kelly",
+        "releaseYear": 2016,
+        "album": "Sieben Leben für dich",
+        "appleMusicId": "1440870269",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/64/db/5664dbee-65e7-a0b4-2fc3-86ff5a2784f7/00602557021257.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_099",
+        "title": "Ich sterb für dich",
+        "artist": "Vanessa Mai",
+        "releaseYear": 2016,
+        "album": "Für dich",
+        "appleMusicId": "1083111177",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/85/96/f6/8596f693-5ef0-fab5-0728-4c97718b2b32/dj.sgfkukte.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_100",
+        "title": "Na und?!",
+        "artist": "Ben Zucker",
+        "releaseYear": 2017,
+        "album": "Na und?! (Rico Bernasconi Edit) - Single",
+        "appleMusicId": "1391611618",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/e3/2f/2ee32f75-a6c4-7fdf-81a2-94098a9c4f3a/00602567774914.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_101",
+        "title": "Was für eine geile Zeit",
+        "artist": "Ben Zucker",
+        "releaseYear": 2017,
+        "album": "Na und?! Sonne!",
+        "appleMusicId": "1380799860",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/67/fb/8967fbcf-9d53-8c40-bad5-b6cbb2ba6207/00602567694908.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_102",
+        "title": "Achterbahn",
+        "artist": "Helene Fischer",
+        "releaseYear": 2017,
+        "album": "Achterbahn (The Mixes)",
+        "appleMusicId": "1440908203",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/39/5d/0b/395d0b94-e263-1c5a-e3a4-edc4cac137cc/00602567125617.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_103",
+        "title": "Herzbeben",
+        "artist": "Helene Fischer",
+        "releaseYear": 2017,
+        "album": "Herzbeben (The Mixes)",
+        "appleMusicId": "1440883460",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/52/78/07/52780763-8975-81ea-50bc-490e37021700/17UM1IM01532.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_104",
+        "title": "Nur mit dir",
+        "artist": "Helene Fischer",
+        "releaseYear": 2017,
+        "album": "Nur mit Dir (The Mixes)",
+        "appleMusicId": "1444272109",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1a/c4/92/1ac492d6-5cb1-06a3-a219-9866b8ff6f1d/17UM1IM01533.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_105",
+        "title": "Regenbogen",
+        "artist": "Vanessa Mai",
+        "releaseYear": 2017,
+        "album": "Die Mega Discothekenhits",
+        "appleMusicId": "1460254769",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/eb/89/ac/eb89ac98-b7be-eb09-dbfc-83aa98b5475f/886446978659.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_106",
+        "title": "Der Sonne entgegen",
+        "artist": "Ben Zucker",
+        "releaseYear": 2018,
+        "album": "Na und?! Sonne!",
+        "appleMusicId": "1380799850",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/67/fb/8967fbcf-9d53-8c40-bad5-b6cbb2ba6207/00602567694908.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_107",
+        "title": "Regenbogenfarben",
+        "artist": "Kerstin Ott & Helene Fischer",
+        "releaseYear": 2018,
+        "album": "Mut zur Katastrophe (Gold Edition)",
+        "appleMusicId": "1450574438",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a4/bb/56/a4bb56e6-3040-ace3-8e2f-451cf2ca3e8b/18UMGIM13583.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_108",
+        "title": "Heute Nacht für immer",
+        "artist": "Maite Kelly",
+        "releaseYear": 2018,
+        "album": "Die Liebe siegt sowieso",
+        "appleMusicId": "1434396067",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b2/93/e7/b293e7cb-8670-6f69-5381-fa3359be34f1/00602567963257.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_109",
+        "title": "CIAO!",
+        "artist": "Giovanni Zarrella",
+        "releaseYear": 2021,
+        "album": "CIAO!",
+        "appleMusicId": "1822336979",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/b4/1c/3cb41cf4-0f6c-ee8d-7eb4-bee4926df4da/0190295044565.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_110",
+        "title": "Null auf 100",
+        "artist": "Helene Fischer",
+        "releaseYear": 2021,
+        "album": "Rausch (Deluxe)",
+        "appleMusicId": "1582796372",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/cc/be/33ccbeeb-dc66-8f75-70a5-3e15012dd166/21UMGIM39297.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_111",
+        "title": "Vamos a Marte",
+        "artist": "Helene Fischer feat. Luis Fonsi",
+        "releaseYear": 2021,
+        "album": "Vamos a Marte (feat. Luis Fonsi) - Single",
+        "appleMusicId": "1577872645",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/fe/90/09fe9081-eb01-1cac-8a3b-78204562e3f8/21UMGIM39298.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_112",
+        "title": "Einfach Hello",
+        "artist": "Maite Kelly",
+        "releaseYear": 2021,
+        "album": "Hello! (Special Bonus Edition)",
+        "appleMusicId": "1581268534",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f8/89/82/f88982d8-e0b4-b700-d44f-2e9637dbc95e/21UMGIM70386.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_113",
+        "title": "Volles Risiko",
+        "artist": "Beatrice Egli",
+        "releaseYear": 2022,
+        "album": "Volles Risiko - Single",
+        "appleMusicId": "1631933017",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/e2/c4/82e2c4b3-3a7c-0b72-e6e5-fd85d6cda825/dj.ebrqbjft.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_114",
+        "title": "Layla",
+        "artist": "DJ Robin & Schürze",
+        "releaseYear": 2022,
+        "album": "Layla - Single",
+        "appleMusicId": "1627722137",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f5/a4/6d/f5a46d9e-5532-3174-b772-3d19261d7fc8/22UMGIM60850.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_115",
+        "title": "Gegen die Zeit",
+        "artist": "Roland Kaiser",
+        "releaseYear": 2022,
+        "album": "Meine Playlist - Alles was Du willst (Alles Kaiser - Special)",
+        "appleMusicId": "1616158782",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e8/52/8a/e8528a33-668d-76e9-d3d3-20db54b666ee/886449039166.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_116",
+        "title": "Balance",
+        "artist": "Beatrice Egli",
+        "releaseYear": 2023,
+        "album": "Balance",
+        "appleMusicId": "1671593546",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f7/81/47/f781478c-f070-0400-96e6-fa41be1ae732/196589894526.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_117",
+        "title": "Delfin",
+        "artist": "Isi Glück",
+        "releaseYear": 2023,
+        "album": "Inselfieber - Die größte Mallorca Party aller Zeiten - Wir holen den Ballermann nach Hause!",
+        "appleMusicId": "1750465210",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/fd/0d/b1fd0dc2-b793-cfa3-5b7b-4ca0c3dd85dd/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_118",
+        "title": "Mädchen auf dem Pferd",
+        "artist": "Luca-Dante Spadafora, Niklas Dee & Octavian",
+        "releaseYear": 2023,
+        "album": "Mädchen auf dem Pferd - EP",
+        "appleMusicId": "1700859521",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/43/f0/fb/43f0fbaf-8853-66e6-5578-ded22a160ec6/23UMGIM87635.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_119",
+        "title": "Komet",
+        "artist": "Udo Lindenberg & Apache 207",
+        "releaseYear": 2023,
+        "album": "Komet - Single",
+        "appleMusicId": "1663920336",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/50/49/17/50491796-e488-a0ae-03ff-cab5afb4aef1/5054197494963.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      },
+      {
+        "id": "schl_120",
+        "title": "Wackelkontakt",
+        "artist": "Oimara",
+        "releaseYear": 2024,
+        "album": "Wackelkontakt - Single",
+        "appleMusicId": "1792241771",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/27/62/cb276245-ecff-2d1b-384e-9e4e0af583c9/25UMGIM06426.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "schlager"
+        ]
+      }
+    ]
+  }
+}

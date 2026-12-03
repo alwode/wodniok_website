@@ -1,0 +1,1575 @@
+{
+  "format": "hithistory-pack",
+  "schemaVersion": 1,
+  "verifiedByUser": true,
+  "integrityHash": "hh1:191d2f4f107238f0c048bf40a9d05dd3fe444e635ce5369f66f1e12dd6fc754c",
+  "pack": {
+    "id": "official_pop_balladen_v1",
+    "name": "Pop-Balladen",
+    "description": "120 zeitlose Pop- & Power-Balladen voller Gänsehaut-Momente von 1965 bis 2024 – mit verifiziertem Originaljahr.",
+    "authorName": "HitHistory Official",
+    "createdAt": "2026-12-03T13:30:00.000Z",
+    "songs": [
+      {
+        "id": "pop_001",
+        "title": "The Sound of Silence",
+        "artist": "Simon & Garfunkel",
+        "releaseYear": 1965,
+        "album": "Sounds of Silence",
+        "appleMusicId": "192480260",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f9/8c/fa/f98cfa9e-282b-8a4f-33bd-ff3de9269963/074640926921.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_002",
+        "title": "Yesterday",
+        "artist": "The Beatles",
+        "releaseYear": 1965,
+        "album": "Help!",
+        "appleMusicId": "1441164805",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1a/19/db/1a19db26-17ad-b986-11a9-f72ac7a6194b/18UMGIM31214.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_003",
+        "title": "Unchained Melody",
+        "artist": "The Righteous Brothers",
+        "releaseYear": 1965,
+        "album": "The Very Best of the Righteous Brothers - Unchained Melody",
+        "appleMusicId": "1440492772",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/b0/27/e2b027f5-014a-c1a0-e565-669fd6e354f5/00042284724821.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_004",
+        "title": "What a Wonderful World",
+        "artist": "Louis Armstrong",
+        "releaseYear": 1967,
+        "album": "Hello Louis: The Hit Years (1963-1969)",
+        "appleMusicId": "1430173826",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/61/8f/08618f58-0645-6916-248d-4e179a23cc15/10UMGIM18453.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_005",
+        "title": "A Whiter Shade of Pale",
+        "artist": "Procol Harum",
+        "releaseYear": 1967,
+        "album": "A Whiter Shade of Pale (Original Single Version) [2007 Remaster] - Single",
+        "appleMusicId": "1682051688",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ef/02/c5/ef02c52a-653c-0329-c4e9-2186bae65514/7.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_006",
+        "title": "Nights in White Satin",
+        "artist": "The Moody Blues",
+        "releaseYear": 1967,
+        "album": "Nights In White Satin: The Essential Moody Blues",
+        "appleMusicId": "1444127751",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fd/00/cf/fd00cf4a-7491-55a2-ef0c-5b9cfefe71d9/00602557635829.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_007",
+        "title": "Your Song",
+        "artist": "Elton John",
+        "releaseYear": 1970,
+        "album": "Love Songs",
+        "appleMusicId": "1445667334",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fb/07/22/fb0722ae-e0b7-1f4b-7066-ab6dd8f99bff/06UMGIM35178.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_008",
+        "title": "Bridge over Troubled Water",
+        "artist": "Simon & Garfunkel",
+        "releaseYear": 1970,
+        "album": "Bridge Over Troubled Water",
+        "appleMusicId": "324127934",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a3/84/0a/a3840a6d-44e8-0afe-fc3e-316c517dddfe/5099749521421.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_009",
+        "title": "Let It Be",
+        "artist": "The Beatles",
+        "releaseYear": 1970,
+        "album": "Let It Be",
+        "appleMusicId": "1441164738",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ae/98/4c/ae984c7a-cd06-a7cd-e8bf-32cb15ba698d/00602567705475.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_010",
+        "title": "Ain't No Sunshine",
+        "artist": "Bill Withers",
+        "releaseYear": 1971,
+        "album": "Just As I Am",
+        "appleMusicId": "293521573",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b9/16/1bb9167c-e0eb-5418-960d-e9adb61d0fdd/mzi.kqpazwnw.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_011",
+        "title": "Without You",
+        "artist": "Harry Nilsson",
+        "releaseYear": 1971,
+        "album": "Nilsson Schmilsson",
+        "appleMusicId": "304815013",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/f1/bf/f7f1bf43-3324-6c2d-d7e0-368d506fd56d/078635451528.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_012",
+        "title": "Imagine",
+        "artist": "John Lennon",
+        "releaseYear": 1971,
+        "album": "Imagine (The Ultimate Mixes)",
+        "appleMusicId": "1436922357",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/c8/24/58c82410-0d31-e5fc-6a45-e5bd6a6658df/18UMGIM52733.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_013",
+        "title": "Candle in the Wind",
+        "artist": "Elton John",
+        "releaseYear": 1973,
+        "album": "Goodbye Yellow Brick Road (2014 Remaster)",
+        "appleMusicId": "1440863118",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/60/b6/b360b655-4d28-179d-d0d4-4e128ebdf4c9/13UAEIM19273.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_014",
+        "title": "Killing Me Softly with His Song",
+        "artist": "Roberta Flack",
+        "releaseYear": 1973,
+        "album": "Killing Me Softly",
+        "appleMusicId": "355038523",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/e4/71/97/mzi.mgwzviyu.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_015",
+        "title": "Angie",
+        "artist": "The Rolling Stones",
+        "releaseYear": 1973,
+        "album": "Goats Head Soup (2009 Remaster)",
+        "appleMusicId": "1440853240",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/4a/6c/084a6c36-446f-ebd4-f5a6-3b0c11b81d79/08UMGIM15730.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_016",
+        "title": "I'm Not in Love",
+        "artist": "10cc",
+        "releaseYear": 1975,
+        "album": "The Original Soundtrack",
+        "appleMusicId": "1440924549",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/04/a3/1604a301-5b67-355e-7588-64e5289f0f8b/00731453296428.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_017",
+        "title": "Sailing",
+        "artist": "Rod Stewart",
+        "releaseYear": 1975,
+        "album": "Some Guys Have All the Luck",
+        "appleMusicId": "295534403",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f2/66/4d/f2664dcb-4bdb-1e42-c971-6fe7ae1538eb/mzi.jbjjhskq.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_018",
+        "title": "If You Leave Me Now",
+        "artist": "Chicago",
+        "releaseYear": 1976,
+        "album": "The Very Best of Chicago: Only the Beginning",
+        "appleMusicId": "28458011",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ac/91/ef/ac91ef17-d797-c226-62d1-d9098fb3da35/dj.gubbyqzi.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_019",
+        "title": "Sorry Seems to Be the Hardest Word",
+        "artist": "Elton John",
+        "releaseYear": 1976,
+        "album": "Blue Moves",
+        "appleMusicId": "1440922852",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f9/94/62/f994629b-98a5-efac-5f9c-fa1d4894bd47/00731453246720.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_020",
+        "title": "How Deep Is Your Love",
+        "artist": "Bee Gees",
+        "releaseYear": 1977,
+        "album": "The Ultimate Bee Gees",
+        "appleMusicId": "1445670144",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/94/a7/5f/94a75fd1-17da-3a38-42dc-c5e35bf56046/16UMGIM86639.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_021",
+        "title": "Just the Way You Are",
+        "artist": "Billy Joel",
+        "releaseYear": 1977,
+        "album": "The Stranger",
+        "appleMusicId": "158618063",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/37/68/4c/37684c52-dbdf-9bfe-0d87-07492f43dc4c/dj.gmcbwich.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_022",
+        "title": "Wonderful Tonight",
+        "artist": "Eric Clapton",
+        "releaseYear": 1977,
+        "album": "Slowhand (35th Anniversary Edition)",
+        "appleMusicId": "1440783103",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/8b/8e/e68b8eb1-ddce-3332-4e66-5a15ccc04d6f/00600753407301.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_023",
+        "title": "Dust in the Wind",
+        "artist": "Kansas",
+        "releaseYear": 1977,
+        "album": "The Best of Kansas",
+        "appleMusicId": "158580601",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/98/1a/fb/981afb81-415b-c6f1-f725-147769022da6/mzi.dgzjndad.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_024",
+        "title": "Chiquitita",
+        "artist": "ABBA",
+        "releaseYear": 1979,
+        "album": "ABBA Gold: Greatest Hits (40th Anniversary Edition)",
+        "appleMusicId": "1440816974",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/f7/90/dcf790c3-7c63-f7b3-e57b-5a8747a8ebbe/14UMGIM11148.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_025",
+        "title": "Bright Eyes",
+        "artist": "Art Garfunkel",
+        "releaseYear": 1979,
+        "album": "Simply the Best",
+        "appleMusicId": "265227533",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/06/52/80/mzi.acdmdupf.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_026",
+        "title": "The Winner Takes It All",
+        "artist": "ABBA",
+        "releaseYear": 1980,
+        "album": "ABBA Gold: Greatest Hits (40th Anniversary Edition)",
+        "appleMusicId": "1440816849",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/f7/90/dcf790c3-7c63-f7b3-e57b-5a8747a8ebbe/14UMGIM11148.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_027",
+        "title": "Woman in Love",
+        "artist": "Barbra Streisand",
+        "releaseYear": 1980,
+        "album": "Guilty",
+        "appleMusicId": "185861190",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/99/9b/7c/999b7cbc-d6a2-264e-f6da-c15f9b28c233/dj.lqpidfzp.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_028",
+        "title": "Keep On Loving You",
+        "artist": "REO Speedwagon",
+        "releaseYear": 1980,
+        "album": "Hi Infidelity (30th Anniversary Edition)",
+        "appleMusicId": "447759252",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/dd/3c/c0dd3c82-38cd-2f7e-e4d6-53d6519facb4/mzi.akuwasch.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_029",
+        "title": "Endless Love",
+        "artist": "Diana Ross & Lionel Richie",
+        "releaseYear": 1981,
+        "album": "The Definitive Collection",
+        "appleMusicId": "1440783169",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/eb/98/82eb9852-fd06-697d-9630-bf4c3fe136ff/06UMGIM45469.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_030",
+        "title": "In the Air Tonight",
+        "artist": "Phil Collins",
+        "releaseYear": 1981,
+        "album": "Face Value (Remastered)",
+        "appleMusicId": "1076060806",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d2/d8/d6/d2d8d6ad-85d4-7024-9726-e1f312beb522/603497889754.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_031",
+        "title": "Hard to Say I'm Sorry",
+        "artist": "Chicago",
+        "releaseYear": 1982,
+        "album": "The Best of Chicago (40th Anniversary Edition) [Remastered]",
+        "appleMusicId": "265626452",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/32/9e/de/dj.zklonsya.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_032",
+        "title": "Total Eclipse of the Heart",
+        "artist": "Bonnie Tyler",
+        "releaseYear": 1983,
+        "album": "Faster Than the Speed of Night",
+        "appleMusicId": "1504111288",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/74/b8/2074b81d-d546-b0c2-d85b-dda3a5e17661/886448236856.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_033",
+        "title": "Time After Time",
+        "artist": "Cyndi Lauper",
+        "releaseYear": 1983,
+        "album": "She's So Unusual: A 30th Anniversary Celebration (Deluxe Edition)",
+        "appleMusicId": "795192837",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/aa/19/06aa194a-56af-5dfd-aeae-7fae8c8ea97a/886444329651.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_034",
+        "title": "True",
+        "artist": "Spandau Ballet",
+        "releaseYear": 1983,
+        "album": "Gold: The Best of Spandau Ballet",
+        "appleMusicId": "697480528",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/12/f3/f3/12f3f32b-5164-6bc6-ee55-1c6ff918cc6d/dj.yblscykq.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_035",
+        "title": "Every Breath You Take",
+        "artist": "The Police",
+        "releaseYear": 1983,
+        "album": "The Police",
+        "appleMusicId": "1440805336",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/e1/fa/62e1fa25-2c44-49d9-de33-34ab053ba5a7/07UMGIM08073.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_036",
+        "title": "Forever Young",
+        "artist": "Alphaville",
+        "releaseYear": 1984,
+        "album": "First Harvest 1984-1992",
+        "appleMusicId": "73255043",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d22/h05/s05.qwwmqauc.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_037",
+        "title": "I Want to Know What Love Is",
+        "artist": "Foreigner",
+        "releaseYear": 1984,
+        "album": "No End In Sight: The Very Best of Foreigner (Remastered)",
+        "appleMusicId": "284531789",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/af/7b/a2/af7ba295-c0c0-ba8d-17da-5cc52959a602/mzi.ykpmzuxm.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_038",
+        "title": "Careless Whisper",
+        "artist": "George Michael",
+        "releaseYear": 1984,
+        "album": "Ladies & Gentlemen",
+        "appleMusicId": "429945616",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/46/95/8946959a-e959-f22d-ced2-745feb799454/mzm.upagbaeg.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_039",
+        "title": "The Power of Love",
+        "artist": "Jennifer Rush",
+        "releaseYear": 1984,
+        "album": "Jennifer Rush",
+        "appleMusicId": "209433632",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/10/39/bd/mzi.sollmbcs.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_040",
+        "title": "Hello",
+        "artist": "Lionel Richie",
+        "releaseYear": 1984,
+        "album": "The Definitive Collection",
+        "appleMusicId": "1440783181",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/eb/98/82eb9852-fd06-697d-9630-bf4c3fe136ff/06UMGIM45469.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_041",
+        "title": "Against All Odds (Take a Look at Me Now)",
+        "artist": "Phil Collins",
+        "releaseYear": 1984,
+        "album": "The Singles (Deluxe Edition)",
+        "appleMusicId": "1148701808",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/36/d4/03/36d40372-673f-c025-d459-f84ab8b6630a/dj.qqfzgcpy.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_042",
+        "title": "Purple Rain",
+        "artist": "Prince",
+        "releaseYear": 1984,
+        "album": "Ultimate",
+        "appleMusicId": "322848569",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/ca/5f/c7/dj.xgrzfdhn.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_043",
+        "title": "I Just Called to Say I Love You",
+        "artist": "Stevie Wonder",
+        "releaseYear": 1984,
+        "album": "The Woman in Red (Original Motion Picture Soundtrack)",
+        "appleMusicId": "1443900460",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c3/dd/f8/c3ddf870-42a0-d21b-b503-a8e09a589875/00602537840809.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_044",
+        "title": "Drive",
+        "artist": "The Cars",
+        "releaseYear": 1984,
+        "album": "Heartbeat City",
+        "appleMusicId": "1088528666",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4a/56/52/4a56520d-7c2b-ae69-0057-4c9827e4ad06/603497879038.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_045",
+        "title": "Heaven",
+        "artist": "Bryan Adams",
+        "releaseYear": 1985,
+        "album": "Reckless (30th Anniversary) [Deluxe Edition]",
+        "appleMusicId": "1440823902",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e4/9b/c2/e49bc283-607b-9f0b-d7d4-adaba6cd3ff3/14UMGIM34434.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_046",
+        "title": "Saving All My Love for You",
+        "artist": "Whitney Houston",
+        "releaseYear": 1985,
+        "album": "Whitney Houston (The Deluxe Anniversary Edition)",
+        "appleMusicId": "349286431",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/6e/22/106e222a-d2d2-2790-6c14-e334d84acd71/884977441178.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_047",
+        "title": "Take My Breath Away",
+        "artist": "Berlin",
+        "releaseYear": 1986,
+        "album": "Top Gun (Original Motion Picture Soundtrack) [Special Expanded Edition]",
+        "appleMusicId": "387194076",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/81/2f/27/812f27f8-4c88-7b16-8a54-5113fa169781/dj.jvcruggi.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_048",
+        "title": "The Lady in Red",
+        "artist": "Chris de Burgh",
+        "releaseYear": 1986,
+        "album": "Into the Light (Reissue)",
+        "appleMusicId": "1435413620",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/71/2c/4d712cfc-cb02-0dbb-5222-b354b4ccfe9e/00602567822257.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_049",
+        "title": "True Colors",
+        "artist": "Cyndi Lauper",
+        "releaseYear": 1986,
+        "album": "True Colors",
+        "appleMusicId": "193521054",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/71/17/43/7117438f-1691-db1b-0127-1af49dd59851/mzi.qnpikgfg.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_050",
+        "title": "Alone",
+        "artist": "Heart",
+        "releaseYear": 1987,
+        "album": "Bad Animals",
+        "appleMusicId": "724077447",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/86/2b/7a/862b7a60-5b32-1153-33ca-25f5a339d40d/13UABIM59256.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_051",
+        "title": "With or Without You",
+        "artist": "U2",
+        "releaseYear": 1987,
+        "album": "The Best of 1980-1990",
+        "appleMusicId": "1440894770",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/cd/b2/d9cdb23f-37a3-9c90-4bbf-e4b99c6b8228/17UMGIM84937.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_052",
+        "title": "It Must Have Been Love",
+        "artist": "Roxette",
+        "releaseYear": 1990,
+        "album": "It Must Have Been Love - Single",
+        "appleMusicId": "976541449",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/72/e3/1872e3d5-20d4-dcf1-c3af-a87a553b296c/825646124688.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_053",
+        "title": "Wind of Change",
+        "artist": "Scorpions",
+        "releaseYear": 1990,
+        "album": "Crazy World",
+        "appleMusicId": "1440761801",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/91/8b/82918b5d-2388-d8ea-ae9e-45c8222baf25/06UMGIM03503.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_054",
+        "title": "Nothing Compares 2 U",
+        "artist": "Sinéad O'Connor",
+        "releaseYear": 1990,
+        "album": "I Do Not Want What I Haven't Got",
+        "appleMusicId": "1629185307",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/19/3f/fa193fc7-f9cf-c84e-c7ef-77b2fceb3a3e/5054526647565.png/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_055",
+        "title": "(Everything I Do) I Do It for You",
+        "artist": "Bryan Adams",
+        "releaseYear": 1991,
+        "album": "Waking Up the Neighbours",
+        "appleMusicId": "1440784715",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a1/e2/48/a1e248b2-fa77-1537-3702-642ba4fa3d48/06UMGIM43948.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_056",
+        "title": "More Than Words",
+        "artist": "Extreme",
+        "releaseYear": 1991,
+        "album": "Extreme II: Pornograffitti",
+        "appleMusicId": "1445752097",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/51/37/13513726-9197-8dea-bf06-b134044f8d34/06UMGIM00648.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_057",
+        "title": "November Rain",
+        "artist": "Guns N' Roses",
+        "releaseYear": 1991,
+        "album": "Use Your Illusion I",
+        "appleMusicId": "1644730834",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/60/fe/ee/60feeeff-5679-5d14-aec8-b98e452ba81c/22UMGIM84636.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_058",
+        "title": "Nothing Else Matters",
+        "artist": "Metallica",
+        "releaseYear": 1991,
+        "album": "Metallica (Remastered)",
+        "appleMusicId": "1571969050",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c6/9b/1d/c69b1ddb-f873-53b4-9fc9-87ca49af2062/21UMGIM48676.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_059",
+        "title": "Bed of Roses",
+        "artist": "Bon Jovi",
+        "releaseYear": 1992,
+        "album": "Keep the Faith",
+        "appleMusicId": "1440826868",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/55/2b/c8/552bc84d-14d6-23b0-f4ec-dc2b8fd7bd53/14UMGIM44516.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_060",
+        "title": "Tears in Heaven",
+        "artist": "Eric Clapton",
+        "releaseYear": 1992,
+        "album": "Clapton Chronicles: The Best of Eric Clapton",
+        "appleMusicId": "1648144423",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b4/a8/99/b4a89922-4b67-104e-f85c-d6d478303e65/93624755364.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_061",
+        "title": "I Will Always Love You",
+        "artist": "Whitney Houston",
+        "releaseYear": 1992,
+        "album": "The Bodyguard (Original Soundtrack Album)",
+        "appleMusicId": "388151901",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/f3/e9/82f3e968-8174-c5eb-7fc5-36384d050129/dj.mdauihuy.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_062",
+        "title": "All for Love",
+        "artist": "Bryan Adams, Rod Stewart & Sting",
+        "releaseYear": 1993,
+        "album": "If We Fall In Love Tonight",
+        "appleMusicId": "129018516",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f7/58/2e/f7582edf-52aa-d27e-52a2-5f7a1301e558/dj.ocraeprq.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_063",
+        "title": "Hero",
+        "artist": "Mariah Carey",
+        "releaseYear": 1993,
+        "album": "Mariah Carey: Greatest Hits",
+        "appleMusicId": "269295868",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/ae/43/0fae4354-343c-d6dd-5f8c-f6431c45afa5/mzi.cafeiqji.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_064",
+        "title": "I'd Do Anything for Love (But I Won't Do That)",
+        "artist": "Meat Loaf",
+        "releaseYear": 1993,
+        "album": "Bat Out of Hell II - Back Into Hell",
+        "appleMusicId": "724203469",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3e/ac/ae/3eacae94-c553-c50d-fcc3-61eb243de9a9/00724383906758.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_065",
+        "title": "Always",
+        "artist": "Bon Jovi",
+        "releaseYear": 1994,
+        "album": "Cross Road",
+        "appleMusicId": "1423285054",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9a/ed/d0/9aedd0b6-e815-9f20-19b8-58b93fa9b1d0/06UMGIM04503.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_066",
+        "title": "Can You Feel the Love Tonight",
+        "artist": "Elton John",
+        "releaseYear": 1994,
+        "album": "The Lion King (Original Motion Picture Soundtrack)",
+        "appleMusicId": "1445733073",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ce/80/89/ce808921-d594-fa7f-03e8-adcc92a69de8/06PNDIM00020.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_067",
+        "title": "Kiss from a Rose",
+        "artist": "Seal",
+        "releaseYear": 1994,
+        "album": "Seal II",
+        "appleMusicId": "302788219",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/34/b5/2f/34b52f15-c64a-6971-78d3-277d08d9779d/dj.bxnijqdz.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_068",
+        "title": "Earth Song",
+        "artist": "Michael Jackson",
+        "releaseYear": 1995,
+        "album": "Michael Jackson's This Is It (The Music That Inspired the Movie)",
+        "appleMusicId": "336644234",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/2a/82/a5/2a82a59b-6e79-7c39-761a-c1d3b82e93cb/dj.dzbxcmnk.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_069",
+        "title": "Because You Loved Me",
+        "artist": "Céline Dion",
+        "releaseYear": 1996,
+        "album": "Falling Into You",
+        "appleMusicId": "1473319252",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/2c/fa/fd2cfa89-c6c4-e564-8e6e-7f03a5377744/886447854761.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_070",
+        "title": "Un-Break My Heart",
+        "artist": "Toni Braxton",
+        "releaseYear": 1996,
+        "album": "Secrets",
+        "appleMusicId": "526521417",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fd/61/1f/fd611f8f-1edc-8c6a-ce32-2882441f5f82/886443468986.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_071",
+        "title": "My Heart Will Go On",
+        "artist": "Céline Dion",
+        "releaseYear": 1997,
+        "album": "All the Way... A Decade of Song",
+        "appleMusicId": "250478333",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/ac/91/80/mzi.ocgrgsev.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_072",
+        "title": "Torn",
+        "artist": "Natalie Imbruglia",
+        "releaseYear": 1997,
+        "album": "Left of the Middle",
+        "appleMusicId": "263570536",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/71/48/49/71484921-1017-035e-59bd-d0726cde0372/743215713821.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_073",
+        "title": "Angels",
+        "artist": "Robbie Williams",
+        "releaseYear": 1997,
+        "album": "Life Thru a Lens",
+        "appleMusicId": "727506102",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/87/d6/7087d62d-f751-c9c3-5c5c-d3fe7caa307b/13UABIM56247.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_074",
+        "title": "I Don't Want to Miss a Thing",
+        "artist": "Aerosmith",
+        "releaseYear": 1998,
+        "album": "I Don't Want To Miss A Thing EP",
+        "appleMusicId": "1660108804",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/08/3f/fb/083ffb78-ce26-bd3f-d13d-e066b7eb708d/22UM1IM35761.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_075",
+        "title": "Iris",
+        "artist": "Goo Goo Dolls",
+        "releaseYear": 1998,
+        "album": "Greatest Hits, Vol. One: The Singles",
+        "appleMusicId": "267537169",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/b4/0c/98/mzi.vhowcacb.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_076",
+        "title": "Frozen",
+        "artist": "Madonna",
+        "releaseYear": 1998,
+        "album": "Ray of Light",
+        "appleMusicId": "952683",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dd/2b/8d/dd2b8d84-e032-94d2-473a-3f8efd18fe36/dj.rwfgroxa.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_077",
+        "title": "I Want It That Way",
+        "artist": "Backstreet Boys",
+        "releaseYear": 1999,
+        "album": "Millennium",
+        "appleMusicId": "283567164",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/6b/e9/5f6be919-1b9e-30ef-45b7-cc27fc428fd5/012414167224.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_078",
+        "title": "Fallin'",
+        "artist": "Alicia Keys",
+        "releaseYear": 2001,
+        "album": "Songs In A Minor",
+        "appleMusicId": "256937038",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bb/4d/55/bb4d552c-04d8-29ba-1b41-6ff8bcd199a5/808132000222.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_079",
+        "title": "Hero",
+        "artist": "Enrique Iglesias",
+        "releaseYear": 2001,
+        "album": "Escape (Bonus Track Version)",
+        "appleMusicId": "1440914896",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3c/9c/03/3c9c03b1-e67f-f78d-7c8a-a8344b603679/06UMGIM39481.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_080",
+        "title": "Beautiful",
+        "artist": "Christina Aguilera",
+        "releaseYear": 2002,
+        "album": "Stripped",
+        "appleMusicId": "279647290",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/48/54/c8/4854c8db-36ed-4c5b-3c09-9739b570d93e/dj.gctnwros.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_081",
+        "title": "The Scientist",
+        "artist": "Coldplay",
+        "releaseYear": 2002,
+        "album": "A Rush of Blood to the Head",
+        "appleMusicId": "1122776155",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/b4/2a/b9b42ad1-1e25-5096-da43-497a247e69a3/190295978051.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_082",
+        "title": "Feel",
+        "artist": "Robbie Williams",
+        "releaseYear": 2002,
+        "album": "Escapology",
+        "appleMusicId": "727506071",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/16/1f/d7/161fd73a-0c0e-90c4-a9b0-1229d139f2de/13UABIM56249.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_083",
+        "title": "A Thousand Miles",
+        "artist": "Vanessa Carlton",
+        "releaseYear": 2002,
+        "album": "A Thousand Miles - Single",
+        "appleMusicId": "1699263739",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0c/7e/07/0c7e078d-f298-3b86-cd63-c7a1562b66ba/23UMGIM83210.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_084",
+        "title": "My Immortal",
+        "artist": "Evanescence",
+        "releaseYear": 2003,
+        "album": "Fallen",
+        "appleMusicId": "1440666496",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/4c/21/104c21e6-9ef0-4d3a-d1bd-d47167f121e5/00601501406300.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_085",
+        "title": "Fix You",
+        "artist": "Coldplay",
+        "releaseYear": 2005,
+        "album": "X&Y",
+        "appleMusicId": "1123076826",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0c/82/48/0c8248a8-4a5b-d30d-8056-f32d650d2fc9/190295978068.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_086",
+        "title": "You're Beautiful",
+        "artist": "James Blunt",
+        "releaseYear": 2005,
+        "album": "You're Beautiful - Single",
+        "appleMusicId": "73612881",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d27/h11/s06.nmthemvr.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_087",
+        "title": "Chasing Cars",
+        "artist": "Snow Patrol",
+        "releaseYear": 2006,
+        "album": "Chasing Cars - Single",
+        "appleMusicId": "1444394470",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ea/73/5b/ea735b2c-8a12-ea3e-1874-4825441cb302/06UMGIM28477.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_088",
+        "title": "Bleeding Love",
+        "artist": "Leona Lewis",
+        "releaseYear": 2007,
+        "album": "Spirit",
+        "appleMusicId": "270153278",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/fd/99/b6fd99c2-05af-c5a7-da91-d1b5a25cfbfc/mzi.baehlcwm.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_089",
+        "title": "Apologize",
+        "artist": "Timbaland feat. OneRepublic",
+        "releaseYear": 2007,
+        "album": "Dreaming Out Loud",
+        "appleMusicId": "1440889876",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/5b/2c/bc5b2c34-a392-3cd2-4077-12d6b8451ba3/07UMGIM16721.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_090",
+        "title": "Make You Feel My Love",
+        "artist": "Adele",
+        "releaseYear": 2008,
+        "album": "19 (Deluxe Edition)",
+        "appleMusicId": "295832779",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/38/24/49/3824496b-f594-8a98-2817-fb625dfd1af8/634904531362.png/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_091",
+        "title": "Halo",
+        "artist": "Beyoncé",
+        "releaseYear": 2008,
+        "album": "I AM...SASHA FIERCE (Deluxe Version)",
+        "appleMusicId": "295784003",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/52/f9/76/52f976b0-016e-a3bf-1897-f69fb5d002d7/mzi.csyboqno.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_092",
+        "title": "Use Somebody",
+        "artist": "Kings of Leon",
+        "releaseYear": 2008,
+        "album": "Use Somebody - EP",
+        "appleMusicId": "307744671",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/cb/fb/34/cbfb34bf-9904-c3e5-6488-46deda9028a9/888880995681.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_093",
+        "title": "Run",
+        "artist": "Leona Lewis",
+        "releaseYear": 2008,
+        "album": "Run - Single",
+        "appleMusicId": "299246218",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/81/9c/mzi.ufkzfxpo.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_094",
+        "title": "Jar of Hearts",
+        "artist": "Christina Perri",
+        "releaseYear": 2010,
+        "album": "Jar of Hearts - Single",
+        "appleMusicId": "384246369",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/82/ac/a782ace7-7922-3970-d024-b8f4a499295b/mzi.cggkvtra.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_095",
+        "title": "Someone Like You",
+        "artist": "Adele",
+        "releaseYear": 2011,
+        "album": "21",
+        "appleMusicId": "403037927",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/df/0a/f8df0ac9-ae76-9dae-86d3-4e913fc54fb1/634904152062.png/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_096",
+        "title": "A Thousand Years",
+        "artist": "Christina Perri",
+        "releaseYear": 2011,
+        "album": "The Twilight Saga: Breaking Dawn, Pt. 1 (Original Motion Picture Soundtrack) [Deluxe Version]",
+        "appleMusicId": "467980724",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f5/2e/83/f52e8357-9cf4-e644-c365-3c21839f85ac/mzi.staekbjw.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_097",
+        "title": "Let Her Go",
+        "artist": "Passenger",
+        "releaseYear": 2012,
+        "album": "All the Little Lights (Deluxe Version)",
+        "appleMusicId": "694621758",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/a8/fc/70a8fc40-b066-5af2-5d45-5dd81678ba45/4250783614956_1448.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_098",
+        "title": "Stay",
+        "artist": "Rihanna feat. Mikky Ekko",
+        "releaseYear": 2012,
+        "album": "Unapologetic",
+        "appleMusicId": "1443232529",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/24/4f/99/244f99bf-4417-421e-0ee6-934b02ff4b1b/16UMGIM59235.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_099",
+        "title": "Another Love",
+        "artist": "Tom Odell",
+        "releaseYear": 2012,
+        "album": "Heartbroken",
+        "appleMusicId": "1064992880",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/22/91/9d/22919d50-e52d-819f-7f69-9aac6cea2866/886445574616.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_100",
+        "title": "Say Something",
+        "artist": "A Great Big World & Christina Aguilera",
+        "releaseYear": 2013,
+        "album": "Say Something - Single",
+        "appleMusicId": "1435642123",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/87/a6/d7/87a6d729-7719-cbcc-9e47-4ef2a6062ba4/886444319638.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_101",
+        "title": "All of Me",
+        "artist": "John Legend",
+        "releaseYear": 2013,
+        "album": "Love in the Future (Expanded Edition)",
+        "appleMusicId": "1441844542",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/22/71/b9/2271b906-85b3-06ee-e611-489b91df0b73/886444160742.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_102",
+        "title": "Thinking Out Loud",
+        "artist": "Ed Sheeran",
+        "releaseYear": 2014,
+        "album": "x (Deluxe Edition)",
+        "appleMusicId": "858512639",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/58/a2/fa/58a2fa39-e090-78ae-ad6c-870ad1dfd276/dj.xcygdfkl.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_103",
+        "title": "Stay with Me",
+        "artist": "Sam Smith",
+        "releaseYear": 2014,
+        "album": "In the Lonely Hour",
+        "appleMusicId": "1440814425",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/80/74/b6/8074b6bc-387f-6cc9-5ede-92b76396ad5f/13UAEIM58958.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_104",
+        "title": "Hello",
+        "artist": "Adele",
+        "releaseYear": 2015,
+        "album": "25",
+        "appleMusicId": "1051333148",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/e0/59/89e0595b-6cfb-ee43-eb31-89e5eb8c3a69/634904074050.png/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_105",
+        "title": "Love Yourself",
+        "artist": "Justin Bieber",
+        "releaseYear": 2015,
+        "album": "Purpose",
+        "appleMusicId": "1440826328",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/a4/dc/81a4dc50-8d7e-6ae5-71d3-f83393348248/15UMGIM59807.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_106",
+        "title": "Say You Won't Let Go",
+        "artist": "James Arthur",
+        "releaseYear": 2016,
+        "album": "Back from the Edge (Deluxe Edition)",
+        "appleMusicId": "1147252591",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/c2/89/9cc289cb-66fe-a754-8ec7-859d76d65c55/886445946789.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_107",
+        "title": "Perfect",
+        "artist": "Ed Sheeran",
+        "releaseYear": 2017,
+        "album": "÷ (Deluxe)",
+        "appleMusicId": "1193700926",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/03/4c/20034cdb-b2b1-74a7-2ec0-521ccf471bbd/190295851286.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_108",
+        "title": "Too Good at Goodbyes",
+        "artist": "Sam Smith",
+        "releaseYear": 2017,
+        "album": "The Thrill of It All (Special Video Edition)",
+        "appleMusicId": "1536646948",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/ee/26/c7ee26a6-8b1e-c224-4872-bb5df0614e64/17UM1IM18858.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_109",
+        "title": "Lovely",
+        "artist": "Billie Eilish & Khalid",
+        "releaseYear": 2018,
+        "album": "lovely - Single",
+        "appleMusicId": "1369380479",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/94/d4/2794d4fc-c3e2-2373-3e6c-dd82fd5aefe6/18UMGIM18200.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_110",
+        "title": "Shallow",
+        "artist": "Lady Gaga & Bradley Cooper",
+        "releaseYear": 2018,
+        "album": "A Star Is Born Soundtrack",
+        "appleMusicId": "1434371887",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b1/9f/ef/b19fef51-79de-a940-e8ab-9e4e07b04d96/18UMGIM53752.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_111",
+        "title": "Someone You Loved",
+        "artist": "Lewis Capaldi",
+        "releaseYear": 2018,
+        "album": "Breach - EP",
+        "appleMusicId": "1441539154",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/05/f7/af/05f7af37-526e-5e6e-e4cd-9e4bc3da0756/18UMGIM52528.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_112",
+        "title": "Arcade",
+        "artist": "Duncan Laurence",
+        "releaseYear": 2019,
+        "album": "Arcade (feat. FLETCHER) - Single",
+        "appleMusicId": "1540580799",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7c/b4/88/7cb48817-9360-412b-4699-63bc9787b0cb/20UM1IM05239.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_113",
+        "title": "Easy on Me",
+        "artist": "Adele",
+        "releaseYear": 2021,
+        "album": "30",
+        "appleMusicId": "1590036021",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/6d/7c/736d7cfb-c79d-c9a9-4170-5e71d008dea1/886449666430.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_114",
+        "title": "drivers license",
+        "artist": "Olivia Rodrigo",
+        "releaseYear": 2021,
+        "album": "SOUR",
+        "appleMusicId": "1560735480",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/ed/8c/02ed8cab-c089-2fdd-7ce6-ab334a9a4e19/21UMGIM26093.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_115",
+        "title": "Glimpse of Us",
+        "artist": "Joji",
+        "releaseYear": 2022,
+        "album": "Glimpse of Us - Single",
+        "appleMusicId": "6837369271",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/b0/c2/f4b0c285-4bc1-1a7e-8a8a-f4161ce1d830/054391890016_Cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_116",
+        "title": "Hold My Hand",
+        "artist": "Lady Gaga",
+        "releaseYear": 2022,
+        "album": "Top Gun: Maverick (Music from the Motion Picture)",
+        "appleMusicId": "1621817905",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e6/14/14/e6141444-6597-4c3a-7ad1-86304528acf4/22UMGIM45569.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_117",
+        "title": "What Was I Made For?",
+        "artist": "Billie Eilish",
+        "releaseYear": 2023,
+        "album": "Barbie The Album",
+        "appleMusicId": "1689239800",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/54/97/c05497aa-c19f-bf4f-de29-71edf30fbefb/075679688767.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_118",
+        "title": "Lose Control",
+        "artist": "Teddy Swims",
+        "releaseYear": 2023,
+        "album": "Lose Control (The Village Sessions) - Single",
+        "appleMusicId": "1763701397",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/25/36/c82536ac-c9c5-a5a5-9b85-3a694d4919ce/054391248688.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_119",
+        "title": "Beautiful Things",
+        "artist": "Benson Boone",
+        "releaseYear": 2024,
+        "album": "Beautiful Things - Single",
+        "appleMusicId": "1724488124",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/54/f4/92/54f49210-e260-b519-ebbd-f4f40ee710cd/054391342751.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "ballad"
+        ]
+      },
+      {
+        "id": "pop_120",
+        "title": "Die With A Smile",
+        "artist": "Lady Gaga & Bruno Mars",
+        "releaseYear": 2024,
+        "album": "MAYHEM",
+        "appleMusicId": "1792667027",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/11/d1/be11d187-1aeb-99f3-01c5-597ed65cdb6a/25UMGIM07433.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "ballad"
+        ]
+      }
+    ]
+  }
+}

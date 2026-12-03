@@ -1,0 +1,1315 @@
+{
+  "format": "hithistory-pack",
+  "schemaVersion": 1,
+  "verifiedByUser": true,
+  "integrityHash": "hh1:bbc61c2f882c971183b7268661846d8846db5ccbb7ce94250d20baf4418c6d90",
+  "pack": {
+    "id": "official_sommerhits_v1",
+    "name": "Sommerhits & Summer Party",
+    "description": "100 sonnige Sommerhits, Latin-Ohrwürmer & Strand-Party-Klassiker aus sieben Jahrzehnten (1963–2024).",
+    "authorName": "HitHistory Official",
+    "createdAt": "2026-12-03T13:30:00.000Z",
+    "songs": [
+      {
+        "id": "somm_001",
+        "title": "Surfin' U.S.A.",
+        "artist": "The Beach Boys",
+        "releaseYear": 1963,
+        "album": "The Very Best of The Beach Boys: Sounds of Summer",
+        "appleMusicId": "725823658",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e7/23/02/e7230264-d5a9-a3b0-9eee-c6af522781fb/13UABIM59247.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_002",
+        "title": "Good Vibrations",
+        "artist": "The Beach Boys",
+        "releaseYear": 1966,
+        "album": "Smiley Smile (Mono & Stereo)",
+        "appleMusicId": "1442865074",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/62/6c/94626c44-4657-739e-e639-39ae55e6d2cc/13UABIM03827.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_003",
+        "title": "Summer in the City",
+        "artist": "The Lovin' Spoonful",
+        "releaseYear": 1966,
+        "album": "Hums of the Lovin' Spoonful (Remastered)",
+        "appleMusicId": "253681783",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/89/61/cc/8961ccce-113b-a100-ff17-1010f62de334/dj.agbyendu.jpg/500x500bb.jpg",
+        "tags": [
+          "1960s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_004",
+        "title": "In the Summertime",
+        "artist": "Mungo Jerry",
+        "releaseYear": 1970,
+        "album": "In the Summertime",
+        "appleMusicId": "1440741632",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/06/c5/cc/06c5cc0d-0000-0bc3-a103-0d26f59c50f7/5414939515170.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_005",
+        "title": "Samba Pa Ti",
+        "artist": "Santana",
+        "releaseYear": 1970,
+        "album": "Abraxas",
+        "appleMusicId": "871146612",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/30/03/7f/30037fd6-3292-1806-c806-5341391c9aac/886444593038.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_006",
+        "title": "Sunny",
+        "artist": "Boney M.",
+        "releaseYear": 1976,
+        "album": "The Greatest Hits",
+        "appleMusicId": "402741473",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3c/62/37/3c623771-cd39-b955-02f6-3ad01b2b30f9/888880774378.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_007",
+        "title": "Dreadlock Holiday",
+        "artist": "10cc",
+        "releaseYear": 1978,
+        "album": "Bloody Tourists",
+        "appleMusicId": "1444101171",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/94/1c/19/941c1993-dcf8-5c78-0c04-a90f5a512e22/00731453497320.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_008",
+        "title": "Rivers of Babylon",
+        "artist": "Boney M.",
+        "releaseYear": 1978,
+        "album": "Nightflight to Venus (2007 Remastered Version)",
+        "appleMusicId": "250727833",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/7d/8d/d97d8df4-d396-92b4-a68d-916718a9d454/dj.vmtarinh.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_009",
+        "title": "Summer Nights",
+        "artist": "John Travolta & Olivia Newton-John",
+        "releaseYear": 1978,
+        "album": "Grease (The Original Soundtrack from the Motion Picture)",
+        "appleMusicId": "1440844694",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/d5/dc/25d5dc67-bf45-6e42-510e-bcf6bcee1cda/00602547377951.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1970s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_010",
+        "title": "Hot in the City",
+        "artist": "Billy Idol",
+        "releaseYear": 1982,
+        "album": "Hot In the City - Single",
+        "appleMusicId": "726174291",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/fa/72/af/fa72afa2-a7d3-72f2-92da-38298c1839e6/05099996889152.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_011",
+        "title": "Cruel Summer",
+        "artist": "Bananarama",
+        "releaseYear": 1983,
+        "album": "Bananarama (Collector's Edition)",
+        "appleMusicId": "1299774701",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/77/21/5f/77215f5e-d4fc-66f4-edbd-d30a8cdda191/190295715779.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_012",
+        "title": "Walking on Sunshine",
+        "artist": "Katrina & The Waves",
+        "releaseYear": 1983,
+        "album": "Anthology",
+        "appleMusicId": "723501674",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/b6/37/f6b6378c-9b34-72fb-9abe-4a6d6042ad53/13ULAIM49571.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_013",
+        "title": "Sunshine Reggae",
+        "artist": "Laid Back",
+        "releaseYear": 1983,
+        "album": "Good Vibes - The Very Best of Laid Back",
+        "appleMusicId": "693305942",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/a0/0d/d6a00d8f-e2f2-07cd-eed5-9bd8402efe54/5099923541450.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_014",
+        "title": "Holiday",
+        "artist": "Madonna",
+        "releaseYear": 1983,
+        "album": "Madonna",
+        "appleMusicId": "80815632",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d19/h20/mzi.ykiinwgl.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_015",
+        "title": "Club Tropicana",
+        "artist": "Wham!",
+        "releaseYear": 1983,
+        "album": "Fantastic",
+        "appleMusicId": "206897937",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0e/cf/4f/0ecf4fa2-bc8a-ee7f-d54f-3dd0b1ced3f9/5099745009022.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_016",
+        "title": "Summer of '69",
+        "artist": "Bryan Adams",
+        "releaseYear": 1984,
+        "album": "Reckless",
+        "appleMusicId": "1676125928",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/67/10/6b/67106b63-8edc-ef66-78f2-ad85b275074f/06UMGIM28735.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_017",
+        "title": "The Boys of Summer",
+        "artist": "Don Henley",
+        "releaseYear": 1984,
+        "album": "Building The Perfect Beast (Remastered 2024)",
+        "appleMusicId": "1761230752",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/e5/23/b7e52326-6c54-d20b-8640-02dc563d0e87/24UMGIM83915.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_018",
+        "title": "Mambo",
+        "artist": "Herbert Grönemeyer",
+        "releaseYear": 1984,
+        "album": "4630 Bochum (Remastered 1999)",
+        "appleMusicId": "1440942383",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ee/7f/87/ee7f876c-bc9f-cfb7-1d4d-494a14f44b54/05060238632751.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_019",
+        "title": "Live Is Life",
+        "artist": "Opus",
+        "releaseYear": 1984,
+        "album": "Live Is Life - Single",
+        "appleMusicId": "418513853",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/9b/3e/3d9b3e59-4024-1a71-055f-8a1cce7303aa/mzi.ykoukbsr.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_020",
+        "title": "La Isla Bonita",
+        "artist": "Madonna",
+        "releaseYear": 1987,
+        "album": "True Blue",
+        "appleMusicId": "80815277",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/f6/3d/abf63d25-a582-a1ef-dcc1-65dcda1ecbcb/mzi.klximtlq.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_021",
+        "title": "Don't Worry, Be Happy",
+        "artist": "Bobby McFerrin",
+        "releaseYear": 1988,
+        "album": "Simple Pleasures",
+        "appleMusicId": "723398328",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/be/15/97/be159727-1ea2-73bb-c9a8-03e320bb064d/13UABIM59265.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_022",
+        "title": "Kokomo",
+        "artist": "The Beach Boys",
+        "releaseYear": 1988,
+        "album": "50 Big Ones: Greatest Hits",
+        "appleMusicId": "1567706151",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cd/55/61/cd5561db-4425-e245-18f9-c63e467766a9/13UABIM35559.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_023",
+        "title": "Lambada",
+        "artist": "Kaoma",
+        "releaseYear": 1989,
+        "album": "La Lambada (Version originale 1989)",
+        "appleMusicId": "267982253",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/93/dc/4c/93dc4c19-8abd-3f5e-ade3-0cbbf5d7a4a5/mzi.jhacztdu.jpg/500x500bb.jpg",
+        "tags": [
+          "1980s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_024",
+        "title": "All That She Wants",
+        "artist": "Ace of Base",
+        "releaseYear": 1992,
+        "album": "The Sign (2015 Remastered Version)",
+        "appleMusicId": "959564061",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/42/59/8b/42598b61-bd54-aaa3-5280-d711569800b6/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_025",
+        "title": "Sweat (A La La La La Long)",
+        "artist": "Inner Circle",
+        "releaseYear": 1992,
+        "album": "Blazzin' Fire",
+        "appleMusicId": "1718311595",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0d/79/7c/0d797c4e-bed7-b98d-1660-e73a0a268ccb/881034653161.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_026",
+        "title": "Informer",
+        "artist": "Snow",
+        "releaseYear": 1992,
+        "album": "12 Inches of Snow",
+        "appleMusicId": "275025196",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/89/9f/b3/mzi.svfldmrc.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_027",
+        "title": "Lemon Tree",
+        "artist": "Fool's Garden",
+        "releaseYear": 1995,
+        "album": "Dish of the Day",
+        "appleMusicId": "1642728104",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d5/fb/80/d5fb804e-5f24-37dd-e0c8-b305393e06bc/4250330544736.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_028",
+        "title": "Macarena",
+        "artist": "Los Del Rio",
+        "releaseYear": 1995,
+        "album": "Hits of the 90s",
+        "appleMusicId": "255639186",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/7c/38/d87c3806-5453-c1dc-2db2-275f526fb37f/mzi.wmrxtfgq.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_029",
+        "title": "Maria",
+        "artist": "Ricky Martin",
+        "releaseYear": 1995,
+        "album": "A Medio Vivir",
+        "appleMusicId": "187288293",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/35/90/343590c6-d4a5-5909-be92-53049f70df4e/dj.dmlawlml.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_030",
+        "title": "Coco Jamboo",
+        "artist": "Mr. President",
+        "releaseYear": 1996,
+        "album": "Coco Jamboo",
+        "appleMusicId": "1877135727",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/77/53/99775360-7cfe-a7c6-7100-b96bfe605203/5026854678412.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_031",
+        "title": "Samba de Janeiro",
+        "artist": "Bellini",
+        "releaseYear": 1997,
+        "album": "Samba de Janeiro",
+        "appleMusicId": "1634569098",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/03/b4/ff/03b4ffc8-b54c-6a67-d916-611c8dbab75d/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_032",
+        "title": "Bailando",
+        "artist": "Loona",
+        "releaseYear": 1998,
+        "album": "Stars",
+        "appleMusicId": "1535789530",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b3/a5/b5/b3a5b57d-f780-ab7d-cfbe-0d0675efcd31/cover_10181060.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_033",
+        "title": "Hijo de la Luna",
+        "artist": "Loona",
+        "releaseYear": 1998,
+        "album": "Lunita",
+        "appleMusicId": "1806660856",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/6b/95/fc6b95b1-027b-ca3b-1198-13222a75a09b/4056813302875_3000.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_034",
+        "title": "Miami",
+        "artist": "Will Smith",
+        "releaseYear": 1998,
+        "album": "Big Willie Style",
+        "appleMusicId": "273258828",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0e/1c/65/0e1c657e-9c9a-6516-ee45-63092bef957d/mzi.fbfqyeqd.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_035",
+        "title": "Steal My Sunshine",
+        "artist": "Len",
+        "releaseYear": 1999,
+        "album": "You Can't Stop the Bum Rush",
+        "appleMusicId": "456827593",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/e2/35/81e23584-0116-dbd0-39bb-fe0560650a74/5099749602526.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_036",
+        "title": "Mambo No. 5 (A Little Bit of...)",
+        "artist": "Lou Bega",
+        "releaseYear": 1999,
+        "album": "Mambo No. 5 (A Little Bit Of...) - EP",
+        "appleMusicId": "1318383098",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/66/af/ab/66afab6e-c4fb-3f5e-19f0-b79bd4d4ea9d/886446819167.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_037",
+        "title": "Livin' la Vida Loca",
+        "artist": "Ricky Martin",
+        "releaseYear": 1999,
+        "album": "Ricky Martin",
+        "appleMusicId": "192821659",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/3c/ed/ab3cedd0-03a6-0802-ec42-2f48c4eb118c/074646989128.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_038",
+        "title": "Summer Son",
+        "artist": "Texas",
+        "releaseYear": 1999,
+        "album": "The Hush",
+        "appleMusicId": "1663562761",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c2/6c/9f/c26c9f50-d663-644f-f887-e7c9aabb7e5e/5400863123307_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "1990s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_039",
+        "title": "Who Let the Dogs Out",
+        "artist": "Baha Men",
+        "releaseYear": 2000,
+        "album": "Who Let the Dogs Out",
+        "appleMusicId": "723351644",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0b/37/10/0b3710e7-f427-939f-88b2-56ec186a6f03/13UABIM51494.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_040",
+        "title": "It Wasn't Me",
+        "artist": "Shaggy",
+        "releaseYear": 2000,
+        "album": "Hot Shot",
+        "appleMusicId": "1449315876",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/78/c0/5b78c053-c5d5-5414-6d95-2a9ab3d3c7a6/06UMGIM55575.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_041",
+        "title": "Summer Jam",
+        "artist": "The Underdog Project",
+        "releaseYear": 2000,
+        "album": "Summer Jam",
+        "appleMusicId": "306527836",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/f3/00/81f300db-ffce-3a94-82b3-d8f88db73057/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_042",
+        "title": "Whenever, Wherever",
+        "artist": "Shakira",
+        "releaseYear": 2001,
+        "album": "Laundry Service: Washed and Dried (Expanded Edition)",
+        "appleMusicId": "1593887503",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/36/58/5c/36585ce9-04a2-60f6-0d28-8578fcec8cce/886449563913.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_043",
+        "title": "Obsesión",
+        "artist": "Aventura",
+        "releaseYear": 2002,
+        "album": "Bachata Pa' la Raza",
+        "appleMusicId": "266815054",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/ff/02/c5/mzi.mgpqopdw.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_044",
+        "title": "Chihuahua",
+        "artist": "DJ BoBo",
+        "releaseYear": 2002,
+        "album": "Greatest Hits - New Versions",
+        "appleMusicId": "1558414522",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/2b/65/042b650a-0aa7-ab02-f202-d89b18c294d9/7619978250121_3000.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_045",
+        "title": "The Ketchup Song (Aserejé)",
+        "artist": "Las Ketchup",
+        "releaseYear": 2002,
+        "album": "Aserejé (The Ketchup Song) - Single",
+        "appleMusicId": "1362213727",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/05/56/27/05562700-1d3a-0f27-9fa3-1fd9cdd05f9f/192562272527.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_046",
+        "title": "Ab in den Süden",
+        "artist": "Buddy",
+        "releaseYear": 2003,
+        "album": "Hit Panorama: Der Schlager Party Mix",
+        "appleMusicId": "1525561513",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/a2/0f/4ea20f68-8043-ee6b-8249-8b0a4840c3ac/cover_10174044.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_047",
+        "title": "Dragostea Din Tei",
+        "artist": "O-Zone",
+        "releaseYear": 2003,
+        "album": "DiscO-Zone",
+        "appleMusicId": "1573309498",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bc/4c/9b/bc4c9ba4-e437-2e28-bcc6-154d489b3ac2/6420565323569.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_048",
+        "title": "Gasolina",
+        "artist": "Daddy Yankee",
+        "releaseYear": 2004,
+        "album": "Barrio Fino (Deluxe Version)",
+        "appleMusicId": "1786000124",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/66/f0/2f66f0f1-c3c2-9dc0-8391-04804cabc8cf/24CRGIM46808.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_049",
+        "title": "La Camisa Negra",
+        "artist": "Juanes",
+        "releaseYear": 2004,
+        "album": "La Camisa Negra - Single",
+        "appleMusicId": "1480441952",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8e/4f/2a/8e4f2a38-986b-51ff-f445-b6e375da3a2f/19UMGIM82065.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_050",
+        "title": "Love Generation",
+        "artist": "Bob Sinclar",
+        "releaseYear": 2005,
+        "album": "Love Generation (Radio Edit) [feat. Gary Pine] - Single",
+        "appleMusicId": "1727362040",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/2f/b8/6e2fb8bd-ae48-657d-b510-a095ca171d7d/3596974549296_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_051",
+        "title": "Hips Don't Lie",
+        "artist": "Shakira feat. Wyclef Jean",
+        "releaseYear": 2006,
+        "album": "Oral Fixation, Vol. 2 (Expanded Edition)",
+        "appleMusicId": "1817217063",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/b5/8a/0db58a8b-7b17-dd53-3464-116a415d0f49/196872648836.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_052",
+        "title": "Umbrella",
+        "artist": "Rihanna feat. JAY-Z",
+        "releaseYear": 2007,
+        "album": "Good Girl Gone Bad: Reloaded",
+        "appleMusicId": "1441154437",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_053",
+        "title": "Hot N Cold",
+        "artist": "Katy Perry",
+        "releaseYear": 2008,
+        "album": "One Of The Boys (15th Anniversary Edition)",
+        "appleMusicId": "1692814830",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/0c/75/b00c753b-62e1-2e3a-b7f1-50f2aa525afa/23UMGIM67793.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_054",
+        "title": "I Kissed a Girl",
+        "artist": "Katy Perry",
+        "releaseYear": 2008,
+        "album": "One of the Boys",
+        "appleMusicId": "715853245",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/ea/05/94ea0539-88ed-ac59-1b75-cd1aa36a3520/13UABIM50388.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_055",
+        "title": "All Summer Long",
+        "artist": "Kid Rock",
+        "releaseYear": 2008,
+        "album": "All Summer Long - Single",
+        "appleMusicId": "281700847",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/6c/34/d1/mzi.qpugokhl.jpg/500x500bb.jpg",
+        "tags": [
+          "2000s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_056",
+        "title": "Danza Kuduro",
+        "artist": "Don Omar feat. Lucenzo",
+        "releaseYear": 2010,
+        "album": "Fast Five (Original Motion Picture Soundtrack)",
+        "appleMusicId": "1440781761",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9d/de/92/9dde92c3-5b15-2c2f-0964-a1b4cda36e50/11ABKIM00016.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_057",
+        "title": "California Gurls",
+        "artist": "Katy Perry feat. Snoop Dogg",
+        "releaseYear": 2010,
+        "album": "Teenage Dream (Deluxe)",
+        "appleMusicId": "1013032025",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ba/ac/ae/baacae0e-6c44-6c1f-60d6-d7f9e6cc01d2/13UABIM57878.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_058",
+        "title": "Vamos a la Playa",
+        "artist": "Loona",
+        "releaseYear": 2010,
+        "album": "Stars",
+        "appleMusicId": "1535789374",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b3/a5/b5/b3a5b57d-f780-ab7d-cfbe-0d0675efcd31/cover_10181060.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_059",
+        "title": "Waka Waka (This Time for Africa)",
+        "artist": "Shakira",
+        "releaseYear": 2010,
+        "album": "Sale el Sol",
+        "appleMusicId": "888878529",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ec/15/38/ec1538d9-67b8-e561-6b11-bc5a266cba7c/886444681568.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_060",
+        "title": "Mr. Saxobeat",
+        "artist": "Alexandra Stan",
+        "releaseYear": 2011,
+        "album": "Saxobeats",
+        "appleMusicId": "1531504246",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fc/d8/76/fcd87668-a4dd-8ca9-d61d-cedac9d0fc01/19UM1IM10780.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_061",
+        "title": "Balada (Tchê Tcherere Tchê Tchê)",
+        "artist": "Gusttavo Lima",
+        "releaseYear": 2011,
+        "album": "Gusttavo Lima e Você (Ao Vivo)",
+        "appleMusicId": "1482037797",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/49/a9/2749a9e2-0238-23cb-9ed7-5e94d7416009/886447893432.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_062",
+        "title": "On the Floor",
+        "artist": "Jennifer Lopez feat. Pitbull",
+        "releaseYear": 2011,
+        "album": "LOVE? (Bonus Version)",
+        "appleMusicId": "1443129920",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fc/57/da/fc57da34-d446-924b-f67e-478dced0471f/11UMGIM10443.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_063",
+        "title": "Ai Se Eu Te Pego",
+        "artist": "Michel Teló",
+        "releaseYear": 2011,
+        "album": "Ai Se Eu Te Pego (Ao Vivo) - Single",
+        "appleMusicId": "1686152955",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/24/7b/5a/247b5a66-8d22-7b6f-ed47-8036b2cccb47/23UMGIM48912.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_064",
+        "title": "Tacatà",
+        "artist": "Tacabro",
+        "releaseYear": 2012,
+        "album": "Caribe 2012: Ai Se o Verão Te Pega!",
+        "appleMusicId": "1819000898",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/bf/6d/1bbf6d96-a584-c013-59e6-832c8134827e/199350927881.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_065",
+        "title": "Get Lucky",
+        "artist": "Daft Punk",
+        "releaseYear": 2013,
+        "album": "Random Access Memories",
+        "appleMusicId": "617154366",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_066",
+        "title": "Happy",
+        "artist": "Pharrell Williams",
+        "releaseYear": 2013,
+        "album": "G I R L",
+        "appleMusicId": "863835363",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/ff/5e/76ff5ee0-7ab4-2ac2-2598-486a9ccc06e1/886444516877.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_067",
+        "title": "Blurred Lines",
+        "artist": "Robin Thicke",
+        "releaseYear": 2013,
+        "album": "Blurred Lines (Deluxe Version)",
+        "appleMusicId": "1442971656",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/b1/b9/9fb1b976-bec0-1964-053d-001fed83a720/13UAAIM09929.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_068",
+        "title": "A Sky Full of Stars",
+        "artist": "Coldplay",
+        "releaseYear": 2014,
+        "album": "Ghost Stories",
+        "appleMusicId": "829910927",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/60/90/ad/6090adc3-8863-861d-afcc-23c55c6fe5da/dj.vmtulfyu.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_069",
+        "title": "Bailando",
+        "artist": "Enrique Iglesias",
+        "releaseYear": 2014,
+        "album": "Sem Olhar para Trás",
+        "appleMusicId": "1446515051",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/67/80/ca/6780ca3a-666e-84ee-f53b-e00a3ae80dfc/825646186884.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_070",
+        "title": "Firestone",
+        "artist": "Kygo feat. Conrad Sewell",
+        "releaseYear": 2014,
+        "album": "Firestone (feat. Conrad Sewell) - Single",
+        "appleMusicId": "1033456598",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e4/f3/23/e4f323a7-29fd-a429-4dc9-dbdd5c5e5b6a/mzm.nzvdusow.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_071",
+        "title": "Cheerleader (Felix Jaehn Remix)",
+        "artist": "OMI",
+        "releaseYear": 2014,
+        "album": "Me 4 U",
+        "appleMusicId": "1033360497",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/91/73/92917387-aeb3-f761-e4b6-1536c1a8e8a3/mzm.djjxxpzr.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_072",
+        "title": "Ain't Nobody (Loves Me Better)",
+        "artist": "Felix Jaehn feat. Jasmine Thompson",
+        "releaseYear": 2015,
+        "album": "Ain't Nobody (Loves Me Better) [feat. Jasmine Thompson] - Single",
+        "appleMusicId": "1444888648",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2d/68/de/2d68de5a-e1c3-9878-6930-13faf076a1fb/15UMGIM10985.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_073",
+        "title": "El Perdón",
+        "artist": "Nicky Jam & Enrique Iglesias",
+        "releaseYear": 2015,
+        "album": "FINAL (Vol.1)",
+        "appleMusicId": "1585690495",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/38/73/5b38734e-69dd-3b10-1107-989969ab131c/886449562565.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_074",
+        "title": "Duele el Corazón",
+        "artist": "Enrique Iglesias",
+        "releaseYear": 2016,
+        "album": "DUELE EL CORAZÓN (English Version) [feat. Tinashe & Javada] - Single",
+        "appleMusicId": "1135524226",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/2d/51/90/2d519078-cc33-72d1-f040-77367068c4dc/886446014098.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_075",
+        "title": "Can't Stop the Feeling!",
+        "artist": "Justin Timberlake",
+        "releaseYear": 2016,
+        "album": "Bailão da Virada - Top Hits 2024/2025",
+        "appleMusicId": "1782968833",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/76/69/d1766982-9d20-53b7-80f6-644ba6e2f78c/196872711578.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_076",
+        "title": "Sofia",
+        "artist": "Álvaro Soler",
+        "releaseYear": 2016,
+        "album": "Eterno Agosto",
+        "appleMusicId": "1534111691",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/05/d7/e1/05d7e189-c4d5-331f-0327-da3add4bae06/16UMGIM14728.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_077",
+        "title": "Subeme la Radio",
+        "artist": "Enrique Iglesias",
+        "releaseYear": 2017,
+        "album": "SÚBEME LA RADIO (feat. Descemer Bueno & Zion & Lennox) - Single",
+        "appleMusicId": "1206540519",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b4/de/95/b4de956d-34ee-911c-bb75-afa3106c5304/886446345000.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_078",
+        "title": "Despacito",
+        "artist": "Luis Fonsi feat. Daddy Yankee",
+        "releaseYear": 2017,
+        "album": "Despacito (Versión Urbana/Sky) - Single",
+        "appleMusicId": "1445011795",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/d6/58/11d658ed-2ee0-31bb-da65-3377b879f7fe/00602557543537.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_079",
+        "title": "Bella Ciao (Hugel Remix)",
+        "artist": "El Profesor",
+        "releaseYear": 2018,
+        "album": "Bella ciao (HUGEL Remix) - Single",
+        "appleMusicId": "1372331745",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/02/8b/e4/028be4e4-5b1b-892e-3cc3-15569994c3b3/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_080",
+        "title": "Shotgun",
+        "artist": "George Ezra",
+        "releaseYear": 2018,
+        "album": "Staying at Tamara's",
+        "appleMusicId": "1331589486",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/47/cf/b047cf32-2af6-7ed5-754e-e4eed488be27/886446561875.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_081",
+        "title": "Calma (Remix)",
+        "artist": "Pedro Capó & Farruko",
+        "releaseYear": 2018,
+        "album": "Calma (Remix) - Single",
+        "appleMusicId": "1437920364",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9f/47/11/9f4711a3-4e1d-22cd-b289-df12fb7d2f3e/886447355534.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_082",
+        "title": "La Cintura",
+        "artist": "Álvaro Soler",
+        "releaseYear": 2018,
+        "album": "The Best Of 2015 - 2022",
+        "appleMusicId": "1634604195",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/25/8d/72/258d720f-3b54-aae0-72a7-c1c247665b51/22UMGIM60477.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_083",
+        "title": "Con Calma",
+        "artist": "Daddy Yankee feat. Snow",
+        "releaseYear": 2019,
+        "album": "Con Calma (feat. Snow) - Single",
+        "appleMusicId": "1449106558",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/4e/ad/894eade7-f1d8-37bf-72f9-88c496eedfdd/19UMGIM00637.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_084",
+        "title": "Watermelon Sugar",
+        "artist": "Harry Styles",
+        "releaseYear": 2019,
+        "album": "Fine Line",
+        "appleMusicId": "1485802967",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/c4/c9/2bc4c9d4-3bc6-ab13-3f71-df0b89b173de/886448022213.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_085",
+        "title": "Old Town Road",
+        "artist": "Lil Nas X",
+        "releaseYear": 2019,
+        "album": "Old Town Road - Single",
+        "appleMusicId": "1456313177",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/3f/d3/713fd3d1-7ffc-ba46-73bf-aa577309ca52/886447622827.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_086",
+        "title": "Jerusalema",
+        "artist": "Master KG feat. Nomcebo Zikode",
+        "releaseYear": 2019,
+        "album": "Jerusalema (feat. Nomcebo Zikode) [Edit] - Single",
+        "appleMusicId": "1522736829",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/07/eb/e907ebfb-87a6-af40-efd3-fd087bce65c2/190295179212.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_087",
+        "title": "Señorita",
+        "artist": "Shawn Mendes & Camila Cabello",
+        "releaseYear": 2019,
+        "album": "Shawn Mendes (Deluxe)",
+        "appleMusicId": "1474313941",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/1d/95/731d9575-4dc2-23f9-baad-d3f624022020/18UMGIM23926.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_088",
+        "title": "Cruel Summer",
+        "artist": "Taylor Swift",
+        "releaseYear": 2019,
+        "album": "Lover",
+        "appleMusicId": "1468058171",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2010s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_089",
+        "title": "Levitating",
+        "artist": "Dua Lipa",
+        "releaseYear": 2020,
+        "album": "Future Nostalgia (The Moonlight Edition)",
+        "appleMusicId": "1551800727",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a7/26/e6/a726e67a-8c59-909a-30f6-0e1f9790a83f/20UM1IM17661.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_090",
+        "title": "Heat Waves",
+        "artist": "Glass Animals",
+        "releaseYear": 2020,
+        "album": "Dreamland",
+        "appleMusicId": "1508562516",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/8b/77/da8b7731-6f4f-eacf-5e74-8b23389eefa1/20UMGIM03371.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_091",
+        "title": "Savage Love",
+        "artist": "Jawsh 685 & Jason Derulo",
+        "releaseYear": 2020,
+        "album": "Savage Love (Laxed - Siren Beat) - Single",
+        "appleMusicId": "1517698089",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1a/91/0a/1a910a77-abae-e390-5eb1-6965476f667b/886448561804.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_092",
+        "title": "Save Your Tears",
+        "artist": "The Weeknd",
+        "releaseYear": 2020,
+        "album": "After Hours (Deluxe)",
+        "appleMusicId": "1505683980",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/3a/f7/833af71b-2e0c-3303-24f5-8f5c546c073b/20UMGIM21167.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_093",
+        "title": "Sunroof",
+        "artist": "Nicky Youre & dazy",
+        "releaseYear": 2021,
+        "album": "Good Times Go",
+        "appleMusicId": "1689433299",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1e/7d/78/1e7d788c-4cc7-4bb5-0e82-913d4b55ae58/196871151153.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_094",
+        "title": "Stay",
+        "artist": "The Kid LAROI & Justin Bieber",
+        "releaseYear": 2021,
+        "album": "STAY - Single",
+        "appleMusicId": "1574968888",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/89/59/6a/89596ab9-fa3c-8d08-4d95-a6450fa2013c/886449400515.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_095",
+        "title": "As It Was",
+        "artist": "Harry Styles",
+        "releaseYear": 2022,
+        "album": "Harry's House",
+        "appleMusicId": "1615585008",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/19/fb/2a19fb85-2f70-9e44-f2a9-82abe679b88e/886449990061.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_096",
+        "title": "About Damn Time",
+        "artist": "Lizzo",
+        "releaseYear": 2022,
+        "album": "About Damn Time - Single",
+        "appleMusicId": "1619135106",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/84/94/03/849403d7-0261-391e-ff14-0b801d50ab27/075679747563.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_097",
+        "title": "Flowers",
+        "artist": "Miley Cyrus",
+        "releaseYear": 2023,
+        "album": "Endless Summer Vacation",
+        "appleMusicId": "1702906535",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/40/d8/c440d88a-2bcd-5d10-e814-e482271134f4/196871387361.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_098",
+        "title": "I Like the Way You Kiss Me",
+        "artist": "Artemas",
+        "releaseYear": 2024,
+        "album": "i like the way you kiss me - Single",
+        "appleMusicId": "1736426869",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/1e/ac/b61eaceb-b493-0909-abfe-0930b7e53d9f/810129998306.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_099",
+        "title": "Espresso",
+        "artist": "Sabrina Carpenter",
+        "releaseYear": 2024,
+        "album": "Short n' Sweet",
+        "appleMusicId": "1752214923",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/1c/ca/a11ccab6-7d4c-e041-d028-998bcebeb709/24UMGIM61704.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      },
+      {
+        "id": "somm_100",
+        "title": "A Bar Song (Tipsy)",
+        "artist": "Shaboozey",
+        "releaseYear": 2024,
+        "album": "Where I've Been, Isn't Where I'm Going",
+        "appleMusicId": "1749591722",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/db/81/bedb81c3-ca23-a1b9-f275-59e46ae4fdb1/197342625517_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "2020s",
+          "summer"
+        ]
+      }
+    ]
+  }
+}
