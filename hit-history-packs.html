@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Offizielle Hit History Bonus-Packs zum kostenlosen Download: Ultimate Weihnachts-Hits (100 verifizierte Radio-Weihnachtsklassiker 1942–2024) als signierte .hithistory-Datei zum direkten Import in die App.">
+  <meta name="keywords" content="Hit History Bonus Packs, Hit History Weihnachts Pack, Weihnachts Song Pack, .hithistory Download, Musikquiz Weihnachten, Weihnachtshits Timeline Spiel, Alexander Wodniok">
+  <meta name="author" content="Alexander Wodniok">
+  <link rel="canonical" href="https://wodniok-service.de/hit-history-packs.html">
+  <meta property="og:title" content="Hit History 🎁 – Offizielle Bonus-Packs zum Download">
+  <meta property="og:description" content="Kostenlose, offiziell signierte .hithistory Song-Packs zum direkten Import: Jetzt neu mit dem Ultimate Weihnachts-Hits Pack (100 Radio-Klassiker von 1942 bis 2024).">
+  <meta property="og:image" content="https://wodniok-service.de/images/hit-history-icon.png">
+  <meta property="og:url" content="https://wodniok-service.de/hit-history-packs.html">
+  <meta property="og:type" content="website">
+  <title>Hit History Bonus-Packs 🎁 – Ultimate Weihnachts-Hits &amp; mehr | Alex Wodniok</title>
+  <link rel="stylesheet" href="css/style.css?v=8">
+  <style>
+    .pack-showcase-card {
+      background: linear-gradient(155deg, rgba(30, 20, 48, 0.92) 0%, rgba(17, 24, 39, 0.92) 60%, rgba(28, 19, 36, 0.92) 100%);
+      border: 1px solid rgba(255, 214, 0, 0.42);
+      border-radius: var(--radius-xl);
+      padding: 2.5rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4), 0 0 36px rgba(255, 46, 136, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+    .pack-showcase-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 2.25rem;
+      align-items: center;
+    }
+    .pack-showcase-grid > * {
+      min-width: 0;
+    }
+    .pack-showcase-card code {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    @media (max-width: 860px) {
+      .pack-showcase-card { padding: 1.5rem; }
+      .pack-showcase-grid { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+    }
+    .pack-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin: 1.25rem 0 1.5rem;
+    }
+    @media (max-width: 520px) {
+      .pack-meta-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    .pack-meta-box {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: var(--radius-md);
+      padding: 0.9rem 1rem;
+    }
+    .pack-meta-box strong {
+      display: block;
+      font-size: 1.15rem;
+      color: #fff;
+      margin-bottom: 0.15rem;
+    }
+    .pack-meta-box span {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+    .sample-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.75rem;
+    }
+    .sample-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.38rem 0.75rem;
+      border-radius: var(--radius-full);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      color: var(--text-primary);
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .sample-chip .chip-year {
+      color: var(--accent-gold);
+      font-weight: 700;
+    }
+    .pack-visual-panel {
+      background: radial-gradient(circle at 25% 20%, rgba(255, 46, 136, 0.22), transparent 55%),
+                  radial-gradient(circle at 80% 80%, rgba(255, 214, 0, 0.18), transparent 55%),
+                  rgba(11, 15, 25, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      text-align: center;
+    }
+    .step-number-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: rgba(255, 46, 136, 0.16);
+      border: 1px solid rgba(255, 46, 136, 0.45);
+      color: #ff7bac;
+      font-weight: 800;
+      font-size: 1.15rem;
+      margin-bottom: 1rem;
+    }
+    .coming-soon-card {
+      background: rgba(17, 24, 39, 0.55);
+      border: 1px dashed rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="site-logo">
+        <div class="logo-icon">AW</div>
+        <span>Alex Wodniok</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="floorball-clock.html">Floorball Clock</a></li>
+        <li><a href="trainertool.html">Trainertool</a></li>
+        <li><a href="cookvegan.html">CookVegan&nbsp;🌱</a></li>
+        <li><a href="plank-timer.html">Plank&nbsp;Timer&nbsp;🔥</a></li>
+        <li><a href="plank-clock.html">Plank&nbsp;Clock&nbsp;⏱️</a></li>
+        <li><a href="hit-history.html" class="active">Hit&nbsp;History&nbsp;🎵</a></li>
+        <li><a href="apps.html">Alle Apps</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="hit-history.html" class="btn btn-secondary btn-sm">← Zur App-Seite</a>
+        <button class="mobile-toggle" aria-label="Menü öffnen" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" style="padding-bottom: 2.5rem;">
+    <div class="container">
+      <div style="max-width: 820px; margin: 0 auto; text-align: center;">
+        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center; margin-bottom: 0.75rem;">
+          <div class="badge badge-gold">🎁 Offizielle Bonus-Packs</div>
+          <div class="badge badge-magenta">Signierte .hithistory-Dateien</div>
+          <div class="badge badge-green">Kostenlos &amp; sofort spielbar</div>
+        </div>
+        <h1>Hit <span class="text-gradient-hits">History</span> Bonus-Packs 🎄</h1>
+        <p class="hero-subtitle" style="margin-left: auto; margin-right: auto;">
+          Erweitert <strong>Hit History</strong> um saisonale und handverlesene Themen-Packs – ganz ohne App-Update. Jedes Bonus-Pack ist offiziell <strong>digital signiert</strong>, mit verifizierten Originaljahren und geprüften 30-Sekunden-Hörproben: einfach herunterladen, in der App importieren und direkt losspielen!
+        </p>
+        <div class="hero-buttons" style="display: flex; gap: 1rem; justify-content: center; align-items: center; flex-wrap: wrap;">
+          <a href="#weihnachten" class="btn btn-magenta btn-lg">🎄 Zum Weihnachts-Pack</a>
+          <a href="#import" class="btn btn-secondary btn-lg">📖 So geht der Import</a>
+          <a href="hit-history.html" class="btn btn-secondary btn-lg">← Zurück zu Hit History</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Christmas Pack Section -->
+  <section id="weihnachten" class="section" style="padding-top: 1.5rem;">
+    <div class="container">
+      <div class="pack-showcase-card">
+        <div class="pack-showcase-grid">
+          <div>
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 0.85rem;">
+              <span class="badge badge-gold" style="margin-bottom: 0;">🎄 Saison-Special</span>
+              <span class="badge badge-green" style="margin-bottom: 0;">✓ Offiziell verifiziert</span>
+              <span class="badge badge-electric" style="margin-bottom: 0;">100 Radio-Klassiker</span>
+            </div>
+            <h2 style="margin-bottom: 0.75rem;">Ultimate Weihnachts-Hits</h2>
+            <p style="font-size: 1.03rem;">
+              Die großen Weihnachtshits aus dem Radio – von zeitlosen Swing- und Rock’n’Roll-Klassikern der 1940er &amp; 50er über die legendären 80er- und 90er-Ohrwürmer bis zu den modernen Weihnachts-Chart-Hits von heute. Perfekt für Adventsabende, Weihnachtsfeiern und Heiligabend mit Familie &amp; Freunden!
+            </p>
+
+            <div class="pack-meta-grid">
+              <div class="pack-meta-box">
+                <strong>100 Hits</strong>
+                <span>Ohne Füllmaterial, 100 % Wiedererkennung</span>
+              </div>
+              <div class="pack-meta-box">
+                <strong>1942 – 2024</strong>
+                <span>9 Jahrzehnte für spannende Timelines</span>
+              </div>
+              <div class="pack-meta-box">
+                <strong>Original-Aufnahmen</strong>
+                <span>Jeder Track fest auf Original-ID geprüft</span>
+              </div>
+              <div class="pack-meta-box">
+                <strong>Sofort spielbar</strong>
+                <span>HMAC-signierte <code>.hithistory</code>-Datei</span>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center;">
+              <a href="downloads/hit-history-ultimate-weihnachts-hits.hithistory"
+                 download="hit-history-ultimate-weihnachts-hits.hithistory"
+                 class="btn btn-magenta btn-lg">
+                ⬇️ Pack herunterladen (.hithistory)
+              </a>
+              <a href="#import" class="btn btn-secondary">Import-Anleitung</a>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.85rem; margin-bottom: 0;">
+              Datei: <code>hit-history-ultimate-weihnachts-hits.hithistory</code> · Kostenlos &amp; werbefrei · Spielbar als 30s-Hörproben (ohne Abo) oder mit Apple Music.
+            </p>
+          </div>
+
+          <div class="pack-visual-panel">
+            <img src="images/hit-history-icon.png" alt="Hit History App Icon" width="84" height="84" style="width: 84px; height: 84px; border-radius: 20px; margin: 0 auto 1rem; box-shadow: var(--shadow-glow-magenta);">
+            <div style="font-size: 2.2rem; margin-bottom: 0.35rem;">🎄 ❄️ 🎶</div>
+            <h3 style="margin-bottom: 0.35rem;">Ein kleiner Vorgeschmack</h3>
+            <p style="font-size: 0.9rem; margin-bottom: 0.75rem;">
+              Handverlesene Radio-Favoriten mit geprüftem Originaljahr – u.&nbsp;a. mit dabei:
+            </p>
+            <div class="sample-chips" style="justify-content: center;">
+              <span class="sample-chip">Bing Crosby <span class="chip-year">1942</span></span>
+              <span class="sample-chip">Brenda Lee <span class="chip-year">1958</span></span>
+              <span class="sample-chip">José Feliciano <span class="chip-year">1970</span></span>
+              <span class="sample-chip">John Lennon <span class="chip-year">1971</span></span>
+              <span class="sample-chip">Wham! <span class="chip-year">1984</span></span>
+              <span class="sample-chip">Chris Rea <span class="chip-year">1986</span></span>
+              <span class="sample-chip">Rolf Zuckowski <span class="chip-year">1987</span></span>
+              <span class="sample-chip">Mariah Carey <span class="chip-year">1994</span></span>
+              <span class="sample-chip">Melanie Thornton <span class="chip-year">2001</span></span>
+              <span class="sample-chip">Sarah Connor <span class="chip-year">2005</span></span>
+              <span class="sample-chip">Michael Bublé <span class="chip-year">2011</span></span>
+              <span class="sample-chip">Kelly Clarkson <span class="chip-year">2013</span></span>
+              <span class="sample-chip">Sia <span class="chip-year">2017</span></span>
+              <span class="sample-chip">Ed Sheeran &amp; Elton John <span class="chip-year">2021</span></span>
+              <span class="sample-chip">Cher <span class="chip-year">2023</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Step Import Guide -->
+  <section id="import" class="section" style="padding-top: 2rem; background: rgba(17, 24, 39, 0.5); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge badge-electric">In 30 Sekunden startklar</div>
+        <h2>So importierst du ein Bonus-Pack</h2>
+        <p>Ganz ohne Account und ohne App-Update – einfach die <code>.hithistory</code>-Datei laden und direkt in der App auswählen.</p>
+      </div>
+
+      <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));">
+        <div class="feature-card magenta-hover">
+          <div class="step-number-badge">1</div>
+          <h3>Pack herunterladen</h3>
+          <p>Tippe oben auf <strong>„Pack herunterladen (.hithistory)“</strong> und speichere die Datei auf deinem Gerät (z.&nbsp;B. in der <em>Dateien</em>-App auf iPhone/iPad oder im <em>Downloads</em>-Ordner auf Android, Mac, Windows &amp; Linux).</p>
+        </div>
+        <div class="feature-card magenta-hover">
+          <div class="step-number-badge">2</div>
+          <h3>In Hit History importieren</h3>
+          <p>Öffne <strong>Hit History</strong>, gehe im Spiel-Setup auf <strong>„Eigene Packs“</strong> und tippe auf <strong>„.hithistory Pack importieren“</strong>. Wähle dort die heruntergeladene Datei aus.</p>
+        </div>
+        <div class="feature-card magenta-hover">
+          <div class="step-number-badge">3</div>
+          <h3>Sofort losspielen</h3>
+          <p>Hit History prüft automatisch die Signatur – das Pack ist sofort freigeschaltet! Du kannst es <strong>einzeln</strong> spielen oder beliebig mit den 8 eingebauten Song-Packs mischen.</p>
+        </div>
+      </div>
+
+      <div class="promo-note" style="max-width: 900px; margin: 2rem auto 0; background: rgba(0, 210, 255, 0.08); border-color: rgba(0, 210, 255, 0.28);">
+        <strong>📱 Unterstützte Geräte für den Datei-Import:</strong> iPhone, iPad, Android-Smartphones &amp; -Tablets, macOS, Windows und Linux. Auf <strong>Apple TV &amp; Google TV</strong> folgt der direkte Bonus-Pack-Transfer in einem späteren Update (am TV-Beamer könnt ihr bis dahin einfach den externen TV-Modus per AirPlay / HDMI / Zweitfenster nutzen).
+      </div>
+    </div>
+  </section>
+
+  <!-- More Packs Coming Soon -->
+  <section class="section" style="padding-top: 3rem; padding-bottom: 4rem;">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 2rem;">
+        <div class="badge badge-magenta">Pack-Bibliothek wächst</div>
+        <h2>Weitere Bonus-Packs geplant</h2>
+        <p>Diese Seite ist das Zuhause für alle offiziellen Zusatz- und Saison-Packs rund um Hit History.</p>
+      </div>
+
+      <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));">
+        <div class="coming-soon-card">
+          <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎭</div>
+          <h3>Karneval &amp; Party-Abriss</h3>
+          <p style="margin-bottom: 0;">Kölsche Klassiker &amp; echte Mitsing-Party-Kracher für die fünfte Jahreszeit.</p>
+        </div>
+        <div class="coming-soon-card">
+          <div style="font-size: 2rem; margin-bottom: 0.5rem;">☀️</div>
+          <h3>Sommer- &amp; Urlaubshits</h3>
+          <p style="margin-bottom: 0;">Die größten Sommerhits aller Jahrzehnte für Grillabend und Terrasse.</p>
+        </div>
+        <div class="coming-soon-card">
+          <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎤</div>
+          <h3>ESC &amp; Eurovision Kult</h3>
+          <p style="margin-bottom: 0;">Von ABBA über Nicole bis Loreen – ikonische Song-Contest-Momente.</p>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 2.5rem;">
+        <p style="margin-bottom: 1.25rem;">Noch nicht dabei? Du kannst Hit History weiterhin kostenlos auf iOS, macOS, Apple TV, Android &amp; Google TV testen!</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="hit-history.html#tester" class="btn btn-magenta">🧪 Jetzt Tester werden</a>
+          <a href="hit-history.html" class="btn btn-secondary">← Zurück zur Hit History Übersicht</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo">
+            <div class="logo-icon">AW</div>
+            <span>Alex Wodniok</span>
+          </a>
+          <p>Floorball Clock, Floorball Trainertool, CookVegan, Plank Musik Timer, Plank Clock &amp; Hit History – Apps von Alexander Wodniok.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hit History 🎵</h4>
+          <ul class="footer-links">
+            <li><a href="hit-history.html">App Übersicht</a></li>
+            <li><a href="hit-history-packs.html">Bonus-Packs 🎁</a></li>
+            <li><a href="hit-history.html#features">Features</a></li>
+            <li><a href="hit-history.html#apple-tv">Apple TV</a></li>
+            <li><a href="hit-history.html#google-tv">Google TV</a></li>
+            <li><a href="hit-history.html#tester">Tester werden</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Plank Clock ⏱️</h4>
+          <ul class="footer-links">
+            <li><a href="plank-clock.html">App Übersicht</a></li>
+            <li><a href="plank-timer.html">Plank Musik Timer (iOS)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Floorball Clock</h4>
+          <ul class="footer-links">
+            <li><a href="floorball-clock.html">App Übersicht</a></li>
+            <li><a href="handbuch.html">Benutzerhandbuch</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="apps.html">Alle Apps</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Rechtliches</h4>
+          <ul class="footer-links">
+            <li><a href="impressum.html">Impressum</a></li>
+            <li><a href="datenschutz.html">Datenschutz</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Alexander Wodniok. Alle Rechte vorbehalten.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
