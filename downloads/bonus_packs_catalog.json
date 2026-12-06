@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-06",
+  "packs": [
+    {
+      "id": "official_ultimate_weihnachts_hits_v1",
+      "nameDe": "Ultimate Weihnachts-Hits",
+      "nameEn": "Ultimate Christmas Hits",
+      "descriptionDe": "100 zeitlose Weihnachts- & Winterklassiker von 1942 bis 2024.",
+      "descriptionEn": "100 timeless Christmas & winter classics from 1942 to 2024.",
+      "songCount": 100,
+      "yearRange": "1942–2024",
+      "icon": "snowflake",
+      "downloadUrl": "https://wodniok-service.de/downloads/hit-history-ultimate-weihnachts-hits.hithistory.json"
+    },
+    {
+      "id": "official_schlager_deutsch_v1",
+      "nameDe": "Schlager Deutsch",
+      "nameEn": "German Schlager Classics",
+      "descriptionDe": "120 große Mitsing- & Kult-Schlager von 1955 bis 2024.",
+      "descriptionEn": "120 iconic German Schlager sing-along hits from 1955 to 2024.",
+      "songCount": 120,
+      "yearRange": "1955–2024",
+      "icon": "mic",
+      "downloadUrl": "https://wodniok-service.de/downloads/hit-history-schlager-deutsch.hithistory.json"
+    },
+    {
+      "id": "official_danceparty_v1",
+      "nameDe": "DanceParty",
+      "nameEn": "DanceParty",
+      "descriptionDe": "120 Disco-, Eurodance-, House- & Club-Kracher von 1976 bis 2024.",
+      "descriptionEn": "120 Disco, Eurodance, House & club anthems from 1976 to 2024.",
+      "songCount": 120,
+      "yearRange": "1976–2024",
+      "icon": "disco",
+      "downloadUrl": "https://wodniok-service.de/downloads/hit-history-danceparty.hithistory.json"
+    },
+    {
+      "id": "official_pop_balladen_v1",
+      "nameDe": "Pop-Balladen",
+      "nameEn": "Pop Ballads",
+      "descriptionDe": "120 emotionale Power- & Pop-Balladen von 1965 bis 2024.",
+      "descriptionEn": "120 emotional power & pop ballads from 1965 to 2024.",
+      "songCount": 120,
+      "yearRange": "1965–2024",
+      "icon": "heart",
+      "downloadUrl": "https://wodniok-service.de/downloads/hit-history-pop-balladen.hithistory.json"
+    },
+    {
+      "id": "official_sommerhits_v1",
+      "nameDe": "Sommerhits & Summer Party",
+      "nameEn": "Summer Hits & Party",
+      "descriptionDe": "100 sonnige Urlaubs-, Latin- & Beach-Ohrwürmer von 1963 bis 2024.",
+      "descriptionEn": "100 sunny vacation, Latin & beach party hits from 1963 to 2024.",
+      "songCount": 100,
+      "yearRange": "1963–2024",
+      "icon": "sun",
+      "downloadUrl": "https://wodniok-service.de/downloads/hit-history-sommerhits-summer-party.hithistory.json"
+    },
+    {
+      "id": "official_fussballhits_v1",
+      "nameDe": "Fußballhits & Stadionhymnen",
+      "nameEn": "Football Anthems & Stadium Hits",
+      "descriptionDe": "80 WM-, EM- & Stadion-Klassiker von 1963 bis 2024.",
+      "descriptionEn": "80 World Cup, Euro & stadium chant classics from 1963 to 2024.",
+      "songCount": 80,
+      "yearRange": "1963–2024",
+      "icon": "trophy",
+      "downloadUrl": "https://wodniok-service.de/downloads/hit-history-fussballhits-stadionhymnen.hithistory.json"
+    }
+  ]
+}
