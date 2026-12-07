@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "packs": [
     {
       "id": "official_ultimate_weihnachts_hits_v1",
@@ -67,6 +67,28 @@
       "yearRange": "1963–2024",
       "icon": "trophy",
       "downloadUrl": "https://wodniok-service.de/downloads/hit-history-fussballhits-stadionhymnen.hithistory.json"
+    },
+    {
+      "id": "official_esc_deutschland_v1",
+      "nameDe": "ESC Deutschland",
+      "nameEn": "Eurovision: Germany",
+      "descriptionDe": "67 deutsche ESC-Beiträge von 1956 bis 2026 inkl. der Siegertitel von Nicole & Lena – Jahr = Contest-Jahr.",
+      "descriptionEn": "67 German Eurovision entries from 1956 to 2026 incl. winners Nicole & Lena – year = contest year.",
+      "songCount": 67,
+      "yearRange": "1956–2026",
+      "icon": "mic",
+      "downloadUrl": "https://wodniok-service.de/downloads/hit-history-esc-deutschland.hithistory.json"
+    },
+    {
+      "id": "official_esc_siegertitel_v1",
+      "nameDe": "ESC Siegertitel",
+      "nameEn": "Eurovision Winners",
+      "descriptionDe": "69 Siegertitel des Eurovision Song Contest von 1956 bis 2026 – von ABBA bis Måneskin. Jahr = Contest-Jahr.",
+      "descriptionEn": "69 Eurovision Song Contest winners from 1956 to 2026 – from ABBA to Måneskin. Year = contest year.",
+      "songCount": 69,
+      "yearRange": "1956–2026",
+      "icon": "trophy",
+      "downloadUrl": "https://wodniok-service.de/downloads/hit-history-esc-siegertitel.hithistory.json"
     }
   ]
 }
