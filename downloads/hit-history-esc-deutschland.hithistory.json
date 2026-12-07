@@ -1,0 +1,955 @@
+{
+  "format": "hithistory-pack",
+  "schemaVersion": 1,
+  "verifiedByUser": true,
+  "integrityHash": "hh1:3479f7e87715ffcf9636a26df15213a4e9932c304341a4db6db5670829a12bdd",
+  "pack": {
+    "id": "official_esc_deutschland_v1",
+    "name": "ESC Deutschland",
+    "description": "67 deutsche Beiträge zum Eurovision Song Contest von 1956 bis 2026 – inklusive der Siegertitel von Nicole und Lena. Jahr = Contest-Jahr.",
+    "authorName": "HitHistory Official",
+    "createdAt": "2026-12-07T12:00:00.000Z",
+    "songs": [
+      {
+        "id": "escde_001",
+        "title": "Im Wartesaal zum großen Glück",
+        "artist": "Walter Andreas Schwarz",
+        "releaseYear": 1956,
+        "album": "Im Wartesaal Zum Großen Glück - Single",
+        "appleMusicId": "915013076",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/28/95/ec/2895ec79-c635-b227-ccf6-74e806da033c/888831782223.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1950s"
+        ]
+      },
+      {
+        "id": "escde_002",
+        "title": "So geht das jede Nacht",
+        "artist": "Freddy Quinn",
+        "releaseYear": 1956,
+        "album": "Junge, komm bald wieder - 50 große Erfolge",
+        "appleMusicId": "863771844",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/19/f3/29/19f329c0-b29e-506c-b482-ee4f04973dec/4260320870479_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1950s"
+        ]
+      },
+      {
+        "id": "escde_003",
+        "title": "Telefon, Telefon",
+        "artist": "Margot Hielscher",
+        "releaseYear": 1957,
+        "album": "Eleganz und Schlager: Vintage Songs by Margot Hielscher",
+        "appleMusicId": "1826849849",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/7d/4b/d07d4b2e-a944-2de7-cfbf-000bcda6220e/R0000S00002097.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1950s"
+        ]
+      },
+      {
+        "id": "escde_004",
+        "title": "Für zwei Groschen Musik",
+        "artist": "Margot Hielscher",
+        "releaseYear": 1958,
+        "album": "Für zwei Groschen Musik - Single",
+        "appleMusicId": "925021766",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/e9/88/dc/e988dcbb-a3ce-3c08-0ff8-f1c8d45b7da1/888831940098.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1950s"
+        ]
+      },
+      {
+        "id": "escde_005",
+        "title": "Heute Abend woll'n wir tanzen geh'n",
+        "artist": "Alice & Ellen Kessler",
+        "releaseYear": 1959,
+        "album": "Heute Abend woll'n wir tanzen geh'n - Single",
+        "appleMusicId": "930303165",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/6d/54/0d/6d540d18-9f48-5409-d6d1-c5d2853aeb7f/888831940173.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1950s"
+        ]
+      },
+      {
+        "id": "escde_006",
+        "title": "Bonne nuit ma chérie",
+        "artist": "Wyn Hoop",
+        "releaseYear": 1960,
+        "album": "Bonne nuit ma chérie - Single",
+        "appleMusicId": "930134026",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/55/a6/27/55a6277a-7066-c371-b6f7-16c7857f13ca/888831957584.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escde_007",
+        "title": "Einmal sehen wir uns wieder",
+        "artist": "Lale Andersen",
+        "releaseYear": 1961,
+        "album": "Schlager & Stars",
+        "appleMusicId": "591382967",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/41/96/9e/41969ea0-e46d-ea57-53fc-94831bd30fdf/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escde_008",
+        "title": "Zwei kleine Italiener",
+        "artist": "Conny Froboess",
+        "releaseYear": 1962,
+        "album": "Conny Froboess- Die Singles, Vol. 2",
+        "appleMusicId": "611986185",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/df/db/71/dfdb713d-5c4e-818d-db19-99aeb95e56d8/887845709226.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escde_009",
+        "title": "Marcel",
+        "artist": "Heidi Brühl",
+        "releaseYear": 1963,
+        "album": "Marcel - Single",
+        "appleMusicId": "927011898",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/f9/09/77/f9097739-10f7-0337-fd15-de4436c5b126/888831957904.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escde_010",
+        "title": "Die Zeiger der Uhr",
+        "artist": "Margot Eskens",
+        "releaseYear": 1966,
+        "album": "Schlagerjuwelen: Margot Eskens - Ihre großen Erfolge",
+        "appleMusicId": "1442559466",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e8/d9/b9/e8d9b9b6-26d7-497d-e985-16d87630f7c7/00602517477193.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escde_011",
+        "title": "Anouschka",
+        "artist": "Inge Brück",
+        "releaseYear": 1967,
+        "album": "Das Beste aus 50 Jahren Ariola, Vol. 4",
+        "appleMusicId": "276269857",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/b9/d8/d3/mzi.xuxadjzu.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escde_012",
+        "title": "Ein Hoch der Liebe",
+        "artist": "Wencke Myhre",
+        "releaseYear": 1968,
+        "album": "Er steht im Tor - Ihre großen Erfolge",
+        "appleMusicId": "1443842488",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d3/6b/45/d36b45c2-cf8c-314e-7c8c-3ff926a18412/00731455479225.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escde_013",
+        "title": "Primaballerina",
+        "artist": "Siw Malmkvist",
+        "releaseYear": 1969,
+        "album": "Primaballerina - Single",
+        "appleMusicId": "572394977",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d4/b9/8a/d4b98a6c-5876-cb55-c6d0-7d40c481e396/825646541812.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escde_014",
+        "title": "Wunder gibt es immer wieder",
+        "artist": "Katja Ebstein",
+        "releaseYear": 1970,
+        "album": "Electrola… Das ist Musik! Katja Ebstein",
+        "appleMusicId": "1500822979",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a8/71/a0/a871a08d-ac25-09ec-0330-a679c9e7afc0/20UMGIM10285.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escde_015",
+        "title": "Diese Welt",
+        "artist": "Katja Ebstein",
+        "releaseYear": 1971,
+        "album": "Electrola… Das ist Musik! Katja Ebstein",
+        "appleMusicId": "1500822984",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a8/71/a0/a871a08d-ac25-09ec-0330-a679c9e7afc0/20UMGIM10285.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escde_016",
+        "title": "Nur die Liebe läßt uns leben",
+        "artist": "Mary Roos",
+        "releaseYear": 1972,
+        "album": "Mary (Meine Songs)",
+        "appleMusicId": "1371354038",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fa/8c/6b/fa8c6b80-42a0-5eb0-eba8-8c47b19e443a/886447042007.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escde_017",
+        "title": "Junger Tag",
+        "artist": "Gitte",
+        "releaseYear": 1973,
+        "album": "Electrola…Das ist Musik! Gitte Hænning",
+        "appleMusicId": "1571480967",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d4/fa/bb/d4fabbdc-137a-b480-7719-89af55184b1e/21UMGIM38529.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escde_018",
+        "title": "Ein Lied kann eine Brücke sein",
+        "artist": "Joy Fleming",
+        "releaseYear": 1975,
+        "album": "Joy Fleming und ihre großen Erfolge",
+        "appleMusicId": "1690149934",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/9b/14/cf9b1424-a9db-5d8b-f3a7-f714f1cb5dbb/0888880196972.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escde_019",
+        "title": "Sing Sang Song",
+        "artist": "Les Humphries Singers",
+        "releaseYear": 1976,
+        "album": "The Best of Les Humphries Singers",
+        "appleMusicId": "41297697",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m01/d09/h11/s06.azhlqrqs.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escde_020",
+        "title": "Telegram",
+        "artist": "Silver Convention",
+        "releaseYear": 1977,
+        "album": "Get Up & Boogie: The Worldwide Singles",
+        "appleMusicId": "1738966918",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/13/06/ff130658-3aa5-ae43-cf36-4e0d4dba93c4/810075114119.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escde_021",
+        "title": "Feuer",
+        "artist": "Ireen Sheer",
+        "releaseYear": 1978,
+        "album": "Ireen Sheer",
+        "appleMusicId": "1697379221",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/63/90/f2/6390f213-1fc3-5f86-293c-9b28b3a04904/23UMGIM64737.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escde_022",
+        "title": "Dschinghis Khan",
+        "artist": "Dschinghis Khan",
+        "releaseYear": 1979,
+        "album": "Deutsche Kulthits der 70er Jahre - 2",
+        "appleMusicId": "1442497018",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/66/c6/bb66c66d-4a2b-21f6-2ecc-15bb946d11ed/14UMGIM36219.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escde_023",
+        "title": "Theater",
+        "artist": "Katja Ebstein",
+        "releaseYear": 1980,
+        "album": "Best of Grand Prix - Siegertitel des Eurovision Song Contests",
+        "appleMusicId": "314556855",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/23/60/c423609a-5e28-99d9-709a-25d4cc2c48d4/mzi.eenmgmpe.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escde_024",
+        "title": "Johnny Blue",
+        "artist": "Lena Valaitis",
+        "releaseYear": 1981,
+        "album": "Best of Grand Prix - Siegertitel des Eurovision Song Contests",
+        "appleMusicId": "314556862",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/23/60/c423609a-5e28-99d9-709a-25d4cc2c48d4/mzi.eenmgmpe.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escde_025",
+        "title": "Ein bißchen Frieden",
+        "artist": "Nicole",
+        "releaseYear": 1982,
+        "album": "Ein bisschen Frieden [Digital 45]",
+        "appleMusicId": "323370926",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/b7/c8/5c/b7c85cba-9360-0b4d-23d9-db5d823a1943/884977311648.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1980s",
+          "esc-winner"
+        ]
+      },
+      {
+        "id": "escde_026",
+        "title": "Rücksicht",
+        "artist": "Hoffmann & Hoffmann",
+        "releaseYear": 1983,
+        "album": "Himbeereis zum Frühstück",
+        "appleMusicId": "1690135805",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b6/4e/d1/b64ed1ff-1cba-4236-af20-bfeb238c9a87/0859381172697.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escde_027",
+        "title": "Aufrecht geh'n",
+        "artist": "Mary Roos",
+        "releaseYear": 1984,
+        "album": "Der Grand Prix - Eine musikalische Zeitreise",
+        "appleMusicId": "313754916",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/ca/44/96/mzi.eforjatw.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escde_028",
+        "title": "Für alle",
+        "artist": "Wind",
+        "releaseYear": 1985,
+        "album": "Mach' mich an",
+        "appleMusicId": "1443427495",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cd/f8/09/cdf80984-d110-44f2-801f-31db0c3896ac/09002723237108.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escde_029",
+        "title": "Über die Brücke geh'n",
+        "artist": "Ingrid Peters",
+        "releaseYear": 1986,
+        "album": "Siegerehrung",
+        "appleMusicId": "255641125",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/47/88/02/mzi.qqxkkxex.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escde_030",
+        "title": "Laß die Sonne in dein Herz",
+        "artist": "Wind",
+        "releaseYear": 1987,
+        "album": "Mach' mich an",
+        "appleMusicId": "1443427391",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cd/f8/09/cdf80984-d110-44f2-801f-31db0c3896ac/09002723237108.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escde_031",
+        "title": "Lied für einen Freund",
+        "artist": "Maxi & Chris Garden",
+        "releaseYear": 1988,
+        "album": "Ralph Siegel - Mehr als ein bisschen Frieden",
+        "appleMusicId": "1532396894",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/fb/40/54fb406c-b5df-007a-2f2d-d49989fa60d2/886448587873.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escde_032",
+        "title": "Flieger",
+        "artist": "Nino de Angelo",
+        "releaseYear": 1989,
+        "album": "Flieger",
+        "appleMusicId": "41256004",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m01/d08/h13/s06.igqgaljw.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escde_033",
+        "title": "Frei zu leben",
+        "artist": "Chris Kempers & Daniel Kovac",
+        "releaseYear": 1990,
+        "album": "Siegerehrung",
+        "appleMusicId": "255640888",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/47/88/02/mzi.qqxkkxex.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escde_034",
+        "title": "Dieser Traum darf niemals sterben",
+        "artist": "Atlantis 2000",
+        "releaseYear": 1991,
+        "album": "Siegerehrung",
+        "appleMusicId": "255640505",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/47/88/02/mzi.qqxkkxex.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escde_035",
+        "title": "Träume sind für alle da",
+        "artist": "Wind",
+        "releaseYear": 1992,
+        "album": "Mach' mich an",
+        "appleMusicId": "1443427415",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cd/f8/09/cdf80984-d110-44f2-801f-31db0c3896ac/09002723237108.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escde_036",
+        "title": "Viel zu weit",
+        "artist": "Münchener Freiheit",
+        "releaseYear": 1993,
+        "album": "Münchener Freiheit: Die größten Hits",
+        "appleMusicId": "211490275",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/b5/f5/efb5f5f8-97ce-0e85-b9d7-3585dc5880c2/828767872124.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escde_037",
+        "title": "Wir geben 'ne Party",
+        "artist": "Mekado",
+        "releaseYear": 1994,
+        "album": "Best of Grand Prix - Siegertitel des Eurovision Song Contests",
+        "appleMusicId": "314557109",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/23/60/c423609a-5e28-99d9-709a-25d4cc2c48d4/mzi.eenmgmpe.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escde_038",
+        "title": "Zeit",
+        "artist": "Bianca Shomburg",
+        "releaseYear": 1997,
+        "album": "Siegerehrung",
+        "appleMusicId": "255640953",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/47/88/02/mzi.qqxkkxex.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escde_039",
+        "title": "Guildo hat euch lieb!",
+        "artist": "Guildo Horn & Die Orthopädischen Strümpfe",
+        "releaseYear": 1998,
+        "album": "Danke! (Grand Prix Sonder-Edition)",
+        "appleMusicId": "713843232",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/e3/05/48e305ec-c7d1-8c5e-4b3b-024db3422c61/05099968523152.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escde_040",
+        "title": "Reise nach Jerusalem – Kudüs'e seyahat",
+        "artist": "Sürpriz",
+        "releaseYear": 1999,
+        "album": "Best of Grand Prix - Siegertitel des Eurovision Song Contests",
+        "appleMusicId": "314557112",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/23/60/c423609a-5e28-99d9-709a-25d4cc2c48d4/mzi.eenmgmpe.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escde_041",
+        "title": "Wadde hadde dudde da?",
+        "artist": "Stefan Raab",
+        "releaseYear": 2000,
+        "album": "Seine größten Hits - 25 Jahre",
+        "appleMusicId": "6785877443",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/5b/ae/185baea6-9407-8055-539c-919667a86246/26UMGIM84168.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escde_042",
+        "title": "Wer Liebe lebt",
+        "artist": "Michelle",
+        "releaseYear": 2001,
+        "album": "Wer Liebe lebt - Single",
+        "appleMusicId": "724858517",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/2a/63/3a/2a633a93-0245-ee51-dae5-61573b080954/00724387901353.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escde_043",
+        "title": "I Can't Live Without Music",
+        "artist": "Corinna May",
+        "releaseYear": 2002,
+        "album": "I Can't Live Without Music",
+        "appleMusicId": "471623292",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/26/60/7d/26607d0c-fe7b-ae98-ae3d-ab1bad425a0e/743219181121.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escde_044",
+        "title": "Let's Get Happy",
+        "artist": "Lou",
+        "releaseYear": 2003,
+        "album": "For You",
+        "appleMusicId": "309472411",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f5/31/7d/f5317d52-5bc2-1505-1d45-c8ebec432799/884977119565.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escde_045",
+        "title": "Can't Wait Until Tonight",
+        "artist": "Max Mutzke",
+        "releaseYear": 2004,
+        "album": "Can't Wait Until Tonight - EP",
+        "appleMusicId": "6785846571",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/fd/03/65fd03d8-cc09-f25b-28ea-82d0dfa5bff8/26UMGIM84157.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escde_046",
+        "title": "Run & Hide",
+        "artist": "Gracia",
+        "releaseYear": 2005,
+        "album": "Run & Hide - Single",
+        "appleMusicId": "1843204958",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/87/b4/e787b456-aae9-94e5-c8e0-e1235ee87fad/4019593980046.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escde_047",
+        "title": "No No Never",
+        "artist": "Texas Lightning",
+        "releaseYear": 2006,
+        "album": "Meanwhile, Back At the Golden Ranch",
+        "appleMusicId": "1442894710",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/c5/a4/10c5a422-772c-99e6-a7e2-d2c459863b7a/00602517258747.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escde_048",
+        "title": "Frauen regier'n die Welt",
+        "artist": "Roger Cicero",
+        "releaseYear": 2007,
+        "album": "Frauen regier'n die Welt - Single",
+        "appleMusicId": "1139811155",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ef/f6/51/eff65107-1085-9c5f-34ca-582923213c8f/886446017976.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escde_049",
+        "title": "Disappear",
+        "artist": "No Angels",
+        "releaseYear": 2008,
+        "album": "Disappear - EP",
+        "appleMusicId": "1632234832",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/91/79/84/91798412-5503-7c93-c644-502f8abf21af/08UMGIM01617.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escde_050",
+        "title": "Miss Kiss Kiss Bang",
+        "artist": "Alex Swings Oscar Sings!",
+        "releaseYear": 2009,
+        "album": "Miss Kiss Kiss Bang - Single",
+        "appleMusicId": "1444857314",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/36/e2/45/36e245d5-1d4a-8304-ff82-4fbf9a426ec1/04260077360285.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escde_051",
+        "title": "Satellite",
+        "artist": "Lena",
+        "releaseYear": 2010,
+        "album": "My Cassette Player (Platin Edition)",
+        "appleMusicId": "1446020218",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/59/e8/5359e804-fda9-1dd0-0390-39773db33a82/10UMGIM27419.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2010s",
+          "esc-winner"
+        ]
+      },
+      {
+        "id": "escde_052",
+        "title": "Taken by a Stranger",
+        "artist": "Lena",
+        "releaseYear": 2011,
+        "album": "Taken By a Stranger - Single",
+        "appleMusicId": "1445743188",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3c/e1/24/3ce124e0-624f-0793-d025-e28f117740f0/00602527670768.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escde_053",
+        "title": "Standing Still",
+        "artist": "Roman Lob",
+        "releaseYear": 2012,
+        "album": "Changes (Special Version)",
+        "appleMusicId": "1445871657",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b0/17/73/b0177352-d642-34da-4745-a38fde8a8078/00602537022571.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escde_054",
+        "title": "Glorious",
+        "artist": "Cascada",
+        "releaseYear": 2013,
+        "album": "Glorious - Single",
+        "appleMusicId": "596057665",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c8/5c/a7/c85ca71c-b790-a209-003c-849cf994b1e2/4260148497803_1448.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escde_055",
+        "title": "Is It Right",
+        "artist": "Elaiza",
+        "releaseYear": 2014,
+        "album": "Is It Right / Fight Against Myself - Single",
+        "appleMusicId": "1445309825",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ab/8d/d6/ab8dd647-0bb8-75c4-ef16-2b9ca7716261/04250594900811.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escde_056",
+        "title": "Black Smoke",
+        "artist": "Ann Sophie",
+        "releaseYear": 2015,
+        "album": "Silver Into Gold",
+        "appleMusicId": "1442586508",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/13/ca/de/13caded1-5e46-d5a7-a88a-9c7def81b3bf/00602547328786.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escde_057",
+        "title": "Ghost",
+        "artist": "Jamie-Lee",
+        "releaseYear": 2016,
+        "album": "Berlin",
+        "appleMusicId": "1442691303",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/57/43/6f/57436f85-c0ea-7850-9da6-03a62c6779d8/00602547771254.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escde_058",
+        "title": "Perfect Life",
+        "artist": "Levina",
+        "releaseYear": 2017,
+        "album": "Unexpected",
+        "appleMusicId": "1212261647",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/07/16/da/0716da2c-72c8-fca4-763d-1afdeab85a69/886446408095.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escde_059",
+        "title": "You Let Me Walk Alone",
+        "artist": "Michael Schulte",
+        "releaseYear": 2018,
+        "album": "You Let Me Walk Alone - Single",
+        "appleMusicId": "1348798208",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/51/81/f5/5181f568-d205-6978-9d43-ca583a91c4f6/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escde_060",
+        "title": "Sister",
+        "artist": "S!sters",
+        "releaseYear": 2019,
+        "album": "Sister - Single",
+        "appleMusicId": "1453512192",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/5c/6e/565c6e58-cb6f-e716-a8c9-721b5e16215e/04019589003117.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escde_061",
+        "title": "Violent Thing",
+        "artist": "Ben Dolic",
+        "releaseYear": 2020,
+        "album": "Violent Thing (feat. B-OK) - Single",
+        "appleMusicId": "1499376983",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/0c/cf/000ccfed-7c8e-8de9-ae8e-4e55bd29f79b/20UMGIM11698.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escde_062",
+        "title": "I Don't Feel Hate",
+        "artist": "Jendrik",
+        "releaseYear": 2021,
+        "album": "Eurovision Song Contest Rotterdam 2021",
+        "appleMusicId": "1560996048",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/ea/8e/69ea8ef3-0345-ae8d-c24e-2146335a7fc4/21UMGIM27033.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escde_063",
+        "title": "Rockstars",
+        "artist": "Malik Harris",
+        "releaseYear": 2022,
+        "album": "Eurovision Song Contest Turin 2022",
+        "appleMusicId": "1616187627",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e0/60/1b/e0601b9e-2cdc-2d55-3f8b-d6e7adb1655d/22UMGIM32963.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escde_064",
+        "title": "Blood & Glitter",
+        "artist": "Lord of the Lost",
+        "releaseYear": 2023,
+        "album": "Eurovision Song Contest Liverpool 2023",
+        "appleMusicId": "1679320902",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/63/4c/2b/634c2bee-e36d-7dba-4498-e1830f8545cc/23UMGIM31866.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escde_065",
+        "title": "Always on the Run",
+        "artist": "Isaak",
+        "releaseYear": 2024,
+        "album": "Always on the run - Single",
+        "appleMusicId": "1743981448",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/c7/b3/76c7b371-a459-975d-8b99-b0777be090ca/24UMGIM49148.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escde_066",
+        "title": "Baller",
+        "artist": "Abor & Tynna",
+        "releaseYear": 2025,
+        "album": "Eurovision Song Contest Basel 2025",
+        "appleMusicId": "1804939276",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/36/15/5e3615a0-b396-0c7e-9aab-53fbf41d705e/25UMGIM47812.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escde_067",
+        "title": "Fire",
+        "artist": "Sarah Engels",
+        "releaseYear": 2026,
+        "album": "Fire - Single",
+        "appleMusicId": "1869067388",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/f7/01/36f70161-1303-2ea9-4554-7ab9193264f3/26UMGIM01104.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-germany",
+          "2020s"
+        ]
+      }
+    ]
+  }
+}

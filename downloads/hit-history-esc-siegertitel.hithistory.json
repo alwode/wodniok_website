@@ -1,0 +1,1050 @@
+{
+  "format": "hithistory-pack",
+  "schemaVersion": 1,
+  "verifiedByUser": true,
+  "integrityHash": "hh1:eb2b493b04f8af89974995e64994222585344a4e369c11786d9456b11576e5fe",
+  "pack": {
+    "id": "official_esc_siegertitel_v1",
+    "name": "ESC Siegertitel",
+    "description": "69 Siegertitel des Eurovision Song Contest von 1956 bis 2026 – von Lys Assia über ABBA bis heute. Jahr = Contest-Jahr.",
+    "authorName": "HitHistory Official",
+    "createdAt": "2026-12-07T15:00:00.000Z",
+    "songs": [
+      {
+        "id": "escwin_001",
+        "title": "Refrain",
+        "artist": "Lys Assia",
+        "releaseYear": 1956,
+        "album": "Songs from the Eurovision Song Contest: 1956",
+        "appleMusicId": "924470316",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/b6/0e/f9/b60ef91c-a03f-c635-6c1e-9ec8f902f5ca/888831939726.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ch",
+          "1950s"
+        ]
+      },
+      {
+        "id": "escwin_002",
+        "title": "Net als toen",
+        "artist": "Corry Brokken",
+        "releaseYear": 1957,
+        "album": "Net Als Toen - Single",
+        "appleMusicId": "1681860781",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/b8/28/bab8286e-6bc9-8a83-98e2-df4298bd3553/5411530825257.png/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-nl",
+          "1950s"
+        ]
+      },
+      {
+        "id": "escwin_003",
+        "title": "Dors, mon amour",
+        "artist": "André Claveau",
+        "releaseYear": 1958,
+        "album": "Dors, mon amour - Single",
+        "appleMusicId": "777048041",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/a3/05/5c/a3055c36-b681-957f-d483-22bc45409f3f/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-fr",
+          "1950s"
+        ]
+      },
+      {
+        "id": "escwin_004",
+        "title": "Een beetje",
+        "artist": "Teddy Scholten",
+        "releaseYear": 1959,
+        "album": "Een Beetje - Single",
+        "appleMusicId": "924016780",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/48/a0/79/48a07952-6511-85d1-0422-b468aed3cfc7/888831940166.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-nl",
+          "1950s"
+        ]
+      },
+      {
+        "id": "escwin_005",
+        "title": "Tom Pillibi",
+        "artist": "Jacqueline Boyer",
+        "releaseYear": 1960,
+        "album": "Tom Pillibi / Gouli gouli dou (feat. Franck Pourcel et son orchestre) [Mono Version] - Single",
+        "appleMusicId": "892172129",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/fc/d6/a0/fcd6a0bf-b59f-aee9-e8ee-48ec68f71621/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-fr",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_006",
+        "title": "Nous les amoureux",
+        "artist": "Jean-Claude Pascal",
+        "releaseYear": 1961,
+        "album": "Nous les amoureux (feat. Léo Chauliac et son orchestre) [Mono Version] - EP",
+        "appleMusicId": "912999074",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/57/81/b8/5781b837-cf76-d3a1-807a-1d644e089073/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-lu",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_007",
+        "title": "Un premier amour",
+        "artist": "Isabelle Aubret",
+        "releaseYear": 1962,
+        "album": "Un premier amour / Poly-polisson (feat. Joë Hajos et son orchestre) [Mono Version] - Single",
+        "appleMusicId": "899941956",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/63/93/ff/6393ffbb-2cf6-e33f-dfa7-78d64304c831/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-fr",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_008",
+        "title": "Dansevise",
+        "artist": "Grethe & Jørgen Ingmann",
+        "releaseYear": 1963,
+        "album": "Kærlighed",
+        "appleMusicId": "688225525",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f5/ea/e5/f5eae59f-440a-66f4-723e-804639b07eac/5099972986158_1400x1400_300dpi.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-dk",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_009",
+        "title": "Non ho l'età",
+        "artist": "Gigliola Cinquetti",
+        "releaseYear": 1964,
+        "album": "Non Ho L'eta'",
+        "appleMusicId": "297960817",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/5f/ac/3a/mzi.gzdvpfnw.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-it",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_010",
+        "title": "Poupée de cire, poupée de son",
+        "artist": "France Gall",
+        "releaseYear": 1965,
+        "album": "Solo Ellas…",
+        "appleMusicId": "332601711",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5c/46/61/5c4661e3-1502-55c4-b7ce-2fae20b0bc1f/dj.tqetdpua.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-lu",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_011",
+        "title": "Merci, Chérie",
+        "artist": "Udo Jürgens",
+        "releaseYear": 1966,
+        "album": "Best of Grand Prix - Siegertitel des Eurovision Song Contests",
+        "appleMusicId": "314556750",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/23/60/c423609a-5e28-99d9-709a-25d4cc2c48d4/mzi.eenmgmpe.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-at",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_012",
+        "title": "Puppet on a String",
+        "artist": "Sandie Shaw",
+        "releaseYear": 1967,
+        "album": "The Very Best Of",
+        "appleMusicId": "1467380894",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f4/a6/1f/f4a61f3d-8ea9-ff1d-53c1-8970e0aa7fdc/19UMGIM49614.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-gb",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_013",
+        "title": "La, la, la",
+        "artist": "Massiel",
+        "releaseYear": 1968,
+        "album": "Lo Mejor de Massiel",
+        "appleMusicId": "960152963",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/05/3f/3a/053f3adb-b8ab-1f33-904d-f3cb6c17baed/886445040012.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-es",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_014",
+        "title": "Vivo cantando",
+        "artist": "Salomé",
+        "releaseYear": 1969,
+        "album": "Todo Lo Mejor",
+        "appleMusicId": "175107275",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/f0/df/6df0df40-e734-21da-42ad-db07e488ff6c/mzi.vbuczvfl.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-es",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_015",
+        "title": "Boom Bang-a-Bang",
+        "artist": "Lulu",
+        "releaseYear": 1969,
+        "album": "Boom Bang a Bang - Single",
+        "appleMusicId": "1681742804",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/22/a9/c122a9e6-9384-1632-acb4-ee9b8a2857d2/5055283456322.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-gb",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_016",
+        "title": "Un jour, un enfant",
+        "artist": "Frida Boccara",
+        "releaseYear": 1969,
+        "album": "Un jour, un enfant",
+        "appleMusicId": "6763048612",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/53/9b/d4539b68-4898-95ac-643a-c27ed2d812b3/26UMGIM49576.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-fr",
+          "1960s"
+        ]
+      },
+      {
+        "id": "escwin_017",
+        "title": "All Kinds of Everything",
+        "artist": "Dana",
+        "releaseYear": 1970,
+        "album": "The Collection",
+        "appleMusicId": "1078014787",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/6d/c7/81/6dc781e5-95d5-e387-846a-81d44e10e345/5391514165046.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ie",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escwin_018",
+        "title": "Un banc, un arbre, une rue",
+        "artist": "Séverine",
+        "releaseYear": 1971,
+        "album": "Un banc, un arbre, une rue",
+        "appleMusicId": "1876491341",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/27/ce/3427cef4-bd78-a01c-5e67-b5c8ecc8efb0/23UM1IM66499.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-mc",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escwin_019",
+        "title": "Après toi",
+        "artist": "Vicky Leandros",
+        "releaseYear": 1972,
+        "album": "Vicky Leandros (Originale)",
+        "appleMusicId": "1442450412",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/66/0d/d1660d09-1362-e43f-86d7-09d74c4f0467/15UMGIM32219.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-lu",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escwin_020",
+        "title": "Tu te reconnaîtras",
+        "artist": "Anne-Marie David",
+        "releaseYear": 1973,
+        "album": "Anne-Marie David",
+        "appleMusicId": "1230500284",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/d0/79/4c/d0794c1b-09b1-25bf-fc27-ae0f4225590a/886446484358.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-lu",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escwin_021",
+        "title": "Waterloo",
+        "artist": "ABBA",
+        "releaseYear": 1974,
+        "album": "Waterloo (50th Anniversary Edition) - EP",
+        "appleMusicId": "1738450184",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/35/fa/ec35fa94-3561-4f49-0b23-46f619e9574b/23UM1IM01350.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-se",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escwin_022",
+        "title": "Ding-a-dong",
+        "artist": "Teach-In",
+        "releaseYear": 1975,
+        "album": "Ding - A - Dong Winner Eurovision Festival 1975 (Remastered) - Single",
+        "appleMusicId": "1563207616",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/29/b6/7329b600-0750-f62f-0c77-23555577e46a/8712944087048.png/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-nl",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escwin_023",
+        "title": "Save Your Kisses for Me",
+        "artist": "Brotherhood of Man",
+        "releaseYear": 1976,
+        "album": "Best of Brotherhood of Man",
+        "appleMusicId": "286882661",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/2c/be/61/2cbe6145-20e8-b8b0-ec81-a3e4c6c2790d/dj.xipigqqb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-gb",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escwin_024",
+        "title": "L'oiseau et l'enfant",
+        "artist": "Marie Myriam",
+        "releaseYear": 1977,
+        "album": "L'oiseau et l'enfant - Single",
+        "appleMusicId": "1812499646",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/f8/01/2ff801ac-aa33-83e1-38b1-e15042a9440f/5034644656779.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-fr",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escwin_025",
+        "title": "Hallelujah",
+        "artist": "Milk and Honey",
+        "releaseYear": 1979,
+        "album": "Milk & Honey with Gali (feat. Gali)",
+        "appleMusicId": "1450823222",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/35/2a/2e/352a2e56-afbc-2b33-f025-fd70522e5108/5055373546124.png/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-il",
+          "1970s"
+        ]
+      },
+      {
+        "id": "escwin_026",
+        "title": "What's Another Year",
+        "artist": "Johnny Logan",
+        "releaseYear": 1980,
+        "album": "Best of Grand Prix - Siegertitel des Eurovision Song Contests",
+        "appleMusicId": "314556784",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/23/60/c423609a-5e28-99d9-709a-25d4cc2c48d4/mzi.eenmgmpe.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ie",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escwin_027",
+        "title": "Making Your Mind Up",
+        "artist": "Bucks Fizz",
+        "releaseYear": 1981,
+        "album": "4 Hits - EP",
+        "appleMusicId": "463246176",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/e8/0c/ae/mzi.gddfgggm.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-gb",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escwin_028",
+        "title": "Ein bißchen Frieden",
+        "artist": "Nicole",
+        "releaseYear": 1982,
+        "album": "Ein bisschen Frieden [Digital 45]",
+        "appleMusicId": "323370926",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/b7/c8/5c/b7c85cba-9360-0b4d-23d9-db5d823a1943/884977311648.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-de",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escwin_029",
+        "title": "Si la vie est cadeau",
+        "artist": "Corinne Hermès",
+        "releaseYear": 1983,
+        "album": "Si la vie est un cadeau (Eurovision 1983) - Single",
+        "appleMusicId": "1568840214",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/39/ac/1439ace8-e899-65ef-07e4-0e97439f8a1d/859747814537_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-lu",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escwin_030",
+        "title": "Diggi-Loo Diggi-Ley",
+        "artist": "Herreys",
+        "releaseYear": 1984,
+        "album": "Diggiloo Diggiley",
+        "appleMusicId": "440309422",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/07/23/04072349-ae4a-c86e-f97c-cacccfa1046c/dj.diacckiu.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-se",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escwin_031",
+        "title": "La det swinge",
+        "artist": "Bobbysocks!",
+        "releaseYear": 1985,
+        "album": "La Det Swinge",
+        "appleMusicId": "976265487",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/58/b6/c9/58b6c9c9-572e-b19f-bd73-1f3f3a438e69/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-no",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escwin_032",
+        "title": "J'aime la vie",
+        "artist": "Sandra Kim",
+        "releaseYear": 1986,
+        "album": "Le meilleur des années 80: Best of Sandra Kim",
+        "appleMusicId": "490312851",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/ad/e1/d1/mzi.xopxclen.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-be",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escwin_033",
+        "title": "Hold Me Now",
+        "artist": "Johnny Logan",
+        "releaseYear": 1987,
+        "album": "Best of Grand Prix - Siegertitel des Eurovision Song Contests",
+        "appleMusicId": "314556997",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/23/60/c423609a-5e28-99d9-709a-25d4cc2c48d4/mzi.eenmgmpe.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ie",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escwin_034",
+        "title": "Ne partez pas sans moi",
+        "artist": "Céline Dion",
+        "releaseYear": 1988,
+        "album": "On ne change pas",
+        "appleMusicId": "6771942136",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/30/45/173045a7-3ac5-0400-82bd-16c0cbebc204/196874384459.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ch",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escwin_035",
+        "title": "Rock Me",
+        "artist": "Riva",
+        "releaseYear": 1989,
+        "album": "Rock Me",
+        "appleMusicId": "497948199",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/df/eb/4f/mzi.gqnkzqgf.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-yu",
+          "1980s"
+        ]
+      },
+      {
+        "id": "escwin_036",
+        "title": "Insieme: 1992",
+        "artist": "Toto Cutugno",
+        "releaseYear": 1990,
+        "album": "Ritratto, Vol. 3",
+        "appleMusicId": "1329254875",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4c/fd/8e/4cfd8e0a-656f-0c01-e64e-7eaaa2cd0b3b/8034125841011.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-it",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escwin_037",
+        "title": "Fångad av en stormvind",
+        "artist": "Carola",
+        "releaseYear": 1991,
+        "album": "Best of Grand Prix - Siegertitel des Eurovision Song Contests",
+        "appleMusicId": "314557003",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/23/60/c423609a-5e28-99d9-709a-25d4cc2c48d4/mzi.eenmgmpe.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-se",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escwin_038",
+        "title": "Why Me?",
+        "artist": "Linda Martin",
+        "releaseYear": 1992,
+        "album": "Why Me - Single",
+        "appleMusicId": "363155322",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/2c/8f/54/mzi.ncjkwkie.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ie",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escwin_039",
+        "title": "In Your Eyes",
+        "artist": "Niamh Kavanagh",
+        "releaseYear": 1993,
+        "album": "In Your Eyes- Single",
+        "appleMusicId": "348924038",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/fb/d7/8a/mzi.lirfzdsg.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ie",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escwin_040",
+        "title": "Rock 'n' Roll Kids",
+        "artist": "Paul Harrington & Charlie McGettigan",
+        "releaseYear": 1994,
+        "album": "Rock n Roll Kids",
+        "appleMusicId": "1390310899",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ba/5a/69/ba5a6935-1d5b-869f-5f4e-4b378cde3afe/192562556719.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ie",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escwin_041",
+        "title": "Nocturne",
+        "artist": "Secret Garden",
+        "releaseYear": 1995,
+        "album": "Songs From a Secret Garden",
+        "appleMusicId": "1388899221",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/3d/b7/dd3db7f0-9bd7-e43b-4fad-8cb79fd49b4c/00602567734949.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-no",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escwin_042",
+        "title": "The Voice",
+        "artist": "Eimear Quinn",
+        "releaseYear": 1996,
+        "album": "The Voice - Single",
+        "appleMusicId": "74409108",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m07/d07/h18/s06.poztxwcb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ie",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escwin_043",
+        "title": "Love Shine a Light",
+        "artist": "Katrina and the Waves",
+        "releaseYear": 1997,
+        "album": "Love Shine a Light - EP",
+        "appleMusicId": "1814050499",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/d9/30/dad93099-e029-9f17-a4d2-6458ec11be4a/5059460404700.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-gb",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escwin_044",
+        "title": "Diva",
+        "artist": "Dana International",
+        "releaseYear": 1998,
+        "album": "Diva",
+        "appleMusicId": "1831829754",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/c5/84/07c58429-e016-cef5-bb8a-5474f4c350b7/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-il",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escwin_045",
+        "title": "Take Me to Your Heaven",
+        "artist": "Charlotte Nilsson",
+        "releaseYear": 1999,
+        "album": "Take Me To Your Heaven - Single",
+        "appleMusicId": "892642235",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d5/b1/fb/d5b1fbca-035e-7bcc-3cac-e89fe9a15e42/825646241217.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-se",
+          "1990s"
+        ]
+      },
+      {
+        "id": "escwin_046",
+        "title": "Fly on the Wings of Love",
+        "artist": "Olsen Brothers",
+        "releaseYear": 2000,
+        "album": "Wings of Love",
+        "appleMusicId": "690981282",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8b/e5/59/8be55969-86bb-a5b9-a133-93cd4b63ee51/5099909695351_1400x1400_96dpi.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-dk",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escwin_047",
+        "title": "I Wanna",
+        "artist": "Marie N",
+        "releaseYear": 2002,
+        "album": "I Wanna",
+        "appleMusicId": "260662904",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/3d/67/18/mzi.geethggj.tif/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-lv",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escwin_048",
+        "title": "Everyway That I Can",
+        "artist": "Sertab Erener",
+        "releaseYear": 2003,
+        "album": "Every Way That I Can - Single",
+        "appleMusicId": "400705407",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/94/61/e7/9461e7e9-0dac-0395-cdb6-5001ebb2f97a/dj.iieloulv.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-tr",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escwin_049",
+        "title": "Wild Dances",
+        "artist": "Ruslana",
+        "releaseYear": 2004,
+        "album": "Wild Dances - Single",
+        "appleMusicId": "724777871",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d0/13/89/d0138990-e29f-de58-1004-d35bee7b2eff/00724354905353.tif/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ua",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escwin_050",
+        "title": "My Number One",
+        "artist": "Helena Paparizou",
+        "releaseYear": 2005,
+        "album": "My Number One",
+        "appleMusicId": "299636095",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/ec/fb/42/ecfb4236-4f6a-70ec-f28e-b7dddbc5c43b/dj.eqheznao.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-gr",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escwin_051",
+        "title": "Hard Rock Hallelujah",
+        "artist": "Lordi",
+        "releaseYear": 2006,
+        "album": "Hard Rock Hallelujah - Single",
+        "appleMusicId": "298582521",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/f7/68/9bf76853-981f-ccad-576a-27cd47630417/828768712429.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-fi",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escwin_052",
+        "title": "Molitva",
+        "artist": "Marija Šerifović",
+        "releaseYear": 2007,
+        "album": "Molitva / Destiny (Eurovision Winner 2007 - Serbia)",
+        "appleMusicId": "259891955",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/26/a4/f8/26a4f812-0fa7-af01-59a1-ca3292fb9bed/mzi.lfpzmydm.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-rs",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escwin_053",
+        "title": "Believe",
+        "artist": "Dima Bilan",
+        "releaseYear": 2008,
+        "album": "Believe",
+        "appleMusicId": "1859966612",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/5b/33/9a5b3387-f574-19b2-f67d-b4a2691e97c8/0.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ru",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escwin_054",
+        "title": "Fairytale",
+        "artist": "Alexander Rybak",
+        "releaseYear": 2009,
+        "album": "Fairytale - Single",
+        "appleMusicId": "1438988564",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d4/62/20/d4622093-950c-530e-3876-56beb320cddf/cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-no",
+          "2000s"
+        ]
+      },
+      {
+        "id": "escwin_055",
+        "title": "Satellite",
+        "artist": "Lena",
+        "releaseYear": 2010,
+        "album": "My Cassette Player (Platin Edition)",
+        "appleMusicId": "1446020218",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/59/e8/5359e804-fda9-1dd0-0390-39773db33a82/10UMGIM27419.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-de",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escwin_056",
+        "title": "Euphoria",
+        "artist": "Loreen",
+        "releaseYear": 2012,
+        "album": "Euphoria - Single",
+        "appleMusicId": "499907132",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/29/1d/da/291ddad2-f992-4534-3f7d-6320a7f61fca/dj.yyovvlkj.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-se",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escwin_057",
+        "title": "Only Teardrops",
+        "artist": "Emmelie de Forest",
+        "releaseYear": 2013,
+        "album": "Only Teardrops - Single",
+        "appleMusicId": "643675723",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0c/c8/0f/0cc80f43-d7d1-31b5-724a-8b41b22787de/886443998551.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-dk",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escwin_058",
+        "title": "Rise Like a Phoenix",
+        "artist": "Conchita Wurst",
+        "releaseYear": 2014,
+        "album": "Rise Like a Phoenix - Single",
+        "appleMusicId": "844169216",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/51/0d/e8/510de8c4-70de-baff-0860-e20c7b0228a8/9008798135646_cover.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-at",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escwin_059",
+        "title": "Heroes",
+        "artist": "Måns Zelmerlöw",
+        "releaseYear": 2015,
+        "album": "Perfectly Damaged",
+        "appleMusicId": "992926013",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/a9/04/f9/a904f946-ee1b-51e9-d7dd-d8962c0f941b/825646088010.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-se",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escwin_060",
+        "title": "1944",
+        "artist": "Jamala",
+        "releaseYear": 2016,
+        "album": "1944 - Single",
+        "appleMusicId": "1664194196",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/65/7b/88/657b8853-7b7f-4c74-1d94-81a30e2a637b/22UM1IM46244.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ua",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escwin_061",
+        "title": "Amar pelos dois",
+        "artist": "Salvador Sobral",
+        "releaseYear": 2017,
+        "album": "Amar Pelos Dois - Single",
+        "appleMusicId": "1812636468",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/90/8b/47908bde-e2ae-a963-0961-d8068c4ddce7/1730.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-pt",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escwin_062",
+        "title": "Toy",
+        "artist": "Netta",
+        "releaseYear": 2018,
+        "album": "Toy - Single",
+        "appleMusicId": "1388547847",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/08/a7/b8/08a7b8a8-b5b5-bd8e-5327-ad777a2f5f62/4050538412161.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-il",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escwin_063",
+        "title": "Arcade",
+        "artist": "Duncan Laurence",
+        "releaseYear": 2019,
+        "album": "Arcade - Single",
+        "appleMusicId": "1455090089",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c5/40/9e/c5409e27-3f5d-9476-241d-ed8e7499ea38/19UMGIM20677.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-nl",
+          "2010s"
+        ]
+      },
+      {
+        "id": "escwin_064",
+        "title": "Zitti e buoni",
+        "artist": "Måneskin",
+        "releaseYear": 2021,
+        "album": "ZITTI E BUONI (Eurovision Version) - Single",
+        "appleMusicId": "1558504599",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5e/76/14/5e761416-1c55-1b56-e8c3-177fb475bef2/886449160334.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-it",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escwin_065",
+        "title": "Stefania",
+        "artist": "Kalush Orchestra",
+        "releaseYear": 2022,
+        "album": "Eurovision Song Contest Turin 2022",
+        "appleMusicId": "1616188064",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e0/60/1b/e0601b9e-2cdc-2d55-3f8b-d6e7adb1655d/22UMGIM32963.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ua",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escwin_066",
+        "title": "Tattoo",
+        "artist": "Loreen",
+        "releaseYear": 2023,
+        "album": "Tattoo - Single",
+        "appleMusicId": "1672056675",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/50/32/fd/5032fddc-e486-956d-a503-7ec6d17af848/22UM1IM46463.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-se",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escwin_067",
+        "title": "The Code",
+        "artist": "Nemo",
+        "releaseYear": 2024,
+        "album": "The Code - Single",
+        "appleMusicId": "1730730673",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e3/08/fb/e308fbc4-1af6-5580-ea62-24476a60d422/24UMGIM14134.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-ch",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escwin_068",
+        "title": "Wasted Love",
+        "artist": "JJ",
+        "releaseYear": 2025,
+        "album": "Eurovision Song Contest Basel 2025",
+        "appleMusicId": "1804938936",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/36/15/5e3615a0-b396-0c7e-9aab-53fbf41d705e/25UMGIM47812.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-at",
+          "2020s"
+        ]
+      },
+      {
+        "id": "escwin_069",
+        "title": "Bangaranga",
+        "artist": "Dara",
+        "releaseYear": 2026,
+        "album": "Eurovision Song Contest Vienna 2026",
+        "appleMusicId": "1887333664",
+        "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/1d/db/d91ddb94-a2c7-d3e7-9c25-af29993d4668/26UMGIM33925.rgb.jpg/500x500bb.jpg",
+        "tags": [
+          "esc",
+          "esc-winner",
+          "esc-bg",
+          "2020s"
+        ]
+      }
+    ]
+  }
+}
