@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Floorball Clock Overlay</title>
+  <link rel="stylesheet" href="assets/overlay.css">
+</head>
+<body>
+  <!--
+    Score banner for OBS/vMix browser sources (1920 × 1080, transparent).
+    The CSS variables (--fc-*) and fc-* class names are a stable interface for
+    custom CSS. See docs/BROADCAST_OVERLAY.md.
+  -->
+  <div id="fc-root" class="fc-root fc-hidden">
+    <div class="fc-scorebug">
+      <div class="fc-row">
+        <div class="fc-logo fc-team--home"><img alt=""></div>
+        <div class="fc-name fc-team--home"><span></span></div>
+        <div class="fc-score fc-team--home">0</div>
+        <div class="fc-center">
+          <div class="fc-clock">00:00</div>
+          <div class="fc-caption"></div>
+        </div>
+        <div class="fc-score fc-team--guest">0</div>
+        <div class="fc-name fc-team--guest"><span></span></div>
+        <div class="fc-logo fc-team--guest"><img alt=""></div>
+      </div>
+      <div class="fc-penalties">
+        <div class="fc-penalty-list fc-team--home"></div>
+        <div class="fc-penalty-list fc-team--guest"></div>
+      </div>
+    </div>
+
+    <!-- layout=goal: shown for a few seconds after each goal -->
+    <div class="fc-goal">
+      <div class="fc-goal-stripe"></div>
+      <div class="fc-goal-logo"><img alt=""></div>
+      <div class="fc-goal-body">
+        <div class="fc-goal-head"><span class="fc-goal-title"></span><span class="fc-goal-team"></span></div>
+        <div class="fc-goal-scorer"></div>
+        <div class="fc-goal-assist"></div>
+      </div>
+      <div class="fc-goal-side">
+        <div class="fc-goal-score"></div>
+        <div class="fc-goal-time"></div>
+      </div>
+    </div>
+
+    <!-- layout=roster: roster of one team, or both alternating -->
+    <div class="fc-roster">
+      <div class="fc-roster-head">
+        <div class="fc-roster-logo"><img alt=""></div>
+        <div class="fc-roster-heading">
+          <div class="fc-roster-title"></div>
+          <div class="fc-roster-team"></div>
+        </div>
+      </div>
+      <div class="fc-roster-body">
+        <div class="fc-roster-section fc-roster-goalies">
+          <div class="fc-roster-label"></div>
+          <ul class="fc-roster-list"></ul>
+        </div>
+        <div class="fc-roster-section fc-roster-players">
+          <div class="fc-roster-label"></div>
+          <ul class="fc-roster-list"></ul>
+        </div>
+        <div class="fc-roster-section fc-roster-staff">
+          <div class="fc-roster-label"></div>
+          <ul class="fc-roster-list"></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- layout=intermission: shown during breaks and after the final whistle -->
+    <div class="fc-board">
+      <div class="fc-board-title"></div>
+      <div class="fc-board-row">
+        <div class="fc-board-team fc-team--home">
+          <div class="fc-board-logo"><img alt=""></div>
+          <div class="fc-board-name"></div>
+        </div>
+        <div class="fc-board-score"></div>
+        <div class="fc-board-team fc-team--guest">
+          <div class="fc-board-logo"><img alt=""></div>
+          <div class="fc-board-name"></div>
+        </div>
+      </div>
+      <div class="fc-board-periods"></div>
+      <div class="fc-board-countdown"></div>
+    </div>
+  </div>
+  <script src="assets/overlay.js"></script>
+</body>
+</html>

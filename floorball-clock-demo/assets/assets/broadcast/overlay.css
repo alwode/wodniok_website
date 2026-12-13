@@ -1,0 +1,410 @@
+/* Floorball Clock – broadcast overlay.
+ * The --fc-* variables and fc-* classes are a public interface: OBS users may
+ * override them in the browser source's "Custom CSS" field. Only add to them.
+ */
+
+@font-face {
+  font-family: "FC Arimo";
+  src: url("fonts/Arimo-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "FC Arimo";
+  src: url("fonts/Arimo-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "FC Digital";
+  src: url("fonts/ShareTechMono-Regular.ttf") format("truetype");
+}
+
+:root {
+  --fc-scale: 1;
+  --fc-font-family: "FC Arimo", "Arial Narrow", Arial, sans-serif;
+  --fc-digital-font-family: "FC Digital", "Courier New", monospace;
+  --fc-margin: 40px;
+
+  --fc-bg: rgba(14, 17, 22, 0.92);
+  --fc-bg-center: rgba(0, 0, 0, 0.95);
+  --fc-fg: #ffffff;
+  --fc-fg-muted: rgba(255, 255, 255, 0.65);
+  --fc-clock-color: #ffffff;
+  --fc-caption-color: #ffcc00;
+  --fc-penalty-bg: rgba(14, 17, 22, 0.88);
+  --fc-penalty-color: #ffac1c;
+  --fc-divider: rgba(255, 255, 255, 0.12);
+  --fc-radius: 6px;
+  --fc-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+
+  --fc-home-color: #c92a2a;
+  --fc-home-fg: #ffffff;
+  --fc-guest-color: #1864ab;
+  --fc-guest-fg: #ffffff;
+
+  --fc-row-height: 64px;
+  --fc-logo-width: 64px;
+  --fc-name-width: 340px;
+  --fc-score-width: 78px;
+  --fc-center-width: 168px;
+}
+
+.fc-theme-light {
+  --fc-bg: rgba(255, 255, 255, 0.95);
+  --fc-bg-center: rgba(240, 242, 245, 0.98);
+  --fc-fg: #111418;
+  --fc-fg-muted: rgba(17, 20, 24, 0.6);
+  --fc-clock-color: #111418;
+  --fc-caption-color: #c25e00;
+  --fc-penalty-bg: rgba(255, 255, 255, 0.92);
+  --fc-penalty-color: #d9480f;
+  --fc-divider: rgba(0, 0, 0, 0.1);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+}
+
+.fc-root {
+  position: fixed;
+  left: 50%;
+  top: var(--fc-margin);
+  transform: translateX(-50%) scale(var(--fc-scale));
+  transform-origin: top center;
+  font-family: var(--fc-font-family);
+  color: var(--fc-fg);
+  transition: opacity 400ms ease;
+}
+.fc-pos-bottom .fc-root {
+  top: auto;
+  bottom: var(--fc-margin);
+  transform-origin: bottom center;
+}
+.fc-hidden { opacity: 0; }
+
+.fc-scorebug { display: flex; flex-direction: column; }
+.fc-pos-bottom .fc-scorebug { flex-direction: column-reverse; }
+
+.fc-row {
+  display: flex;
+  height: var(--fc-row-height);
+  border-radius: var(--fc-radius);
+  overflow: hidden;
+  box-shadow: var(--fc-shadow);
+  background: var(--fc-bg);
+}
+
+.fc-logo {
+  width: var(--fc-logo-width);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--fc-bg);
+}
+.fc-logo img {
+  max-width: 82%;
+  max-height: 82%;
+  object-fit: contain;
+}
+.fc-no-logo { display: none; }
+.fc-hide-logos .fc-logo { display: none; }
+.fc-hide-penalties .fc-penalties { display: none; }
+
+.fc-name {
+  width: var(--fc-name-width);
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  box-sizing: border-box;
+  font-weight: 700;
+  /* --fc-name-fit is set by the script to shrink long names (1 … 0.72). */
+  font-size: calc(28px * var(--fc-name-fit, 1));
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.fc-name span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.fc-name.fc-team--home { background: var(--fc-home-color); color: var(--fc-home-fg); justify-content: flex-start; }
+.fc-name.fc-team--guest { background: var(--fc-guest-color); color: var(--fc-guest-fg); justify-content: flex-end; }
+
+.fc-score {
+  width: var(--fc-score-width);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 42px;
+  font-variant-numeric: tabular-nums;
+  background: var(--fc-bg);
+}
+.fc-score-changed { animation: fc-flash 1.2s ease-out; }
+@keyframes fc-flash {
+  0% { background: var(--fc-caption-color); color: #000; }
+  100% { background: var(--fc-bg); }
+}
+
+.fc-center {
+  width: var(--fc-center-width);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--fc-bg-center);
+  border-left: 1px solid var(--fc-divider);
+  border-right: 1px solid var(--fc-divider);
+}
+.fc-clock {
+  font-family: var(--fc-digital-font-family);
+  font-size: 38px;
+  line-height: 1;
+  color: var(--fc-clock-color);
+  font-variant-numeric: tabular-nums;
+}
+.fc-caption {
+  margin-top: 3px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  color: var(--fc-caption-color);
+  min-height: 14px;
+}
+.fc-status-timeout .fc-clock { color: var(--fc-caption-color); }
+
+.fc-penalties {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 8px;
+}
+.fc-penalty-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 6px;
+}
+.fc-pos-bottom .fc-penalty-list { flex-direction: column-reverse; padding-top: 0; padding-bottom: 6px; }
+.fc-penalty-list.fc-team--guest { align-items: flex-end; }
+
+.fc-penalty {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: var(--fc-radius);
+  background: var(--fc-penalty-bg);
+  box-shadow: var(--fc-shadow);
+  font-size: 20px;
+  font-weight: 700;
+  animation: fc-penalty-in 350ms ease-out;
+}
+.fc-team--home .fc-penalty { border-left: 5px solid var(--fc-home-color); }
+.fc-team--guest .fc-penalty { border-right: 5px solid var(--fc-guest-color); }
+.fc-penalty-number { min-width: 42px; }
+.fc-penalty-type { color: var(--fc-fg-muted); min-width: 38px; }
+.fc-penalty-time {
+  font-family: var(--fc-digital-font-family);
+  font-size: 24px;
+  color: var(--fc-penalty-color);
+  min-width: 62px;
+  text-align: right;
+}
+.fc-penalty-phase { font-size: 14px; color: var(--fc-fg-muted); }
+.fc-penalty--queued { opacity: 0.6; }
+.fc-penalty--waiting .fc-penalty-time,
+.fc-penalty--released .fc-penalty-time { animation: fc-blink 1.2s steps(2, start) infinite; }
+
+@keyframes fc-penalty-in {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fc-blink { to { visibility: hidden; } }
+
+/* Connection lost: the last state stays visible, slightly dimmed. */
+.fc-disconnected .fc-row { opacity: 0.75; }
+
+/* --- Layouts ------------------------------------------------------------ */
+/* layout=scorebug (default) shows .fc-scorebug, layout=goal .fc-goal,
+   layout=intermission .fc-board. */
+.fc-goal, .fc-board, .fc-roster { display: none; }
+.fc-layout-goal .fc-scorebug, .fc-layout-intermission .fc-scorebug, .fc-layout-roster .fc-scorebug { display: none; }
+.fc-layout-roster .fc-roster { display: flex; }
+.fc-layout-goal .fc-goal { display: flex; }
+.fc-layout-intermission .fc-board { display: flex; }
+
+/* Goal: lower third, slides in from below. */
+.fc-layout-goal .fc-root {
+  top: auto;
+  bottom: calc(var(--fc-margin) * 2);
+  transform-origin: bottom center;
+}
+.fc-goal {
+  align-items: stretch;
+  min-width: 760px;
+  height: 120px;
+  border-radius: var(--fc-radius);
+  overflow: hidden;
+  background: var(--fc-bg);
+  box-shadow: var(--fc-shadow);
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 450ms ease, transform 450ms ease;
+}
+.fc-goal-visible .fc-goal { opacity: 1; transform: none; }
+.fc-goal-stripe { width: 14px; background: var(--fc-goal-color, var(--fc-home-color)); }
+.fc-goal-logo { width: 120px; display: flex; align-items: center; justify-content: center; }
+.fc-goal-logo img { max-width: 92px; max-height: 92px; object-fit: contain; }
+.fc-goal-logo.fc-no-logo { display: none; }
+.fc-goal-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 26px;
+  gap: 4px;
+  min-width: 0;
+}
+.fc-goal-head { display: flex; gap: 14px; align-items: baseline; font-weight: 700; text-transform: uppercase; }
+.fc-goal-title { color: var(--fc-caption-color); font-size: 22px; letter-spacing: 0.12em; }
+.fc-goal-team { color: var(--fc-fg-muted); font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fc-goal-scorer { font-size: 36px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fc-goal-assist { font-size: 18px; color: var(--fc-fg-muted); white-space: nowrap; }
+.fc-goal-side {
+  width: 170px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--fc-bg-center);
+  gap: 4px;
+}
+.fc-goal-score { font-size: 44px; font-weight: 700; }
+.fc-goal-time { font-family: var(--fc-digital-font-family); font-size: 18px; color: var(--fc-fg-muted); }
+
+/* Intermission / final score: board in the middle of the screen. */
+.fc-layout-intermission .fc-root {
+  top: 50%;
+  transform: translate(-50%, -50%) scale(var(--fc-scale));
+  transform-origin: center center;
+}
+.fc-board {
+  flex-direction: column;
+  align-items: center;
+  min-width: 980px;
+  padding: 28px 40px 32px;
+  border-radius: calc(var(--fc-radius) * 2);
+  background: var(--fc-bg);
+  box-shadow: var(--fc-shadow);
+  opacity: 0;
+  transition: opacity 450ms ease;
+}
+.fc-board-visible .fc-board { opacity: 1; }
+.fc-board-title {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--fc-caption-color);
+}
+.fc-board-row { display: flex; align-items: center; gap: 36px; margin-top: 18px; }
+.fc-board-team { width: 340px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.fc-board-logo { height: 120px; display: flex; align-items: center; }
+.fc-board-logo img { max-height: 120px; max-width: 200px; object-fit: contain; }
+.fc-board-logo.fc-no-logo { display: none; }
+.fc-board-name {
+  max-width: 340px;
+  padding: 6px 16px;
+  border-radius: var(--fc-radius);
+  font-size: 26px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+}
+.fc-board-team.fc-team--home .fc-board-name { background: var(--fc-home-color); color: var(--fc-home-fg); }
+.fc-board-team.fc-team--guest .fc-board-name { background: var(--fc-guest-color); color: var(--fc-guest-fg); }
+.fc-board-score { font-size: 96px; font-weight: 700; white-space: nowrap; }
+.fc-board-periods { display: flex; gap: 22px; margin-top: 18px; font-size: 20px; color: var(--fc-fg-muted); }
+.fc-board-periods b { color: var(--fc-fg); margin-left: 6px; }
+.fc-board-countdown { margin-top: 14px; font-family: var(--fc-digital-font-family); font-size: 30px; }
+.fc-board-countdown:empty { display: none; }
+.fc-hide-logos .fc-goal-logo, .fc-hide-logos .fc-board-logo { display: none; }
+
+/* Roster: panel in the middle of the screen; alternating teams cross-fade. */
+.fc-layout-roster .fc-root {
+  top: 50%;
+  transform: translate(-50%, -50%) scale(var(--fc-scale));
+  transform-origin: center center;
+}
+.fc-roster {
+  flex-direction: column;
+  width: 860px;
+  border-radius: calc(var(--fc-radius) * 2);
+  overflow: hidden;
+  background: var(--fc-bg);
+  box-shadow: var(--fc-shadow);
+  transition: opacity 400ms ease;
+}
+.fc-roster-swap .fc-roster { opacity: 0; }
+.fc-roster-head {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 28px;
+  background: var(--fc-roster-color, var(--fc-home-color));
+  color: var(--fc-roster-fg, var(--fc-home-fg));
+}
+.fc-roster-logo { width: 84px; height: 84px; display: flex; align-items: center; justify-content: center; }
+.fc-roster-logo img { max-width: 84px; max-height: 84px; object-fit: contain; }
+.fc-roster-logo.fc-no-logo { display: none; }
+.fc-roster-title { font-size: 18px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; }
+.fc-roster-team { font-size: 34px; font-weight: 700; text-transform: uppercase; }
+.fc-roster-body { padding: 18px 28px 24px; display: flex; flex-direction: column; gap: 14px; }
+.fc-roster-section.fc-empty { display: none; }
+.fc-roster-empty .fc-roster-body { display: none; }
+.fc-roster-label {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fc-caption-color);
+  margin-bottom: 6px;
+}
+.fc-roster-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 2;
+  column-gap: 40px;
+}
+.fc-roster-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 3px 0;
+  font-size: 22px;
+  break-inside: avoid;
+  border-bottom: 1px solid var(--fc-divider);
+}
+.fc-roster-number {
+  width: 40px;
+  text-align: right;
+  font-family: var(--fc-digital-font-family);
+  color: var(--fc-fg-muted);
+}
+.fc-roster-name b { text-transform: uppercase; }
+.fc-roster-flag {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--fc-caption-color);
+  color: #000;
+}
+.fc-roster-staff .fc-roster-list li { font-size: 19px; }
+.fc-roster-role { color: var(--fc-fg-muted); font-size: 16px; }
+.fc-hide-logos .fc-roster-logo { display: none; }
